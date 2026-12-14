@@ -1,113 +1,26 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="google-site-verification" content="9DCDSix19tCzK234QTZq7p33mUUIhMiEtY9vLA8qBeg" />
-  <title>Cifraverso — Suas cifras, repertórios e ensaios num só lugar</title>
-  <meta name="description" content="Cifraverso é um aplicativo de cifras, repertórios, coleções e áudio de referência para ensaios, missas, cultos e apresentações." />
-  <link rel="icon" type="image/png" href="./logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Inconsolata:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
-</head>
-<body>
-  <div class="cv-atmo" aria-hidden="true"></div>
-
-  <header class="cv-topbar" id="topbar">
-    <div class="cv-topbar-inner">
-      <a class="cv-brand" href="./">
-        <img src="./logo.png" alt="Ícone do Cifraverso" width="32" height="32" />
-        <span>Cifraverso</span>
-      </a>
-      <nav class="cv-nav" aria-label="Navegação principal">
-        <a href="./" aria-current="page">Início</a>
-        <a href="./privacidade/">Privacidade</a>
-        <a href="./termos/">Termos</a>
-      </nav>
-      <button type="button" class="cv-theme-btn" id="theme-toggle" aria-label="Alternar tema claro e escuro" title="Alternar tema">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"></circle>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-        </svg>
-      </button>
-    </div>
-  </header>
-
-  <main class="cv-main">
-    <section class="cv-hero" aria-labelledby="hero-title">
-      <img class="cv-hero-icon" src="./icon.png" alt="Cifraverso" width="84" height="84" />
-      <div>
-        <p class="cv-kicker">Aplicativo musical</p>
-        <h1 class="cv-title" id="hero-title">Cifraverso</h1>
-        <p class="cv-lead">
-          Organize cifras, repertórios e coleções com transposição instantânea, editor visual de acordes,
-          áudio de referência offline e sincronização automática entre seus aparelhos.
-        </p>
-        <div class="cv-actions">
-          <a class="cv-pill is-primary" href="./privacidade/">Política de Privacidade</a>
-          <a class="cv-pill" href="./termos/">Termos de Serviço</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="cv-features" aria-label="Principais recursos">
-      <article class="cv-feature">
-        <span class="cv-feature-tag">C · G · Am · F</span>
-        <h3>Leitor e editor de cifras</h3>
-        <p>Transposição de tom, capotraste, campo harmônico, destaque de refrões, modo foco e rolagem automática.</p>
-      </article>
-      <article class="cv-feature">
-        <span class="cv-feature-tag">Repertórios</span>
-        <h3>Coleções e organização</h3>
-        <p>Monte repertórios para missas, cultos e shows, com cores por subgrupo e compartilhamento em arquivos <span class="cv-code-inline">.cifraverso</span>.</p>
-      </article>
-      <article class="cv-feature">
-        <span class="cv-feature-tag">Estúdio</span>
-        <h3>Áudio sincronizado</h3>
-        <p>Velocidade, corte de trecho, sincronia com a letra e tom do áudio linkado diretamente ao tom da cifra.</p>
-      </article>
-      <article class="cv-feature">
-        <span class="cv-feature-tag">Nuvem</span>
-        <h3>Sincronização automática</h3>
-        <p>Entre com sua conta Google para manter cifras, repertórios, coleções, capas e ajustes sempre atualizados nos seus aparelhos.</p>
-      </article>
-    </section>
-
-    <footer class="cv-footer">
-      <span>Cifraverso · Desenvolvido por Pedro Matos</span>
-      <div class="cv-footer-links">
-        <a href="./privacidade/">Política de Privacidade</a>
-        <a href="./termos/">Termos de Serviço</a>
-        <a href="./privacidade/#contato">Contato</a>
-      </div>
-    </footer>
-  </main>
-
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var saved = null;
-      try { saved = localStorage.getItem('cv-pages-theme'); } catch (e) {}
-      if (saved === 'light' || saved === 'dark') {
-        root.setAttribute('data-theme', saved);
-      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-        root.setAttribute('data-theme', 'light');
-      }
-      var topbar = document.getElementById('topbar');
-      var onScroll = function () {
-        topbar.classList.toggle('is-scrolled', window.scrollY > 8);
-      };
-      onScroll();
-      window.addEventListener('scroll', onScroll, { passive: true });
-      document.getElementById('theme-toggle').addEventListener('click', function () {
-        var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-        root.setAttribute('data-theme', next);
-        try { localStorage.setItem('cv-pages-theme', next); } catch (e) {}
-      });
-    })();
-  </script>
-</body>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=0.5, maximum-scale=4, user-scalable=yes, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="google-site-verification" content="9DCDSix19tCzK234QTZq7p33mUUIhMiEtY9vLA8qBeg" />
+    <meta
+      name="description"
+      content="Cifraverso: cifras para violão com transposição, repertórios, áudio e rolagem sincronizada."
+    />
+    <title>Cifraverso</title>
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="apple-touch-icon" href="./logo.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script type="module" crossorigin src="/cifraverso-pages/assets/index-eA-c7pgG.js"></script>
+    <link rel="stylesheet" crossorigin href="/cifraverso-pages/assets/index-DafSFtlk.css">
+  </head>
+  <body>
+    <!-- cv-boot:start -->
+    <style id="cv-boot-style">html,body{margin:0;background:#000}#cv-boot{position:fixed;inset:0;z-index:1001;background:#000;color:#f5e9dd;pointer-events:none}#cv-boot svg{position:absolute;left:50%;top:50%;width:160px;height:160px;margin:-80px 0 0 -80px;display:block;overflow:visible}</style>
+    <div id="cv-boot" aria-hidden="true"><svg width="160" height="160" viewBox="55 42 410 410" fill="none" aria-hidden="true" focusable="false"><defs><path id="cv-c-boot" d="M353.3 168 A123.5 123.5 0 1 0 247.5 377.6 A100.9 100.9 0 1 1 323 192.6 Z"></path><path id="cv-note-boot" d="M288 195 C333.9 216 368.4 248 355.2 295.5 C344.2 267.3 326.8 261.6 303.6 250 V352 H288 Z"></path><path id="cv-spark-boot" d="M0 -1 Q0.05 -0.05 1 0 Q0.05 0.05 0 1 Q-0.05 0.05 -1 0 Q-0.05 -0.05 0 -1 Z"></path><ellipse id="cv-head-boot" cx="248.3" cy="365.4" rx="57.8" ry="45.3" transform="rotate(-29.4 248.3 365.4)"></ellipse><mask id="cv-c-gap-boot" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"></rect><use href="#cv-head-boot" fill="#000" stroke="#000" stroke-width="26"></use></mask><mask id="cv-orbit-gap-boot" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"></rect><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#cv-c-boot" stroke-width="11"></use><use href="#cv-note-boot" stroke-width="12"></use><use href="#cv-head-boot" stroke-width="12"></use><circle cx="85.4" cy="302.6" r="19.5" stroke="none"></circle><circle cx="394" cy="130.6" r="18" stroke="none"></circle></g></mask></defs><g fill="currentColor" transform="translate(.5 .5)"><g class="cv-orbit" mask="url(#cv-orbit-gap-boot)"><path class="cv-orbit-path" d="M86.15 302.47 A214 99.7 -31.1 0 1 337 135.16 A214 99.7 -31.1 0 1 434.65 240.13 A214 99.7 -31.1 0 1 183.8 407.44 A214 99.7 -31.1 0 1 86.15 302.47" fill="none" stroke="currentColor" stroke-width="6.5"></path></g><use class="cv-c" href="#cv-c-boot" mask="url(#cv-c-gap-boot)"></use><g class="cv-note"><use href="#cv-note-boot"></use><use href="#cv-head-boot"></use></g><circle class="cv-planet cv-planet-a" cx="85.4" cy="302.6" r="15"></circle><circle class="cv-planet cv-planet-b" cx="394" cy="130.6" r="13.5"></circle><g class="cv-spark cv-spark-a"><use href="#cv-spark-boot" transform="translate(166.5 114.5) scale(32 34)"></use></g><g class="cv-spark cv-spark-b"><use href="#cv-spark-boot" transform="translate(400 356) scale(26.5 27.5)"></use></g></g></svg></div>
+    <!-- cv-boot:end -->
+    <div id="root"></div>
+  </body>
 </html>

@@ -1,0 +1,24 @@
+{
+  "name": "Cifraverso — Cifras de violão",
+  "short_name": "Cifraverso",
+  "description": "Cifras de violão com alinhamento preciso, transposição, tablaturas, MP3 do YouTube, corte e metrônomo sincronizado.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07080a",
+  "theme_color": "#07080a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
