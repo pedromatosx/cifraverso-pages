@@ -1,0 +1,799 @@
+{
+  "source": "Cifra Club",
+  "genre": "forro",
+  "generatedAt": "2026-12-14T15:28:20.301Z",
+  "songs": [
+    {
+      "id": "alceu-valenca-anunciacao",
+      "title": "Anunciação",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/anunciacao/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "anunciacao",
+      "rank": 1,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "alceu-valenca-la-belle-du-jour",
+      "title": "La Belle De Jour",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/la-belle-du-jour/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "la-belle-du-jour",
+      "rank": 2,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "calcinha-preta-hoje-noite",
+      "title": "Hoje à Noite",
+      "artist": "Calcinha Preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/hoje-noite/",
+      "source": "Cifra Club",
+      "artistSlug": "calcinha-preta",
+      "songSlug": "hoje-noite",
+      "rank": 3,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg"
+    },
+    {
+      "id": "alceu-valenca-morena-tropicana",
+      "title": "Tropicana (Morena Tropicana)",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/morena-tropicana/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "morena-tropicana",
+      "rank": 4,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "desejo-de-menina-diga-sim-pra-mim",
+      "title": "Diga Sim Pra Mim",
+      "artist": "Desejo de Menina",
+      "url": "https://www.cifraclub.com.br/desejo-de-menina/diga-sim-pra-mim/",
+      "source": "Cifra Club",
+      "artistSlug": "desejo-de-menina",
+      "songSlug": "diga-sim-pra-mim",
+      "rank": 5,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/3/f/0/e3f044496a577fe397a4b982eca18ee9-tb4.jpg"
+    },
+    {
+      "id": "zezo-decida",
+      "title": "Decida",
+      "artist": "Zezo",
+      "url": "https://www.cifraclub.com.br/zezo/decida/",
+      "source": "Cifra Club",
+      "artistSlug": "zezo",
+      "songSlug": "decida",
+      "rank": 6,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/4/e/794e402ca56b72d6c88633ae7fd688db-tb4.jpg"
+    },
+    {
+      "id": "leo-foguete-ultima-noite",
+      "title": "Última noite",
+      "artist": "Léo Foguete",
+      "url": "https://www.cifraclub.com.br/leo-foguete/ultima-noite/",
+      "source": "Cifra Club",
+      "artistSlug": "leo-foguete",
+      "songSlug": "ultima-noite",
+      "rank": 7,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/6/e/1/f6e1a4cedc8892df0c6237c883936e34-tb4.jpg"
+    },
+    {
+      "id": "alceu-valenca-ai-que-saudade-doce",
+      "title": "Ai Que Saudade D'ocê",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/ai-que-saudade-doce/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "ai-que-saudade-doce",
+      "rank": 8,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "os-nonatos-astronauta",
+      "title": "Astronauta",
+      "artist": "Os Nonatos",
+      "url": "https://www.cifraclub.com.br/os-nonatos/astronauta/",
+      "source": "Cifra Club",
+      "artistSlug": "os-nonatos",
+      "songSlug": "astronauta",
+      "rank": 9,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "tarcisio-do-acordeon-hoje-doi",
+      "title": "Hoje Dói",
+      "artist": "Tarcísio do Acordeon",
+      "url": "https://www.cifraclub.com.br/tarcisio-do-acordeon/hoje-doi/",
+      "source": "Cifra Club",
+      "artistSlug": "tarcisio-do-acordeon",
+      "songSlug": "hoje-doi",
+      "rank": 10,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/2/0/a/c20ab6f89fea0913e55ac89034447d3e-tb4.jpg"
+    },
+    {
+      "id": "limao-com-mel-anjo-querubim",
+      "title": "Anjo Querubim",
+      "artist": "Limão Com Mel",
+      "url": "https://www.cifraclub.com.br/limao-com-mel/anjo-querubim/",
+      "source": "Cifra Club",
+      "artistSlug": "limao-com-mel",
+      "songSlug": "anjo-querubim",
+      "rank": 11,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/8/a/3/78a32fab4d6134c605db0bd65a5eb268-tb4.jpg"
+    },
+    {
+      "id": "guilherme-silva-barquinha-de-ouro",
+      "title": "Barquinha de Ouro",
+      "artist": "Guilherme Silva",
+      "url": "https://www.cifraclub.com.br/guilherme-silva/barquinha-de-ouro/",
+      "source": "Cifra Club",
+      "artistSlug": "guilherme-silva",
+      "songSlug": "barquinha-de-ouro",
+      "rank": 12,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/b/4/f/3b4ff0c075351628b234f21707e9b4f6-tb4.jpg"
+    },
+    {
+      "id": "calcinha-preta-magica",
+      "title": "Mágica",
+      "artist": "Calcinha Preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/magica/",
+      "source": "Cifra Club",
+      "artistSlug": "calcinha-preta",
+      "songSlug": "magica",
+      "rank": 13,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg"
+    },
+    {
+      "id": "dorgival-dantas-coracao",
+      "title": "Coração",
+      "artist": "Dorgival Dantas",
+      "url": "https://www.cifraclub.com.br/dorgival-dantas/coracao/",
+      "source": "Cifra Club",
+      "artistSlug": "dorgival-dantas",
+      "songSlug": "coracao",
+      "rank": 14,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/9/6/5/0965454face8cc2b07edb3ce0d712fa1-tb4.jpg"
+    },
+    {
+      "id": "moleca-100-vergonha-labios-divididos",
+      "title": "Lábios Divididos",
+      "artist": "Moleca 100 Vergonha",
+      "url": "https://www.cifraclub.com.br/moleca-100-vergonha/labios-divididos/",
+      "source": "Cifra Club",
+      "artistSlug": "moleca-100-vergonha",
+      "songSlug": "labios-divididos",
+      "rank": 15,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/2/7/0/e27055e5ec8bcce18727517c923a4dbf-tb4.jpg"
+    },
+    {
+      "id": "vicente-nery-ponta-de-faca",
+      "title": "Ponta de Faca",
+      "artist": "Vicente Nery",
+      "url": "https://www.cifraclub.com.br/vicente-nery/ponta-de-faca/",
+      "source": "Cifra Club",
+      "artistSlug": "vicente-nery",
+      "songSlug": "ponta-de-faca",
+      "rank": 16,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/c/6/f/fc6f3969ca98e1106f864e312525353c-tb4.jpg"
+    },
+    {
+      "id": "leo-foguete-copia-proibida",
+      "title": "Cópia Proibida",
+      "artist": "Léo Foguete",
+      "url": "https://www.cifraclub.com.br/leo-foguete/copia-proibida/",
+      "source": "Cifra Club",
+      "artistSlug": "leo-foguete",
+      "songSlug": "copia-proibida",
+      "rank": 17,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/6/e/1/f6e1a4cedc8892df0c6237c883936e34-tb4.jpg"
+    },
+    {
+      "id": "josue-bom-de-faixa-deixa-eu-falar-pra-voce",
+      "title": "Eu Tava Aqui Pensando Deixa Eu Falar Pra Você",
+      "artist": "Josué Bom de Faixa",
+      "url": "https://www.cifraclub.com.br/josue-bom-de-faixa/deixa-eu-falar-pra-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "josue-bom-de-faixa",
+      "songSlug": "deixa-eu-falar-pra-voce",
+      "rank": 18,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/1/a/2/41a26918229ccf36d957823f87d8a721-tb4.jpg"
+    },
+    {
+      "id": "alceu-valenca-flor-de-tangerina",
+      "title": "Flor de Tangerina",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/flor-de-tangerina/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "flor-de-tangerina",
+      "rank": 19,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "forrozao-tropikalia-planeta-de-cores",
+      "title": "Planeta de cores",
+      "artist": "Forrozão Tropykália",
+      "url": "https://www.cifraclub.com.br/forrozao-tropikalia/planeta-de-cores/",
+      "source": "Cifra Club",
+      "artistSlug": "forrozao-tropikalia",
+      "songSlug": "planeta-de-cores",
+      "rank": 20,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/b/1/f/6b1f3499d253a4d928f17bd75df287a1-tb4.jpg"
+    },
+    {
+      "id": "vitinho-imperador-eu-me-apaixonei",
+      "title": "Eu Me Apaixonei",
+      "artist": "Vitinho Imperador",
+      "url": "https://www.cifraclub.com.br/vitinho-imperador/eu-me-apaixonei/",
+      "source": "Cifra Club",
+      "artistSlug": "vitinho-imperador",
+      "songSlug": "eu-me-apaixonei",
+      "rank": 21,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/0/7/a/407a63079da08f659fe1dc9b382645e1-tb4.jpg"
+    },
+    {
+      "id": "limao-com-mel-um-sonho-de-amor",
+      "title": "Um Sonho de Amor",
+      "artist": "Limão Com Mel",
+      "url": "https://www.cifraclub.com.br/limao-com-mel/um-sonho-de-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "limao-com-mel",
+      "songSlug": "um-sonho-de-amor",
+      "rank": 22,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/8/a/3/78a32fab4d6134c605db0bd65a5eb268-tb4.jpg"
+    },
+    {
+      "id": "zezo-diga-pra-mim",
+      "title": "Diga Pra Mim",
+      "artist": "Zezo",
+      "url": "https://www.cifraclub.com.br/zezo/diga-pra-mim/",
+      "source": "Cifra Club",
+      "artistSlug": "zezo",
+      "songSlug": "diga-pra-mim",
+      "rank": 23,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/4/e/794e402ca56b72d6c88633ae7fd688db-tb4.jpg"
+    },
+    {
+      "id": "netto-brito-mega-hair-part-luan-pereira",
+      "title": "Mega Hair (Part. Luan Pereira)",
+      "artist": "Netto Brito",
+      "url": "https://www.cifraclub.com.br/netto-brito/mega-hair-part-luan-pereira/",
+      "source": "Cifra Club",
+      "artistSlug": "netto-brito",
+      "songSlug": "mega-hair-part-luan-pereira",
+      "rank": 24,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/e/3/74e36088156dc7d9d2da5130ed5654e3-tb4.jpg"
+    },
+    {
+      "id": "calcinha-preta-manchete-dos-jornais",
+      "title": "Manchete dos Jornais",
+      "artist": "Calcinha Preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/manchete-dos-jornais/",
+      "source": "Cifra Club",
+      "artistSlug": "calcinha-preta",
+      "songSlug": "manchete-dos-jornais",
+      "rank": 25,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg"
+    },
+    {
+      "id": "dorgival-dantas-desta",
+      "title": "Destá",
+      "artist": "Dorgival Dantas",
+      "url": "https://www.cifraclub.com.br/dorgival-dantas/desta/",
+      "source": "Cifra Club",
+      "artistSlug": "dorgival-dantas",
+      "songSlug": "desta",
+      "rank": 26,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/9/6/5/0965454face8cc2b07edb3ce0d712fa1-tb4.jpg"
+    },
+    {
+      "id": "limao-com-mel-pra-sempre",
+      "title": "Pra sempre",
+      "artist": "Limão Com Mel",
+      "url": "https://www.cifraclub.com.br/limao-com-mel/pra-sempre/",
+      "source": "Cifra Club",
+      "artistSlug": "limao-com-mel",
+      "songSlug": "pra-sempre",
+      "rank": 27,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/8/a/3/78a32fab4d6134c605db0bd65a5eb268-tb4.jpg"
+    },
+    {
+      "id": "tarcisio-do-acordeon-roxinho",
+      "title": "Roxinho",
+      "artist": "Tarcísio do Acordeon",
+      "url": "https://www.cifraclub.com.br/tarcisio-do-acordeon/roxinho/",
+      "source": "Cifra Club",
+      "artistSlug": "tarcisio-do-acordeon",
+      "songSlug": "roxinho",
+      "rank": 28,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/2/0/a/c20ab6f89fea0913e55ac89034447d3e-tb4.jpg"
+    },
+    {
+      "id": "avioes-do-forro-inquilina",
+      "title": "Inquilina",
+      "artist": "Aviões do Forró",
+      "url": "https://www.cifraclub.com.br/avioes-do-forro/inquilina/",
+      "source": "Cifra Club",
+      "artistSlug": "avioes-do-forro",
+      "songSlug": "inquilina",
+      "rank": 29,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/1/b/011b731cbe8b83808944a0194201f5d9-tb4.jpg"
+    },
+    {
+      "id": "alceu-valenca-girassol",
+      "title": "Girassol",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/girassol/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "girassol",
+      "rank": 30,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "calcinha-preta-liga-pra-mim",
+      "title": "Liga Pra Mim",
+      "artist": "Calcinha Preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/liga-pra-mim/",
+      "source": "Cifra Club",
+      "artistSlug": "calcinha-preta",
+      "songSlug": "liga-pra-mim",
+      "rank": 31,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg"
+    },
+    {
+      "id": "avioes-do-forro-quem-ama-cuida",
+      "title": "Quem Ama Cuida",
+      "artist": "Aviões do Forró",
+      "url": "https://www.cifraclub.com.br/avioes-do-forro/quem-ama-cuida/",
+      "source": "Cifra Club",
+      "artistSlug": "avioes-do-forro",
+      "songSlug": "quem-ama-cuida",
+      "rank": 32,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/1/b/011b731cbe8b83808944a0194201f5d9-tb4.jpg"
+    },
+    {
+      "id": "limao-com-mel-de-janeiro-janeiro",
+      "title": "De Janeiro a Janeiro",
+      "artist": "Limão Com Mel",
+      "url": "https://www.cifraclub.com.br/limao-com-mel/de-janeiro-janeiro/",
+      "source": "Cifra Club",
+      "artistSlug": "limao-com-mel",
+      "songSlug": "de-janeiro-janeiro",
+      "rank": 33,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/8/a/3/78a32fab4d6134c605db0bd65a5eb268-tb4.jpg"
+    },
+    {
+      "id": "calcinha-preta-agora-estou-sofrendo",
+      "title": "Agora estou sofrendo",
+      "artist": "Calcinha Preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/agora-estou-sofrendo/",
+      "source": "Cifra Club",
+      "artistSlug": "calcinha-preta",
+      "songSlug": "agora-estou-sofrendo",
+      "rank": 34,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg"
+    },
+    {
+      "id": "limao-com-mel-porque-nao-ve",
+      "title": "Porque Não Vê",
+      "artist": "Limão Com Mel",
+      "url": "https://www.cifraclub.com.br/limao-com-mel/porque-nao-ve/",
+      "source": "Cifra Club",
+      "artistSlug": "limao-com-mel",
+      "songSlug": "porque-nao-ve",
+      "rank": 35,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/8/a/3/78a32fab4d6134c605db0bd65a5eb268-tb4.jpg"
+    },
+    {
+      "id": "talita-mel-melzinho-part-xand-aviao",
+      "title": "Melzinho (part. Xand Avião)",
+      "artist": "Talita Mel",
+      "url": "https://www.cifraclub.com.br/talita-mel/melzinho-part-xand-aviao/",
+      "source": "Cifra Club",
+      "artistSlug": "talita-mel",
+      "songSlug": "melzinho-part-xand-aviao",
+      "rank": 36,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/5/7/4/5574f9271e450c33df581a41d6669d50-tb4.jpg"
+    },
+    {
+      "id": "banda-magnificos-carta-branca",
+      "title": "Carta Branca",
+      "artist": "Banda Magníficos",
+      "url": "https://www.cifraclub.com.br/banda-magnificos/carta-branca/",
+      "source": "Cifra Club",
+      "artistSlug": "banda-magnificos",
+      "songSlug": "carta-branca",
+      "rank": 37,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/7/7/a/777a948fbe0f8e6862585f9da8188645-tb4.jpg"
+    },
+    {
+      "id": "calcinha-preta-voce-nao-vale-nada",
+      "title": "Você Não Vale Nada",
+      "artist": "Calcinha Preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/voce-nao-vale-nada/",
+      "source": "Cifra Club",
+      "artistSlug": "calcinha-preta",
+      "songSlug": "voce-nao-vale-nada",
+      "rank": 38,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg"
+    },
+    {
+      "id": "alceu-valenca-coracao-bobo",
+      "title": "Coração Bobo",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/coracao-bobo/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "coracao-bobo",
+      "rank": 39,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "wesley-safadao-ar-condicionado-no-15",
+      "title": "Ar Condicionado No 15",
+      "artist": "Wesley Safadão",
+      "url": "https://www.cifraclub.com.br/wesley-safadao/ar-condicionado-no-15/",
+      "source": "Cifra Club",
+      "artistSlug": "wesley-safadao",
+      "songSlug": "ar-condicionado-no-15",
+      "rank": 40,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/7/8/5/a785eac34d544042c4711ae6a6773db7-tb4.jpg"
+    },
+    {
+      "id": "avioes-do-forro-fiquei-sabendo",
+      "title": "Fiquei Sabendo",
+      "artist": "Aviões do Forró",
+      "url": "https://www.cifraclub.com.br/avioes-do-forro/fiquei-sabendo/",
+      "source": "Cifra Club",
+      "artistSlug": "avioes-do-forro",
+      "songSlug": "fiquei-sabendo",
+      "rank": 41,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/1/b/011b731cbe8b83808944a0194201f5d9-tb4.jpg"
+    },
+    {
+      "id": "banda-magnificos-me-usa",
+      "title": "Me usa",
+      "artist": "Banda Magníficos",
+      "url": "https://www.cifraclub.com.br/banda-magnificos/me-usa/",
+      "source": "Cifra Club",
+      "artistSlug": "banda-magnificos",
+      "songSlug": "me-usa",
+      "rank": 42,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/7/7/a/777a948fbe0f8e6862585f9da8188645-tb4.jpg"
+    },
+    {
+      "id": "mastruz-com-leite-meio-dia",
+      "title": "Meio-dia",
+      "artist": "Mastruz Com Leite",
+      "url": "https://www.cifraclub.com.br/mastruz-com-leite/meio-dia/",
+      "source": "Cifra Club",
+      "artistSlug": "mastruz-com-leite",
+      "songSlug": "meio-dia",
+      "rank": 43,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/6/1/0/66105cfa7410f29c4ca346dbf365efd9-tb4.jpg"
+    },
+    {
+      "id": "dorgival-dantas-pra-voce-voltar-pra-mim",
+      "title": "Pra Você Voltar Pra Mim",
+      "artist": "Dorgival Dantas",
+      "url": "https://www.cifraclub.com.br/dorgival-dantas/pra-voce-voltar-pra-mim/",
+      "source": "Cifra Club",
+      "artistSlug": "dorgival-dantas",
+      "songSlug": "pra-voce-voltar-pra-mim",
+      "rank": 44,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/9/6/5/0965454face8cc2b07edb3ce0d712fa1-tb4.jpg"
+    },
+    {
+      "id": "alceu-valenca-como-dois-animais",
+      "title": "Como Dois Animais",
+      "artist": "Alceu Valença",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/como-dois-animais/",
+      "source": "Cifra Club",
+      "artistSlug": "alceu-valenca",
+      "songSlug": "como-dois-animais",
+      "rank": 45,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg"
+    },
+    {
+      "id": "banda-magnificos-verdadeiro-amor",
+      "title": "Verdadeiro Amor",
+      "artist": "Banda Magníficos",
+      "url": "https://www.cifraclub.com.br/banda-magnificos/verdadeiro-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "banda-magnificos",
+      "songSlug": "verdadeiro-amor",
+      "rank": 46,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/7/7/a/777a948fbe0f8e6862585f9da8188645-tb4.jpg"
+    },
+    {
+      "id": "kara-veia-flor-de-flamboyant",
+      "title": "Flor de Flamboyant",
+      "artist": "Kara Véia",
+      "url": "https://www.cifraclub.com.br/kara-veia/flor-de-flamboyant/",
+      "source": "Cifra Club",
+      "artistSlug": "kara-veia",
+      "songSlug": "flor-de-flamboyant",
+      "rank": 47,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/a/d/d/fadd2895befb0aa52c9fff031cf03455-tb4.jpg"
+    },
+    {
+      "id": "calcinha-preta-um-novo-amor",
+      "title": "Um Novo Amor",
+      "artist": "Calcinha Preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/um-novo-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "calcinha-preta",
+      "songSlug": "um-novo-amor",
+      "rank": 48,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg"
+    },
+    {
+      "id": "wesley-safadao-aquele-1",
+      "title": "Aquele 1%",
+      "artist": "Wesley Safadão",
+      "url": "https://www.cifraclub.com.br/wesley-safadao/aquele-1/",
+      "source": "Cifra Club",
+      "artistSlug": "wesley-safadao",
+      "songSlug": "aquele-1",
+      "rank": 49,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/7/8/5/a785eac34d544042c4711ae6a6773db7-tb4.jpg"
+    },
+    {
+      "id": "avioes-do-forro-risca-faca",
+      "title": "Risca Faca",
+      "artist": "Aviões do Forró",
+      "url": "https://www.cifraclub.com.br/avioes-do-forro/risca-faca/",
+      "source": "Cifra Club",
+      "artistSlug": "avioes-do-forro",
+      "songSlug": "risca-faca",
+      "rank": 50,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/1/b/011b731cbe8b83808944a0194201f5d9-tb4.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-alceu-valenca",
+      "name": "Alceu Valença",
+      "slug": "alceu-valenca",
+      "url": "https://www.cifraclub.com.br/alceu-valenca/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/2/8/5c28fb82965f65868723a048efb6d7fe-tb4.jpg",
+      "views": 287736
+    },
+    {
+      "id": "artist-calcinha-preta",
+      "name": "Calcinha Preta",
+      "slug": "calcinha-preta",
+      "url": "https://www.cifraclub.com.br/calcinha-preta/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/6/a/0/36a0aa8cacb734f5f59f699f2f6d4bb6-tb4.jpg",
+      "views": 169584
+    },
+    {
+      "id": "artist-limao-com-mel",
+      "name": "Limão Com Mel",
+      "slug": "limao-com-mel",
+      "url": "https://www.cifraclub.com.br/limao-com-mel/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/8/a/3/78a32fab4d6134c605db0bd65a5eb268-tb4.jpg",
+      "views": 68904
+    },
+    {
+      "id": "artist-desejo-de-menina",
+      "name": "Desejo de Menina",
+      "slug": "desejo-de-menina",
+      "url": "https://www.cifraclub.com.br/desejo-de-menina/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/3/f/0/e3f044496a577fe397a4b982eca18ee9-tb4.jpg",
+      "views": 62576
+    },
+    {
+      "id": "artist-tarcisio-do-acordeon",
+      "name": "Tarcísio do Acordeon",
+      "slug": "tarcisio-do-acordeon",
+      "url": "https://www.cifraclub.com.br/tarcisio-do-acordeon/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/2/0/a/c20ab6f89fea0913e55ac89034447d3e-tb4.jpg",
+      "views": 41824
+    },
+    {
+      "id": "artist-zezo",
+      "name": "Zezo",
+      "slug": "zezo",
+      "url": "https://www.cifraclub.com.br/zezo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/4/e/794e402ca56b72d6c88633ae7fd688db-tb4.jpg",
+      "views": 37272
+    },
+    {
+      "id": "artist-wesley-safadao",
+      "name": "Wesley Safadão",
+      "slug": "wesley-safadao",
+      "url": "https://www.cifraclub.com.br/wesley-safadao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/7/8/5/a785eac34d544042c4711ae6a6773db7-tb4.jpg",
+      "views": 37192
+    },
+    {
+      "id": "artist-dorgival-dantas",
+      "name": "Dorgival Dantas",
+      "slug": "dorgival-dantas",
+      "url": "https://www.cifraclub.com.br/dorgival-dantas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/9/6/5/0965454face8cc2b07edb3ce0d712fa1-tb4.jpg",
+      "views": 30832
+    },
+    {
+      "id": "artist-os-nonatos",
+      "name": "Os Nonatos",
+      "slug": "os-nonatos",
+      "url": "https://www.cifraclub.com.br/os-nonatos/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 26864
+    },
+    {
+      "id": "artist-leo-foguete",
+      "name": "Léo Foguete",
+      "slug": "leo-foguete",
+      "url": "https://www.cifraclub.com.br/leo-foguete/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/6/e/1/f6e1a4cedc8892df0c6237c883936e34-tb4.jpg",
+      "views": 21808
+    },
+    {
+      "id": "artist-mastruz-com-leite",
+      "name": "Mastruz Com Leite",
+      "slug": "mastruz-com-leite",
+      "url": "https://www.cifraclub.com.br/mastruz-com-leite/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/6/1/0/66105cfa7410f29c4ca346dbf365efd9-tb4.jpg",
+      "views": 20824
+    },
+    {
+      "id": "artist-vicente-nery",
+      "name": "Vicente Nery",
+      "slug": "vicente-nery",
+      "url": "https://www.cifraclub.com.br/vicente-nery/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/c/6/f/fc6f3969ca98e1106f864e312525353c-tb4.jpg",
+      "views": 18448
+    },
+    {
+      "id": "artist-avioes-do-forro",
+      "name": "Aviões do Forró",
+      "slug": "avioes-do-forro",
+      "url": "https://www.cifraclub.com.br/avioes-do-forro/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/1/b/011b731cbe8b83808944a0194201f5d9-tb4.jpg",
+      "views": 17860
+    },
+    {
+      "id": "artist-guilherme-silva",
+      "name": "Guilherme Silva",
+      "slug": "guilherme-silva",
+      "url": "https://www.cifraclub.com.br/guilherme-silva/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/b/4/f/3b4ff0c075351628b234f21707e9b4f6-tb4.jpg",
+      "views": 8784
+    },
+    {
+      "id": "artist-moleca-100-vergonha",
+      "name": "Moleca 100 Vergonha",
+      "slug": "moleca-100-vergonha",
+      "url": "https://www.cifraclub.com.br/moleca-100-vergonha/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/2/7/0/e27055e5ec8bcce18727517c923a4dbf-tb4.jpg",
+      "views": 7080
+    },
+    {
+      "id": "artist-forrozao-tropikalia",
+      "name": "Forrozão Tropykália",
+      "slug": "forrozao-tropikalia",
+      "url": "https://www.cifraclub.com.br/forrozao-tropikalia/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/b/1/f/6b1f3499d253a4d928f17bd75df287a1-tb4.jpg",
+      "views": 6404
+    },
+    {
+      "id": "artist-elba-ramalho",
+      "name": "Elba Ramalho",
+      "slug": "elba-ramalho",
+      "url": "https://www.cifraclub.com.br/elba-ramalho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/b/a/2/aba24ce32a7df5d1c69195b9950728f3-tb4.jpg",
+      "views": 5196
+    },
+    {
+      "id": "artist-banda-magnificos",
+      "name": "Banda Magníficos",
+      "slug": "banda-magnificos",
+      "url": "https://www.cifraclub.com.br/banda-magnificos/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/7/7/a/777a948fbe0f8e6862585f9da8188645-tb4.jpg",
+      "views": 4964
+    },
+    {
+      "id": "artist-santanna",
+      "name": "Santanna O Cantador",
+      "slug": "santanna",
+      "url": "https://www.cifraclub.com.br/santanna/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/9/f/5d9f42b1d9a97a068aea98cf1e290818-tb4.jpg",
+      "views": 4608
+    },
+    {
+      "id": "artist-josue-bom-de-faixa",
+      "name": "Josué Bom de Faixa",
+      "slug": "josue-bom-de-faixa",
+      "url": "https://www.cifraclub.com.br/josue-bom-de-faixa/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/1/a/2/41a26918229ccf36d957823f87d8a721-tb4.jpg",
+      "views": 4324
+    },
+    {
+      "id": "artist-vitinho-imperador",
+      "name": "Vitinho Imperador",
+      "slug": "vitinho-imperador",
+      "url": "https://www.cifraclub.com.br/vitinho-imperador/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/0/7/a/407a63079da08f659fe1dc9b382645e1-tb4.jpg",
+      "views": 4040
+    },
+    {
+      "id": "artist-netto-brito",
+      "name": "Netto Brito",
+      "slug": "netto-brito",
+      "url": "https://www.cifraclub.com.br/netto-brito/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/e/3/74e36088156dc7d9d2da5130ed5654e3-tb4.jpg",
+      "views": 3400
+    },
+    {
+      "id": "artist-gatinha-manhosa",
+      "name": "Gatinha Manhosa",
+      "slug": "gatinha-manhosa",
+      "url": "https://www.cifraclub.com.br/gatinha-manhosa/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/c/8/3/1c83f29dfdf992c3f1f6fce99f7cfaa1-tb4.jpg",
+      "views": 3376
+    },
+    {
+      "id": "artist-gabriel-diniz",
+      "name": "Gabriel Diniz",
+      "slug": "gabriel-diniz",
+      "url": "https://www.cifraclub.com.br/gabriel-diniz/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/2/4/9/e24900c78e94bd2f6fd9595479345abc-tb4.jpg",
+      "views": 3218
+    },
+    {
+      "id": "artist-kara-veia",
+      "name": "Kara Véia",
+      "slug": "kara-veia",
+      "url": "https://www.cifraclub.com.br/kara-veia/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/a/d/d/fadd2895befb0aa52c9fff031cf03455-tb4.jpg",
+      "views": 2954
+    },
+    {
+      "id": "artist-rasta-chinela",
+      "name": "Rasta Chinela",
+      "slug": "rasta-chinela",
+      "url": "https://www.cifraclub.com.br/rasta-chinela/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/d/4/0/8d402245ca1ece549f8366f9c4753ee5-tb4.jpg",
+      "views": 2880
+    },
+    {
+      "id": "artist-circulado-de-fulo",
+      "name": "Circuladô De Fulô",
+      "slug": "circulado-de-fulo",
+      "url": "https://www.cifraclub.com.br/circulado-de-fulo/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 2868
+    },
+    {
+      "id": "artist-saia-rodada",
+      "name": "Saia Rodada",
+      "slug": "saia-rodada",
+      "url": "https://www.cifraclub.com.br/saia-rodada/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/8/f/9/38f99c71a0288d07db9b8b457890e53f-tb4.jpg",
+      "views": 2818
+    },
+    {
+      "id": "artist-flavio-leandro",
+      "name": "Flávio Leandro",
+      "slug": "flavio-leandro",
+      "url": "https://www.cifraclub.com.br/flavio-leandro/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/8/c/9/28c9d9428b6fcfbb94e1e06c3b31c30c-tb4.jpg",
+      "views": 2426
+    },
+    {
+      "id": "artist-petrucio-amorim",
+      "name": "Petrúcio Amorim",
+      "slug": "petrucio-amorim",
+      "url": "https://www.cifraclub.com.br/petrucio-amorim/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 2124
+    }
+  ]
+}

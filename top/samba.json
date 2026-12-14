@@ -1,0 +1,799 @@
+{
+  "source": "Cifra Club",
+  "genre": "samba",
+  "generatedAt": "2026-12-14T15:28:20.301Z",
+  "songs": [
+    {
+      "id": "alcione-voce-me-vira-cabeca",
+      "title": "Você Me Vira a Cabeça",
+      "artist": "Alcione",
+      "url": "https://www.cifraclub.com.br/alcione/voce-me-vira-cabeca/",
+      "source": "Cifra Club",
+      "artistSlug": "alcione",
+      "songSlug": "voce-me-vira-cabeca",
+      "rank": 1,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/1/4/ad141f86f88a917d1385d56479ff8024-tb4.jpg"
+    },
+    {
+      "id": "adoniran-barbosa-trem-das-onze",
+      "title": "Trem das Onze",
+      "artist": "Adoniran Barbosa",
+      "url": "https://www.cifraclub.com.br/adoniran-barbosa/trem-das-onze/",
+      "source": "Cifra Club",
+      "artistSlug": "adoniran-barbosa",
+      "songSlug": "trem-das-onze",
+      "rank": 2,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/0/7/4/8074639595b9b5f2caa310990c0acf47-tb4.jpg"
+    },
+    {
+      "id": "alcione-a-loba",
+      "title": "A Loba",
+      "artist": "Alcione",
+      "url": "https://www.cifraclub.com.br/alcione/a-loba/",
+      "source": "Cifra Club",
+      "artistSlug": "alcione",
+      "songSlug": "a-loba",
+      "rank": 3,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/1/4/ad141f86f88a917d1385d56479ff8024-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-eu-voce-sempre",
+      "title": "Eu e Você Sempre",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/eu-voce-sempre/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "eu-voce-sempre",
+      "rank": 4,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "alcione-nao-deixe-samba-morrer",
+      "title": "Não Deixe O Samba Morrer",
+      "artist": "Alcione",
+      "url": "https://www.cifraclub.com.br/alcione/nao-deixe-samba-morrer/",
+      "source": "Cifra Club",
+      "artistSlug": "alcione",
+      "songSlug": "nao-deixe-samba-morrer",
+      "rank": 5,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/1/4/ad141f86f88a917d1385d56479ff8024-tb4.jpg"
+    },
+    {
+      "id": "cartola-preciso-me-encontrar",
+      "title": "Preciso Me Encontrar",
+      "artist": "Cartola",
+      "url": "https://www.cifraclub.com.br/cartola/preciso-me-encontrar/",
+      "source": "Cifra Club",
+      "artistSlug": "cartola",
+      "songSlug": "preciso-me-encontrar",
+      "rank": 6,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/0/e/700eb2e728930d12214ec84b69ea8ca7-tb4.jpg"
+    },
+    {
+      "id": "benito-di-paula-retalhos-de-cetim",
+      "title": "Retalhos de Cetim",
+      "artist": "Benito Di Paula",
+      "url": "https://www.cifraclub.com.br/benito-di-paula/retalhos-de-cetim/",
+      "source": "Cifra Club",
+      "artistSlug": "benito-di-paula",
+      "songSlug": "retalhos-de-cetim",
+      "rank": 7,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/b/4/08b42d2cf6db844bc09695e3eba1cfaf-tb4.jpg"
+    },
+    {
+      "id": "cartola-o-mundo-um-moinho",
+      "title": "O Mundo É Um Moinho",
+      "artist": "Cartola",
+      "url": "https://www.cifraclub.com.br/cartola/o-mundo-um-moinho/",
+      "source": "Cifra Club",
+      "artistSlug": "cartola",
+      "songSlug": "o-mundo-um-moinho",
+      "rank": 8,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/0/e/700eb2e728930d12214ec84b69ea8ca7-tb4.jpg"
+    },
+    {
+      "id": "alcione-o-que-eu-faco-amanha",
+      "title": "O Que Eu Faço Amanhã",
+      "artist": "Alcione",
+      "url": "https://www.cifraclub.com.br/alcione/o-que-eu-faco-amanha/",
+      "source": "Cifra Club",
+      "artistSlug": "alcione",
+      "songSlug": "o-que-eu-faco-amanha",
+      "rank": 9,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/1/4/ad141f86f88a917d1385d56479ff8024-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-lucidez",
+      "title": "Lucidez",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/lucidez/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "lucidez",
+      "rank": 10,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "beth-carvalho-andanca",
+      "title": "Andança",
+      "artist": "Beth Carvalho",
+      "url": "https://www.cifraclub.com.br/beth-carvalho/andanca/",
+      "source": "Cifra Club",
+      "artistSlug": "beth-carvalho",
+      "songSlug": "andanca",
+      "rank": 11,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/e/6/2/de629516245264dc2083087b9deb6ccf-tb4.jpg"
+    },
+    {
+      "id": "almir-guineto-conselho",
+      "title": "Conselho",
+      "artist": "Almir Guineto",
+      "url": "https://www.cifraclub.com.br/almir-guineto/conselho/",
+      "source": "Cifra Club",
+      "artistSlug": "almir-guineto",
+      "songSlug": "conselho",
+      "rank": 12,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/f/4/b/ff4b17b070a887bbdee8c7306dd76f71-tb4.jpg"
+    },
+    {
+      "id": "alcione-sufoco",
+      "title": "Sufoco",
+      "artist": "Alcione",
+      "url": "https://www.cifraclub.com.br/alcione/sufoco/",
+      "source": "Cifra Club",
+      "artistSlug": "alcione",
+      "songSlug": "sufoco",
+      "rank": 13,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/1/4/ad141f86f88a917d1385d56479ff8024-tb4.jpg"
+    },
+    {
+      "id": "arlindo-cruz-nos-bracos-da-batucada",
+      "title": "Nos Braços da Batucada",
+      "artist": "Arlindo Cruz",
+      "url": "https://www.cifraclub.com.br/arlindo-cruz/nos-bracos-da-batucada/",
+      "source": "Cifra Club",
+      "artistSlug": "arlindo-cruz",
+      "songSlug": "nos-bracos-da-batucada",
+      "rank": 14,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/8/9/6/68966c5fb0eb755cccf23719b2de242f-tb4.jpg"
+    },
+    {
+      "id": "thiago-brito-ezequiel-47",
+      "title": "Ezequiel 47",
+      "artist": "Thiago Brito",
+      "url": "https://www.cifraclub.com.br/thiago-brito/ezequiel-47/",
+      "source": "Cifra Club",
+      "artistSlug": "thiago-brito",
+      "songSlug": "ezequiel-47",
+      "rank": 15,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/8/6/9/c869f9671549f77c1e10302f5fe6923a-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-coisa-de-pele",
+      "title": "Coisa de Pele",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/coisa-de-pele/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "coisa-de-pele",
+      "rank": 16,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "fundo-de-quintal-o-show-tem-que-continuar",
+      "title": "O Show Tem Que Continuar",
+      "artist": "Grupo Fundo de Quintal",
+      "url": "https://www.cifraclub.com.br/fundo-de-quintal/o-show-tem-que-continuar/",
+      "source": "Cifra Club",
+      "artistSlug": "fundo-de-quintal",
+      "songSlug": "o-show-tem-que-continuar",
+      "rank": 17,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/e/7/5ce700e875f543d2470b82a20ca90cb0-tb4.jpg"
+    },
+    {
+      "id": "zeca-pagodinho-maneiras",
+      "title": "Maneiras",
+      "artist": "Zeca Pagodinho",
+      "url": "https://www.cifraclub.com.br/zeca-pagodinho/maneiras/",
+      "source": "Cifra Club",
+      "artistSlug": "zeca-pagodinho",
+      "songSlug": "maneiras",
+      "rank": 18,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/3/3/d/933d4974067d0f786af445f2c66f00c3-tb4.jpg"
+    },
+    {
+      "id": "arlindo-cruz-sera-que-amor",
+      "title": "Será Que É Amor",
+      "artist": "Arlindo Cruz",
+      "url": "https://www.cifraclub.com.br/arlindo-cruz/sera-que-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "arlindo-cruz",
+      "songSlug": "sera-que-amor",
+      "rank": 19,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/8/9/6/68966c5fb0eb755cccf23719b2de242f-tb4.jpg"
+    },
+    {
+      "id": "arlindo-cruz-o-meu-lugar",
+      "title": "Meu Lugar",
+      "artist": "Arlindo Cruz",
+      "url": "https://www.cifraclub.com.br/arlindo-cruz/o-meu-lugar/",
+      "source": "Cifra Club",
+      "artistSlug": "arlindo-cruz",
+      "songSlug": "o-meu-lugar",
+      "rank": 20,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/8/9/6/68966c5fb0eb755cccf23719b2de242f-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-falsa-consideracao",
+      "title": "Falsa consideração",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/falsa-consideracao/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "falsa-consideracao",
+      "rank": 21,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "beth-carvalho-agua-de-chuva-no-mar",
+      "title": "Agua de Chuva No Mar",
+      "artist": "Beth Carvalho",
+      "url": "https://www.cifraclub.com.br/beth-carvalho/agua-de-chuva-no-mar/",
+      "source": "Cifra Club",
+      "artistSlug": "beth-carvalho",
+      "songSlug": "agua-de-chuva-no-mar",
+      "rank": 22,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/e/6/2/de629516245264dc2083087b9deb6ccf-tb4.jpg"
+    },
+    {
+      "id": "diogo-nogueira-pe-na-areia",
+      "title": "Pé Na Areia",
+      "artist": "Diogo Nogueira",
+      "url": "https://www.cifraclub.com.br/diogo-nogueira/pe-na-areia/",
+      "source": "Cifra Club",
+      "artistSlug": "diogo-nogueira",
+      "songSlug": "pe-na-areia",
+      "rank": 23,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/d/3/a/ed3a214ac4686fe8766bf5a56c7a5102-tb4.jpg"
+    },
+    {
+      "id": "adoniran-barbosa-tiro-ao-alvaro",
+      "title": "Tiro ao Álvaro",
+      "artist": "Adoniran Barbosa",
+      "url": "https://www.cifraclub.com.br/adoniran-barbosa/tiro-ao-alvaro/",
+      "source": "Cifra Club",
+      "artistSlug": "adoniran-barbosa",
+      "songSlug": "tiro-ao-alvaro",
+      "rank": 24,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/0/7/4/8074639595b9b5f2caa310990c0acf47-tb4.jpg"
+    },
+    {
+      "id": "reinaldo-problema-emocional",
+      "title": "Problema Emocional",
+      "artist": "Reinaldo",
+      "url": "https://www.cifraclub.com.br/reinaldo/problema-emocional/",
+      "source": "Cifra Club",
+      "artistSlug": "reinaldo",
+      "songSlug": "problema-emocional",
+      "rank": 25,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/c/a/0/2ca09240e9e957296d131fd12389e8c7-tb4.jpg"
+    },
+    {
+      "id": "pixinguinha-carinhoso",
+      "title": "Carinhoso",
+      "artist": "Pixinguinha",
+      "url": "https://www.cifraclub.com.br/pixinguinha/carinhoso/",
+      "source": "Cifra Club",
+      "artistSlug": "pixinguinha",
+      "songSlug": "carinhoso",
+      "rank": 26,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "martinho-da-vila-mulheres",
+      "title": "Mulheres",
+      "artist": "Martinho da Vila",
+      "url": "https://www.cifraclub.com.br/martinho-da-vila/mulheres/",
+      "source": "Cifra Club",
+      "artistSlug": "martinho-da-vila",
+      "songSlug": "mulheres",
+      "rank": 27,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/5/7/3/e57344fcba210c6bbe8cbbdfd3842cc9-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-feitio-de-paixao",
+      "title": "Feitio de Paixão",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/feitio-de-paixao/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "feitio-de-paixao",
+      "rank": 28,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "zeca-pagodinho-deixa-vida-me-levar",
+      "title": "Deixa a Vida Me Levar",
+      "artist": "Zeca Pagodinho",
+      "url": "https://www.cifraclub.com.br/zeca-pagodinho/deixa-vida-me-levar/",
+      "source": "Cifra Club",
+      "artistSlug": "zeca-pagodinho",
+      "songSlug": "deixa-vida-me-levar",
+      "rank": 29,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/3/3/d/933d4974067d0f786af445f2c66f00c3-tb4.jpg"
+    },
+    {
+      "id": "mumuzinho-fulminante",
+      "title": "Fulminante",
+      "artist": "Mumuzinho",
+      "url": "https://www.cifraclub.com.br/mumuzinho/fulminante/",
+      "source": "Cifra Club",
+      "artistSlug": "mumuzinho",
+      "songSlug": "fulminante",
+      "rank": 30,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/7/b/c/77bc8a09ade02acb9aaed573aa3e84b7-tb4.jpg"
+    },
+    {
+      "id": "os-originais-do-samba-esperancas-perdidas",
+      "title": "Esperanças Perdidas",
+      "artist": "Os Originais do Samba",
+      "url": "https://www.cifraclub.com.br/os-originais-do-samba/esperancas-perdidas/",
+      "source": "Cifra Club",
+      "artistSlug": "os-originais-do-samba",
+      "songSlug": "esperancas-perdidas",
+      "rank": 31,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/f/a/e/bfaef58d47e8083704eafb5d24f0e4dc-tb4.jpg"
+    },
+    {
+      "id": "zeca-pagodinho-mais-feliz",
+      "title": "Mais Feliz",
+      "artist": "Zeca Pagodinho",
+      "url": "https://www.cifraclub.com.br/zeca-pagodinho/mais-feliz/",
+      "source": "Cifra Club",
+      "artistSlug": "zeca-pagodinho",
+      "songSlug": "mais-feliz",
+      "rank": 32,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/3/3/d/933d4974067d0f786af445f2c66f00c3-tb4.jpg"
+    },
+    {
+      "id": "fundo-de-quintal-a-amizade",
+      "title": "A Amizade",
+      "artist": "Grupo Fundo de Quintal",
+      "url": "https://www.cifraclub.com.br/fundo-de-quintal/a-amizade/",
+      "source": "Cifra Club",
+      "artistSlug": "fundo-de-quintal",
+      "songSlug": "a-amizade",
+      "rank": 33,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/e/7/5ce700e875f543d2470b82a20ca90cb0-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-papel-de-pao",
+      "title": "Papel de pão",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/papel-de-pao/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "papel-de-pao",
+      "rank": 34,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "benito-di-paula-ah-como-eu-amei",
+      "title": "Ah! Como Eu Amei",
+      "artist": "Benito Di Paula",
+      "url": "https://www.cifraclub.com.br/benito-di-paula/ah-como-eu-amei/",
+      "source": "Cifra Club",
+      "artistSlug": "benito-di-paula",
+      "songSlug": "ah-como-eu-amei",
+      "rank": 35,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/b/4/08b42d2cf6db844bc09695e3eba1cfaf-tb4.jpg"
+    },
+    {
+      "id": "aline-silva-em-nome-de-jesus",
+      "title": "Em Nome de Jesus",
+      "artist": "Aline Silva",
+      "url": "https://www.cifraclub.com.br/aline-silva/em-nome-de-jesus/",
+      "source": "Cifra Club",
+      "artistSlug": "aline-silva",
+      "songSlug": "em-nome-de-jesus",
+      "rank": 36,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "almir-guineto-insensato-destino",
+      "title": "Insensato Destino",
+      "artist": "Almir Guineto",
+      "url": "https://www.cifraclub.com.br/almir-guineto/insensato-destino/",
+      "source": "Cifra Club",
+      "artistSlug": "almir-guineto",
+      "songSlug": "insensato-destino",
+      "rank": 37,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/f/4/b/ff4b17b070a887bbdee8c7306dd76f71-tb4.jpg"
+    },
+    {
+      "id": "benito-di-paula-do-jeito-que-vida-quer",
+      "title": "Do Jeito Que a Vida Quer",
+      "artist": "Benito Di Paula",
+      "url": "https://www.cifraclub.com.br/benito-di-paula/do-jeito-que-vida-quer/",
+      "source": "Cifra Club",
+      "artistSlug": "benito-di-paula",
+      "songSlug": "do-jeito-que-vida-quer",
+      "rank": 38,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/b/4/08b42d2cf6db844bc09695e3eba1cfaf-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-malandro",
+      "title": "Malandro",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/malandro/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "malandro",
+      "rank": 39,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "katinguele-recado-minha-amada",
+      "title": "Recado à minha amada",
+      "artist": "Katinguelê",
+      "url": "https://www.cifraclub.com.br/katinguele/recado-minha-amada/",
+      "source": "Cifra Club",
+      "artistSlug": "katinguele",
+      "songSlug": "recado-minha-amada",
+      "rank": 40,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/0/8/7/e087f8a2ae1a142ab015de964d12436b-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-ja-e",
+      "title": "Ja é",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/ja-e/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "ja-e",
+      "rank": 41,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "zeca-pagodinho-vacilao",
+      "title": "Vacilão",
+      "artist": "Zeca Pagodinho",
+      "url": "https://www.cifraclub.com.br/zeca-pagodinho/vacilao/",
+      "source": "Cifra Club",
+      "artistSlug": "zeca-pagodinho",
+      "songSlug": "vacilao",
+      "rank": 42,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/3/3/d/933d4974067d0f786af445f2c66f00c3-tb4.jpg"
+    },
+    {
+      "id": "benito-di-paula-amigo-do-sol-amigo-da-lua-19754",
+      "title": "Amigo do Sol, Amigo da Lua",
+      "artist": "Benito Di Paula",
+      "url": "https://www.cifraclub.com.br/benito-di-paula/amigo-do-sol-amigo-da-lua-19754/",
+      "source": "Cifra Club",
+      "artistSlug": "benito-di-paula",
+      "songSlug": "amigo-do-sol-amigo-da-lua-19754",
+      "rank": 43,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/b/4/08b42d2cf6db844bc09695e3eba1cfaf-tb4.jpg"
+    },
+    {
+      "id": "reinaldo-sonhos",
+      "title": "Sonhos",
+      "artist": "Reinaldo",
+      "url": "https://www.cifraclub.com.br/reinaldo/sonhos/",
+      "source": "Cifra Club",
+      "artistSlug": "reinaldo",
+      "songSlug": "sonhos",
+      "rank": 44,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/c/a/0/2ca09240e9e957296d131fd12389e8c7-tb4.jpg"
+    },
+    {
+      "id": "paulinho-da-viola-foi-um-rio-que-passou-em-minha-vida",
+      "title": "Foi Um Rio Que Passou Em Minha Vida",
+      "artist": "Paulinho da Viola",
+      "url": "https://www.cifraclub.com.br/paulinho-da-viola/foi-um-rio-que-passou-em-minha-vida/",
+      "source": "Cifra Club",
+      "artistSlug": "paulinho-da-viola",
+      "songSlug": "foi-um-rio-que-passou-em-minha-vida",
+      "rank": 45,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/a/3/d/1a3d576126ade58fd5e42f1453dd953e-tb4.jpg"
+    },
+    {
+      "id": "zeca-pagodinho-verdade",
+      "title": "Verdade",
+      "artist": "Zeca Pagodinho",
+      "url": "https://www.cifraclub.com.br/zeca-pagodinho/verdade/",
+      "source": "Cifra Club",
+      "artistSlug": "zeca-pagodinho",
+      "songSlug": "verdade",
+      "rank": 46,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/3/3/d/933d4974067d0f786af445f2c66f00c3-tb4.jpg"
+    },
+    {
+      "id": "beth-carvalho-sem-ataque-sem-defesa",
+      "title": "Sem Ataque e Sem Defesa",
+      "artist": "Beth Carvalho",
+      "url": "https://www.cifraclub.com.br/beth-carvalho/sem-ataque-sem-defesa/",
+      "source": "Cifra Club",
+      "artistSlug": "beth-carvalho",
+      "songSlug": "sem-ataque-sem-defesa",
+      "rank": 47,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/e/6/2/de629516245264dc2083087b9deb6ccf-tb4.jpg"
+    },
+    {
+      "id": "jorge-aragao-enredo-do-meu-samba",
+      "title": "Enredo Do Meu Samba",
+      "artist": "Jorge Aragão",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/enredo-do-meu-samba/",
+      "source": "Cifra Club",
+      "artistSlug": "jorge-aragao",
+      "songSlug": "enredo-do-meu-samba",
+      "rank": 48,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg"
+    },
+    {
+      "id": "alcione-novo-endereco",
+      "title": "Novo Endereço",
+      "artist": "Alcione",
+      "url": "https://www.cifraclub.com.br/alcione/novo-endereco/",
+      "source": "Cifra Club",
+      "artistSlug": "alcione",
+      "songSlug": "novo-endereco",
+      "rank": 49,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/1/4/ad141f86f88a917d1385d56479ff8024-tb4.jpg"
+    },
+    {
+      "id": "reinaldo-retrato-cantado-de-um-amor",
+      "title": "Retrato Cantado de Um Amor",
+      "artist": "Reinaldo",
+      "url": "https://www.cifraclub.com.br/reinaldo/retrato-cantado-de-um-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "reinaldo",
+      "songSlug": "retrato-cantado-de-um-amor",
+      "rank": 50,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/c/a/0/2ca09240e9e957296d131fd12389e8c7-tb4.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-alcione",
+      "name": "Alcione",
+      "slug": "alcione",
+      "url": "https://www.cifraclub.com.br/alcione/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/1/4/ad141f86f88a917d1385d56479ff8024-tb4.jpg",
+      "views": 316024
+    },
+    {
+      "id": "artist-jorge-aragao",
+      "name": "Jorge Aragão",
+      "slug": "jorge-aragao",
+      "url": "https://www.cifraclub.com.br/jorge-aragao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/2/b/f/42bf869574516a9ca90355684c10f1a2-tb4.jpg",
+      "views": 221176
+    },
+    {
+      "id": "artist-fundo-de-quintal",
+      "name": "Grupo Fundo de Quintal",
+      "slug": "fundo-de-quintal",
+      "url": "https://www.cifraclub.com.br/fundo-de-quintal/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/e/7/5ce700e875f543d2470b82a20ca90cb0-tb4.jpg",
+      "views": 170656
+    },
+    {
+      "id": "artist-zeca-pagodinho",
+      "name": "Zeca Pagodinho",
+      "slug": "zeca-pagodinho",
+      "url": "https://www.cifraclub.com.br/zeca-pagodinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/3/3/d/933d4974067d0f786af445f2c66f00c3-tb4.jpg",
+      "views": 160824
+    },
+    {
+      "id": "artist-arlindo-cruz",
+      "name": "Arlindo Cruz",
+      "slug": "arlindo-cruz",
+      "url": "https://www.cifraclub.com.br/arlindo-cruz/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/8/9/6/68966c5fb0eb755cccf23719b2de242f-tb4.jpg",
+      "views": 122208
+    },
+    {
+      "id": "artist-cartola",
+      "name": "Cartola",
+      "slug": "cartola",
+      "url": "https://www.cifraclub.com.br/cartola/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/0/e/700eb2e728930d12214ec84b69ea8ca7-tb4.jpg",
+      "views": 102808
+    },
+    {
+      "id": "artist-adoniran-barbosa",
+      "name": "Adoniran Barbosa",
+      "slug": "adoniran-barbosa",
+      "url": "https://www.cifraclub.com.br/adoniran-barbosa/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/0/7/4/8074639595b9b5f2caa310990c0acf47-tb4.jpg",
+      "views": 89072
+    },
+    {
+      "id": "artist-benito-di-paula",
+      "name": "Benito Di Paula",
+      "slug": "benito-di-paula",
+      "url": "https://www.cifraclub.com.br/benito-di-paula/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/b/4/08b42d2cf6db844bc09695e3eba1cfaf-tb4.jpg",
+      "views": 71224
+    },
+    {
+      "id": "artist-martinho-da-vila",
+      "name": "Martinho da Vila",
+      "slug": "martinho-da-vila",
+      "url": "https://www.cifraclub.com.br/martinho-da-vila/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/5/7/3/e57344fcba210c6bbe8cbbdfd3842cc9-tb4.jpg",
+      "views": 64448
+    },
+    {
+      "id": "artist-beth-carvalho",
+      "name": "Beth Carvalho",
+      "slug": "beth-carvalho",
+      "url": "https://www.cifraclub.com.br/beth-carvalho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/e/6/2/de629516245264dc2083087b9deb6ccf-tb4.jpg",
+      "views": 62304
+    },
+    {
+      "id": "artist-reinaldo",
+      "name": "Reinaldo",
+      "slug": "reinaldo",
+      "url": "https://www.cifraclub.com.br/reinaldo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/c/a/0/2ca09240e9e957296d131fd12389e8c7-tb4.jpg",
+      "views": 49792
+    },
+    {
+      "id": "artist-almir-guineto",
+      "name": "Almir Guineto",
+      "slug": "almir-guineto",
+      "url": "https://www.cifraclub.com.br/almir-guineto/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/f/4/b/ff4b17b070a887bbdee8c7306dd76f71-tb4.jpg",
+      "views": 46216
+    },
+    {
+      "id": "artist-mumuzinho",
+      "name": "Mumuzinho",
+      "slug": "mumuzinho",
+      "url": "https://www.cifraclub.com.br/mumuzinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/7/b/c/77bc8a09ade02acb9aaed573aa3e84b7-tb4.jpg",
+      "views": 27560
+    },
+    {
+      "id": "artist-paulinho-da-viola",
+      "name": "Paulinho da Viola",
+      "slug": "paulinho-da-viola",
+      "url": "https://www.cifraclub.com.br/paulinho-da-viola/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/a/3/d/1a3d576126ade58fd5e42f1453dd953e-tb4.jpg",
+      "views": 25856
+    },
+    {
+      "id": "artist-thiago-brito",
+      "name": "Thiago Brito",
+      "slug": "thiago-brito",
+      "url": "https://www.cifraclub.com.br/thiago-brito/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/8/6/9/c869f9671549f77c1e10302f5fe6923a-tb4.jpg",
+      "views": 18744
+    },
+    {
+      "id": "artist-katinguele",
+      "name": "Katinguelê",
+      "slug": "katinguele",
+      "url": "https://www.cifraclub.com.br/katinguele/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/0/8/7/e087f8a2ae1a142ab015de964d12436b-tb4.jpg",
+      "views": 18128
+    },
+    {
+      "id": "artist-os-originais-do-samba",
+      "name": "Os Originais do Samba",
+      "slug": "os-originais-do-samba",
+      "url": "https://www.cifraclub.com.br/os-originais-do-samba/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/f/a/e/bfaef58d47e8083704eafb5d24f0e4dc-tb4.jpg",
+      "views": 16408
+    },
+    {
+      "id": "artist-diogo-nogueira",
+      "name": "Diogo Nogueira",
+      "slug": "diogo-nogueira",
+      "url": "https://www.cifraclub.com.br/diogo-nogueira/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/d/3/a/ed3a214ac4686fe8766bf5a56c7a5102-tb4.jpg",
+      "views": 14572
+    },
+    {
+      "id": "artist-bezerra-da-silva",
+      "name": "Bezerra da Silva",
+      "slug": "bezerra-da-silva",
+      "url": "https://www.cifraclub.com.br/bezerra-da-silva/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/a/a/b/daab4f4a0da198770f628640edce3ce5-tb4.jpg",
+      "views": 9944
+    },
+    {
+      "id": "artist-joao-nogueira",
+      "name": "João Nogueira",
+      "slug": "joao-nogueira",
+      "url": "https://www.cifraclub.com.br/joao-nogueira/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/1/c/f/d1cf61a6cbe82d13ffbd8b52cca69c0f-tb4.jpg",
+      "views": 9636
+    },
+    {
+      "id": "artist-pixinguinha",
+      "name": "Pixinguinha",
+      "slug": "pixinguinha",
+      "url": "https://www.cifraclub.com.br/pixinguinha/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 9372
+    },
+    {
+      "id": "artist-dona-ivone-lara",
+      "name": "Dona Ivone Lara",
+      "slug": "dona-ivone-lara",
+      "url": "https://www.cifraclub.com.br/dona-ivone-lara/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/1/4/4414ed276bd5accaf6dd1b2095bb53c9-tb4.jpg",
+      "views": 8908
+    },
+    {
+      "id": "artist-demonios-da-garoa",
+      "name": "Demônios da Garoa",
+      "slug": "demonios-da-garoa",
+      "url": "https://www.cifraclub.com.br/demonios-da-garoa/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/4/0/9/c40995f7d82da0f382d6c24a4b2fda2b-tb4.jpg",
+      "views": 7060
+    },
+    {
+      "id": "artist-nelson-cavaquinho",
+      "name": "Nelson Cavaquinho",
+      "slug": "nelson-cavaquinho",
+      "url": "https://www.cifraclub.com.br/nelson-cavaquinho/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 5332
+    },
+    {
+      "id": "artist-aline-silva",
+      "name": "Aline Silva",
+      "slug": "aline-silva",
+      "url": "https://www.cifraclub.com.br/aline-silva/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 4976
+    },
+    {
+      "id": "artist-luiz-ayrao",
+      "name": "Luiz Ayrão",
+      "slug": "luiz-ayrao",
+      "url": "https://www.cifraclub.com.br/luiz-ayrao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/6/8/5/66853d41941090ff8bc3c8907369aebe-tb4.jpg",
+      "views": 4112
+    },
+    {
+      "id": "artist-leci-brandao",
+      "name": "Leci Brandão",
+      "slug": "leci-brandao",
+      "url": "https://www.cifraclub.com.br/leci-brandao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/2/e/aa2ed6b03a8d0bc9f41fb4f98b7c8e6f-tb4.jpg",
+      "views": 3844
+    },
+    {
+      "id": "artist-toninho-geraes",
+      "name": "Toninho Geraes",
+      "slug": "toninho-geraes",
+      "url": "https://www.cifraclub.com.br/toninho-geraes/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/f/5/1/ff51917f38485a5b0354bb27f3a7914c-tb4.jpg",
+      "views": 3274
+    },
+    {
+      "id": "artist-dorival-caymmi",
+      "name": "Dorival Caymmi",
+      "slug": "dorival-caymmi",
+      "url": "https://www.cifraclub.com.br/dorival-caymmi/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/3/0/8/e308608ad48feb1e9d0a7b8147232b59-tb4.jpg",
+      "views": 3176
+    },
+    {
+      "id": "artist-noel-rosa-musicas",
+      "name": "Noel Rosa",
+      "slug": "noel-rosa-musicas",
+      "url": "https://www.cifraclub.com.br/noel-rosa-musicas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/c/2/8/bc2826a2c6df329c957616a7200e1955-tb4.jpg",
+      "views": 2544
+    }
+  ]
+}

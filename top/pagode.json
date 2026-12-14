@@ -1,0 +1,799 @@
+{
+  "source": "Cifra Club",
+  "genre": "pagode",
+  "generatedAt": "2026-12-14T15:28:20.301Z",
+  "songs": [
+    {
+      "id": "raca-negra-cheia-de-manias",
+      "title": "Cheia de Manias",
+      "artist": "Raça Negra",
+      "url": "https://www.cifraclub.com.br/raca-negra/cheia-de-manias/",
+      "source": "Cifra Club",
+      "artistSlug": "raca-negra",
+      "songSlug": "cheia-de-manias",
+      "rank": 1,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/2/e/5d2ede0bab9272f97992779c95ab4f37-tb4.jpg"
+    },
+    {
+      "id": "revelacao-deixa-acontecer",
+      "title": "Deixa Acontecer",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/deixa-acontecer/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "deixa-acontecer",
+      "rank": 2,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "os-travessos-tu-mandas-no-meu-coracao",
+      "title": "Tu Mandas No Meu Coração",
+      "artist": "Os Travessos",
+      "url": "https://www.cifraclub.com.br/os-travessos/tu-mandas-no-meu-coracao/",
+      "source": "Cifra Club",
+      "artistSlug": "os-travessos",
+      "songSlug": "tu-mandas-no-meu-coracao",
+      "rank": 3,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/b/8/d/cb8d2f8c4732764e707c4bedf458f827-tb4.jpg"
+    },
+    {
+      "id": "so-pra-contrariar-que-se-chama-amor",
+      "title": "Que Se Chama Amor",
+      "artist": "Só Pra Contrariar (SPC)",
+      "url": "https://www.cifraclub.com.br/so-pra-contrariar/que-se-chama-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "so-pra-contrariar",
+      "songSlug": "que-se-chama-amor",
+      "rank": 4,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/5/9/74594544c642d9e3ac9c4c73ad7692cc-tb4.jpg"
+    },
+    {
+      "id": "art-popular-temporal",
+      "title": "Temporal",
+      "artist": "Art Popular",
+      "url": "https://www.cifraclub.com.br/art-popular/temporal/",
+      "source": "Cifra Club",
+      "artistSlug": "art-popular",
+      "songSlug": "temporal",
+      "rank": 5,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/7/1/c/f71c8da33cc0fc8d8e0105cd99560fde-tb4.jpg"
+    },
+    {
+      "id": "so-pra-contrariar-essa-tal-liberdade",
+      "title": "Essa Tal Liberdade",
+      "artist": "Só Pra Contrariar (SPC)",
+      "url": "https://www.cifraclub.com.br/so-pra-contrariar/essa-tal-liberdade/",
+      "source": "Cifra Club",
+      "artistSlug": "so-pra-contrariar",
+      "songSlug": "essa-tal-liberdade",
+      "rank": 6,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/5/9/74594544c642d9e3ac9c4c73ad7692cc-tb4.jpg"
+    },
+    {
+      "id": "ferrugem-sinto-sua-falta",
+      "title": "Sinto Sua Falta",
+      "artist": "Ferrugem",
+      "url": "https://www.cifraclub.com.br/ferrugem/sinto-sua-falta/",
+      "source": "Cifra Club",
+      "artistSlug": "ferrugem",
+      "songSlug": "sinto-sua-falta",
+      "rank": 7,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/3/5/d/635d106a81a204c07144ce587afca5c8-tb4.jpg"
+    },
+    {
+      "id": "belo-reinventar",
+      "title": "Reinventar",
+      "artist": "Belo",
+      "url": "https://www.cifraclub.com.br/belo/reinventar/",
+      "source": "Cifra Club",
+      "artistSlug": "belo",
+      "songSlug": "reinventar",
+      "rank": 8,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/a/1/c/fa1c7176fe24dbbba58cc9c2e191600c-tb4.jpg"
+    },
+    {
+      "id": "belo-farol-das-estrelas",
+      "title": "Farol Das Estrelas",
+      "artist": "Belo",
+      "url": "https://www.cifraclub.com.br/belo/farol-das-estrelas/",
+      "source": "Cifra Club",
+      "artistSlug": "belo",
+      "songSlug": "farol-das-estrelas",
+      "rank": 9,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/a/1/c/fa1c7176fe24dbbba58cc9c2e191600c-tb4.jpg"
+    },
+    {
+      "id": "pericles-ate-que-durou",
+      "title": "Até Que Durou",
+      "artist": "Péricles",
+      "url": "https://www.cifraclub.com.br/pericles/ate-que-durou/",
+      "source": "Cifra Club",
+      "artistSlug": "pericles",
+      "songSlug": "ate-que-durou",
+      "rank": 10,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/f/4/08f47e25b985bac2640b472ffad08366-tb4.jpg"
+    },
+    {
+      "id": "raca-negra-deus-me-livre",
+      "title": "Deus Me Livre",
+      "artist": "Raça Negra",
+      "url": "https://www.cifraclub.com.br/raca-negra/deus-me-livre/",
+      "source": "Cifra Club",
+      "artistSlug": "raca-negra",
+      "songSlug": "deus-me-livre",
+      "rank": 11,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/2/e/5d2ede0bab9272f97992779c95ab4f37-tb4.jpg"
+    },
+    {
+      "id": "revelacao-conselho",
+      "title": "Conselho",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/conselho/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "conselho",
+      "rank": 12,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-separacao",
+      "title": "Separação",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/separacao/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "separacao",
+      "rank": 13,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "grupo-menos-e-mais-p-do-pecado-part-simone-mendes",
+      "title": "P do Pecado (part. Simone Mendes)",
+      "artist": "Grupo Menos É Mais",
+      "url": "https://www.cifraclub.com.br/grupo-menos-e-mais/p-do-pecado-part-simone-mendes/",
+      "source": "Cifra Club",
+      "artistSlug": "grupo-menos-e-mais",
+      "songSlug": "p-do-pecado-part-simone-mendes",
+      "rank": 14,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/3/2/b/c32bee79bdefb844a79c9a714cba3b9c-tb4.jpg"
+    },
+    {
+      "id": "raca-negra-e-tarde-demais",
+      "title": "É Tarde Demais",
+      "artist": "Raça Negra",
+      "url": "https://www.cifraclub.com.br/raca-negra/e-tarde-demais/",
+      "source": "Cifra Club",
+      "artistSlug": "raca-negra",
+      "songSlug": "e-tarde-demais",
+      "rank": 15,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/2/e/5d2ede0bab9272f97992779c95ab4f37-tb4.jpg"
+    },
+    {
+      "id": "adryana-e-a-rapaziada-fim-de-noite",
+      "title": "Fim de Noite",
+      "artist": "Adryana e a Rapaziada",
+      "url": "https://www.cifraclub.com.br/adryana-e-a-rapaziada/fim-de-noite/",
+      "source": "Cifra Club",
+      "artistSlug": "adryana-e-a-rapaziada",
+      "songSlug": "fim-de-noite",
+      "rank": 16,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/a/6/b/5a6b37270d9ed0206c6867c4c88c567d-tb4.jpg"
+    },
+    {
+      "id": "grupo-menos-e-mais-pela-ultima-vez-part-nattan",
+      "title": "Pela Última Vez (part. NATTAN)",
+      "artist": "Grupo Menos É Mais",
+      "url": "https://www.cifraclub.com.br/grupo-menos-e-mais/pela-ultima-vez-part-nattan/",
+      "source": "Cifra Club",
+      "artistSlug": "grupo-menos-e-mais",
+      "songSlug": "pela-ultima-vez-part-nattan",
+      "rank": 17,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/3/2/b/c32bee79bdefb844a79c9a714cba3b9c-tb4.jpg"
+    },
+    {
+      "id": "belo-perfume",
+      "title": "Perfume",
+      "artist": "Belo",
+      "url": "https://www.cifraclub.com.br/belo/perfume/",
+      "source": "Cifra Club",
+      "artistSlug": "belo",
+      "songSlug": "perfume",
+      "rank": 18,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/a/1/c/fa1c7176fe24dbbba58cc9c2e191600c-tb4.jpg"
+    },
+    {
+      "id": "grupo-menos-e-mais-coracao-partido",
+      "title": "Coração Partido",
+      "artist": "Grupo Menos É Mais",
+      "url": "https://www.cifraclub.com.br/grupo-menos-e-mais/coracao-partido/",
+      "source": "Cifra Club",
+      "artistSlug": "grupo-menos-e-mais",
+      "songSlug": "coracao-partido",
+      "rank": 19,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/3/2/b/c32bee79bdefb844a79c9a714cba3b9c-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-telegrama",
+      "title": "Telegrama",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/telegrama/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "telegrama",
+      "rank": 20,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "so-pra-contrariar-depois-do-prazer",
+      "title": "Depois do Prazer",
+      "artist": "Só Pra Contrariar (SPC)",
+      "url": "https://www.cifraclub.com.br/so-pra-contrariar/depois-do-prazer/",
+      "source": "Cifra Club",
+      "artistSlug": "so-pra-contrariar",
+      "songSlug": "depois-do-prazer",
+      "rank": 21,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/5/9/74594544c642d9e3ac9c4c73ad7692cc-tb4.jpg"
+    },
+    {
+      "id": "revelacao-essencia-da-paixao",
+      "title": "Essência da Paixão",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/essencia-da-paixao/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "essencia-da-paixao",
+      "rank": 22,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "sorriso-maroto-amar-voce",
+      "title": "Amar Você",
+      "artist": "Sorriso Maroto",
+      "url": "https://www.cifraclub.com.br/sorriso-maroto/amar-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "sorriso-maroto",
+      "songSlug": "amar-voce",
+      "rank": 23,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/f/4/a/2f4a45f137f76b990fd4110b2135a0d9-tb4.jpg"
+    },
+    {
+      "id": "revelacao-ta-escrito",
+      "title": "Tá Escrito",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/ta-escrito/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "ta-escrito",
+      "rank": 24,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-a-carta",
+      "title": "A Carta",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/a-carta/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "a-carta",
+      "rank": 25,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "atitude-67-cerveja-de-garrafa-fumaca-que-eu-faco",
+      "title": "Cerveja de Garrafa (Fumaça Que Eu Faço)",
+      "artist": "Atitude 67",
+      "url": "https://www.cifraclub.com.br/atitude-67/cerveja-de-garrafa-fumaca-que-eu-faco/",
+      "source": "Cifra Club",
+      "artistSlug": "atitude-67",
+      "songSlug": "cerveja-de-garrafa-fumaca-que-eu-faco",
+      "rank": 26,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/5/b/c/65bcf9ae9564a8ab76237ac909a50b5e-tb4.jpg"
+    },
+    {
+      "id": "thiaguinho-falta-voce",
+      "title": "Falta Você",
+      "artist": "Thiaguinho",
+      "url": "https://www.cifraclub.com.br/thiaguinho/falta-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "thiaguinho",
+      "songSlug": "falta-voce",
+      "rank": 27,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/7/b/f/67bf131f01bc79b6a187c70a07da01e0-tb4.jpg"
+    },
+    {
+      "id": "revelacao-velocidade-da-luz",
+      "title": "Velocidade da Luz",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/velocidade-da-luz/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "velocidade-da-luz",
+      "rank": 28,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "revelacao-coracao-radiante",
+      "title": "Coração Radiante",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/coracao-radiante/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "coracao-radiante",
+      "rank": 29,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "grupo-menos-e-mais-melhor-eu-ir",
+      "title": "Melhor Eu Ir",
+      "artist": "Grupo Menos É Mais",
+      "url": "https://www.cifraclub.com.br/grupo-menos-e-mais/melhor-eu-ir/",
+      "source": "Cifra Club",
+      "artistSlug": "grupo-menos-e-mais",
+      "songSlug": "melhor-eu-ir",
+      "rank": 30,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/3/2/b/c32bee79bdefb844a79c9a714cba3b9c-tb4.jpg"
+    },
+    {
+      "id": "raca-negra-quando-te-encontrei",
+      "title": "Quando Te Encontrei",
+      "artist": "Raça Negra",
+      "url": "https://www.cifraclub.com.br/raca-negra/quando-te-encontrei/",
+      "source": "Cifra Club",
+      "artistSlug": "raca-negra",
+      "songSlug": "quando-te-encontrei",
+      "rank": 31,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/2/e/5d2ede0bab9272f97992779c95ab4f37-tb4.jpg"
+    },
+    {
+      "id": "jeito-moleque-eu-nunca-amei-assim",
+      "title": "Eu Nunca Amei Assim",
+      "artist": "Jeito Moleque",
+      "url": "https://www.cifraclub.com.br/jeito-moleque/eu-nunca-amei-assim/",
+      "source": "Cifra Club",
+      "artistSlug": "jeito-moleque",
+      "songSlug": "eu-nunca-amei-assim",
+      "rank": 32,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/f/1/adf1117621a192a5c7feea65ee4f6aa6-tb4.jpg"
+    },
+    {
+      "id": "raca-negra-vida-cigana",
+      "title": "Vida Cigana",
+      "artist": "Raça Negra",
+      "url": "https://www.cifraclub.com.br/raca-negra/vida-cigana/",
+      "source": "Cifra Club",
+      "artistSlug": "raca-negra",
+      "songSlug": "vida-cigana",
+      "rank": 33,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/2/e/5d2ede0bab9272f97992779c95ab4f37-tb4.jpg"
+    },
+    {
+      "id": "dilsinho-pessimo-negocio",
+      "title": "Péssimo Negócio",
+      "artist": "Dilsinho",
+      "url": "https://www.cifraclub.com.br/dilsinho/pessimo-negocio/",
+      "source": "Cifra Club",
+      "artistSlug": "dilsinho",
+      "songSlug": "pessimo-negocio",
+      "rank": 34,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/4/8/c/048cadf881f21ef8c21e4f5680c5a1eb-tb4.jpg"
+    },
+    {
+      "id": "raca-negra-estou-mal",
+      "title": "Estou Mal",
+      "artist": "Raça Negra",
+      "url": "https://www.cifraclub.com.br/raca-negra/estou-mal/",
+      "source": "Cifra Club",
+      "artistSlug": "raca-negra",
+      "songSlug": "estou-mal",
+      "rank": 35,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/2/e/5d2ede0bab9272f97992779c95ab4f37-tb4.jpg"
+    },
+    {
+      "id": "so-pra-contrariar-domingo",
+      "title": "Domingo",
+      "artist": "Só Pra Contrariar (SPC)",
+      "url": "https://www.cifraclub.com.br/so-pra-contrariar/domingo/",
+      "source": "Cifra Club",
+      "artistSlug": "so-pra-contrariar",
+      "songSlug": "domingo",
+      "rank": 36,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/5/9/74594544c642d9e3ac9c4c73ad7692cc-tb4.jpg"
+    },
+    {
+      "id": "revelacao-fala-baixinho-shiii",
+      "title": "Fala Baixinho (Shiii)",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/fala-baixinho-shiii/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "fala-baixinho-shiii",
+      "rank": 37,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "so-pra-contrariar-quando-amor",
+      "title": "Quando é Amor",
+      "artist": "Só Pra Contrariar (SPC)",
+      "url": "https://www.cifraclub.com.br/so-pra-contrariar/quando-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "so-pra-contrariar",
+      "songSlug": "quando-amor",
+      "rank": 38,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/5/9/74594544c642d9e3ac9c4c73ad7692cc-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-24-horas-de-amor",
+      "title": "24 Horas de Amor",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/24-horas-de-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "24-horas-de-amor",
+      "rank": 39,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-megastar",
+      "title": "Megastar",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/megastar/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "megastar",
+      "rank": 40,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "revelacao-o-show-tem-que-continuar",
+      "title": "O Show Tem Que Continuar",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/o-show-tem-que-continuar/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "o-show-tem-que-continuar",
+      "rank": 41,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "revelacao-trilha-do-amor",
+      "title": "Trilha do Amor",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/trilha-do-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "trilha-do-amor",
+      "rank": 42,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "revelacao-preciso-te-amar",
+      "title": "Preciso Te Amar",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/preciso-te-amar/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "preciso-te-amar",
+      "rank": 43,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-por-tao-pouco",
+      "title": "Por Tão Pouco",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/por-tao-pouco/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "por-tao-pouco",
+      "rank": 44,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "art-popular-primeiro-beijo",
+      "title": "Primeiro Beijo",
+      "artist": "Art Popular",
+      "url": "https://www.cifraclub.com.br/art-popular/primeiro-beijo/",
+      "source": "Cifra Club",
+      "artistSlug": "art-popular",
+      "songSlug": "primeiro-beijo",
+      "rank": 45,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/7/1/c/f71c8da33cc0fc8d8e0105cd99560fde-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-me-apaixonei-pela-pessoa-errada",
+      "title": "Me Apaixonei Pela Pessoa Errada",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/me-apaixonei-pela-pessoa-errada/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "me-apaixonei-pela-pessoa-errada",
+      "rank": 46,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "diggo-fogo-e-gasolina-fala-baixinho",
+      "title": "Fogo e Gasolina / Fala Baixinho",
+      "artist": "Diggo",
+      "url": "https://www.cifraclub.com.br/diggo/fogo-e-gasolina-fala-baixinho/",
+      "source": "Cifra Club",
+      "artistSlug": "diggo",
+      "songSlug": "fogo-e-gasolina-fala-baixinho",
+      "rank": 47,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/c/7/bac74254ab4981d94930fc547bb7a22b-tb4.jpg"
+    },
+    {
+      "id": "revelacao-so-depois",
+      "title": "Só Depois",
+      "artist": "Grupo Revelação",
+      "url": "https://www.cifraclub.com.br/revelacao/so-depois/",
+      "source": "Cifra Club",
+      "artistSlug": "revelacao",
+      "songSlug": "so-depois",
+      "rank": 48,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg"
+    },
+    {
+      "id": "exaltasamba-musicas-ta-vendo-aquela-lua",
+      "title": "Tá Vendo Aquela Lua",
+      "artist": "Exaltasamba",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/ta-vendo-aquela-lua/",
+      "source": "Cifra Club",
+      "artistSlug": "exaltasamba-musicas",
+      "songSlug": "ta-vendo-aquela-lua",
+      "rank": 49,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg"
+    },
+    {
+      "id": "sorriso-maroto-sinais",
+      "title": "Sinais",
+      "artist": "Sorriso Maroto",
+      "url": "https://www.cifraclub.com.br/sorriso-maroto/sinais/",
+      "source": "Cifra Club",
+      "artistSlug": "sorriso-maroto",
+      "songSlug": "sinais",
+      "rank": 50,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/f/4/a/2f4a45f137f76b990fd4110b2135a0d9-tb4.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-revelacao",
+      "name": "Grupo Revelação",
+      "slug": "revelacao",
+      "url": "https://www.cifraclub.com.br/revelacao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/2/a/e/d2ae6d6bba50ed709c30b5d8c305247c-tb4.jpg",
+      "views": 284472
+    },
+    {
+      "id": "artist-raca-negra",
+      "name": "Raça Negra",
+      "slug": "raca-negra",
+      "url": "https://www.cifraclub.com.br/raca-negra/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/d/2/e/5d2ede0bab9272f97992779c95ab4f37-tb4.jpg",
+      "views": 253752
+    },
+    {
+      "id": "artist-exaltasamba-musicas",
+      "name": "Exaltasamba",
+      "slug": "exaltasamba-musicas",
+      "url": "https://www.cifraclub.com.br/exaltasamba-musicas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/0/b/a/60bae221ac1b928e166dc41c3de80523-tb4.jpg",
+      "views": 209520
+    },
+    {
+      "id": "artist-grupo-menos-e-mais",
+      "name": "Grupo Menos É Mais",
+      "slug": "grupo-menos-e-mais",
+      "url": "https://www.cifraclub.com.br/grupo-menos-e-mais/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/3/2/b/c32bee79bdefb844a79c9a714cba3b9c-tb4.jpg",
+      "views": 158664
+    },
+    {
+      "id": "artist-so-pra-contrariar",
+      "name": "Só Pra Contrariar (SPC)",
+      "slug": "so-pra-contrariar",
+      "url": "https://www.cifraclub.com.br/so-pra-contrariar/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/5/9/74594544c642d9e3ac9c4c73ad7692cc-tb4.jpg",
+      "views": 150656
+    },
+    {
+      "id": "artist-sorriso-maroto",
+      "name": "Sorriso Maroto",
+      "slug": "sorriso-maroto",
+      "url": "https://www.cifraclub.com.br/sorriso-maroto/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/f/4/a/2f4a45f137f76b990fd4110b2135a0d9-tb4.jpg",
+      "views": 137768
+    },
+    {
+      "id": "artist-belo",
+      "name": "Belo",
+      "slug": "belo",
+      "url": "https://www.cifraclub.com.br/belo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/a/1/c/fa1c7176fe24dbbba58cc9c2e191600c-tb4.jpg",
+      "views": 136112
+    },
+    {
+      "id": "artist-ferrugem",
+      "name": "Ferrugem",
+      "slug": "ferrugem",
+      "url": "https://www.cifraclub.com.br/ferrugem/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/3/5/d/635d106a81a204c07144ce587afca5c8-tb4.jpg",
+      "views": 132352
+    },
+    {
+      "id": "artist-art-popular",
+      "name": "Art Popular",
+      "slug": "art-popular",
+      "url": "https://www.cifraclub.com.br/art-popular/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/7/1/c/f71c8da33cc0fc8d8e0105cd99560fde-tb4.jpg",
+      "views": 119640
+    },
+    {
+      "id": "artist-thiaguinho",
+      "name": "Thiaguinho",
+      "slug": "thiaguinho",
+      "url": "https://www.cifraclub.com.br/thiaguinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/7/b/f/67bf131f01bc79b6a187c70a07da01e0-tb4.jpg",
+      "views": 62688
+    },
+    {
+      "id": "artist-os-travessos",
+      "name": "Os Travessos",
+      "slug": "os-travessos",
+      "url": "https://www.cifraclub.com.br/os-travessos/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/b/8/d/cb8d2f8c4732764e707c4bedf458f827-tb4.jpg",
+      "views": 54160
+    },
+    {
+      "id": "artist-pericles",
+      "name": "Péricles",
+      "slug": "pericles",
+      "url": "https://www.cifraclub.com.br/pericles/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/f/4/08f47e25b985bac2640b472ffad08366-tb4.jpg",
+      "views": 47916
+    },
+    {
+      "id": "artist-soweto",
+      "name": "Soweto",
+      "slug": "soweto",
+      "url": "https://www.cifraclub.com.br/soweto/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/0/f/a/c0faccfed03cba2c3650bca87d978258-tb4.jpg",
+      "views": 42792
+    },
+    {
+      "id": "artist-turma-do-pagode",
+      "name": "Turma do Pagode",
+      "slug": "turma-do-pagode",
+      "url": "https://www.cifraclub.com.br/turma-do-pagode/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/4/c/7/14c7b411470cb5a1e164a9fc8f4d8977-tb4.jpg",
+      "views": 42056
+    },
+    {
+      "id": "artist-pixote",
+      "name": "Pixote",
+      "slug": "pixote",
+      "url": "https://www.cifraclub.com.br/pixote/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/b/d/b/7bdb812ff36a977a70fa8340176e982c-tb4.jpg",
+      "views": 39432
+    },
+    {
+      "id": "artist-alexandre-pires",
+      "name": "Alexandre Pires",
+      "slug": "alexandre-pires",
+      "url": "https://www.cifraclub.com.br/alexandre-pires/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/b/7/a/0b7a352659e62c28041123d510d80b73-tb4.jpg",
+      "views": 31576
+    },
+    {
+      "id": "artist-jeito-moleque",
+      "name": "Jeito Moleque",
+      "slug": "jeito-moleque",
+      "url": "https://www.cifraclub.com.br/jeito-moleque/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/d/f/1/adf1117621a192a5c7feea65ee4f6aa6-tb4.jpg",
+      "views": 27160
+    },
+    {
+      "id": "artist-dilsinho",
+      "name": "Dilsinho",
+      "slug": "dilsinho",
+      "url": "https://www.cifraclub.com.br/dilsinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/4/8/c/048cadf881f21ef8c21e4f5680c5a1eb-tb4.jpg",
+      "views": 23368
+    },
+    {
+      "id": "artist-boka-loka",
+      "name": "Bokaloka",
+      "slug": "boka-loka",
+      "url": "https://www.cifraclub.com.br/boka-loka/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/d/6/01d6a0a222023896f02351da6fdd9b1e-tb4.jpg",
+      "views": 23024
+    },
+    {
+      "id": "artist-atitude-67",
+      "name": "Atitude 67",
+      "slug": "atitude-67",
+      "url": "https://www.cifraclub.com.br/atitude-67/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/5/b/c/65bcf9ae9564a8ab76237ac909a50b5e-tb4.jpg",
+      "views": 22768
+    },
+    {
+      "id": "artist-adryana-e-a-rapaziada",
+      "name": "Adryana e a Rapaziada",
+      "slug": "adryana-e-a-rapaziada",
+      "url": "https://www.cifraclub.com.br/adryana-e-a-rapaziada/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/a/6/b/5a6b37270d9ed0206c6867c4c88c567d-tb4.jpg",
+      "views": 18288
+    },
+    {
+      "id": "artist-sensacao",
+      "name": "Sensação",
+      "slug": "sensacao",
+      "url": "https://www.cifraclub.com.br/sensacao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/b/b/c/dbbcb95335b93d070595d2e6076295c2-tb4.jpg",
+      "views": 17684
+    },
+    {
+      "id": "artist-imaginasamba",
+      "name": "ImaginaSamba",
+      "slug": "imaginasamba",
+      "url": "https://www.cifraclub.com.br/imaginasamba/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/3/2/f/432f02ef586c29719415ae01f2dff898-tb4.jpg",
+      "views": 16224
+    },
+    {
+      "id": "artist-molejo",
+      "name": "Molejo",
+      "slug": "molejo",
+      "url": "https://www.cifraclub.com.br/molejo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/b/c/d/1bcd7d269c5b1cbb87fa8abc405a7dd9-tb4.jpg",
+      "views": 11460
+    },
+    {
+      "id": "artist-xande-de-pilares",
+      "name": "Xande de Pilares",
+      "slug": "xande-de-pilares",
+      "url": "https://www.cifraclub.com.br/xande-de-pilares/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/8/8/d/688dd21d3e4a4de396a18d20988df83f-tb4.jpg",
+      "views": 8716
+    },
+    {
+      "id": "artist-grupo-bom-gosto",
+      "name": "Grupo Bom Gosto",
+      "slug": "grupo-bom-gosto",
+      "url": "https://www.cifraclub.com.br/grupo-bom-gosto/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/9/9/1/9991c48beb4dbe5dfb1f3a1488bb7bfe-tb4.jpg",
+      "views": 8616
+    },
+    {
+      "id": "artist-pique-novo",
+      "name": "Pique Novo",
+      "slug": "pique-novo",
+      "url": "https://www.cifraclub.com.br/pique-novo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/a/7/3/da73a078230d7cec731141d9a65cda0e-tb4.jpg",
+      "views": 8580
+    },
+    {
+      "id": "artist-grupo-raca",
+      "name": "Grupo Raça",
+      "slug": "grupo-raca",
+      "url": "https://www.cifraclub.com.br/grupo-raca/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 8552
+    },
+    {
+      "id": "artist-kiloucura",
+      "name": "Kiloucura",
+      "slug": "kiloucura",
+      "url": "https://www.cifraclub.com.br/kiloucura/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/b/6/f/2b6f8eb67511423ac90f2155f856b673-tb4.jpg",
+      "views": 8320
+    },
+    {
+      "id": "artist-diggo",
+      "name": "Diggo",
+      "slug": "diggo",
+      "url": "https://www.cifraclub.com.br/diggo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/c/7/bac74254ab4981d94930fc547bb7a22b-tb4.jpg",
+      "views": 7952
+    }
+  ]
+}

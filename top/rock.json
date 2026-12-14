@@ -1,0 +1,796 @@
+{
+  "source": "Cifra Club",
+  "genre": "rock",
+  "generatedAt": "2026-12-14T15:28:20.301Z",
+  "songs": [
+    {
+      "id": "legiao-urbana-tempo-perdido",
+      "title": "Tempo Perdido",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/tempo-perdido/",
+      "source": "Cifra Club",
+      "artistSlug": "legiao-urbana",
+      "songSlug": "tempo-perdido",
+      "rank": 1,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/4/0/f/a40f9080a9b3f522eadef50cfc93aa05-tb4.jpg"
+    },
+    {
+      "id": "charlie-brown-jr-so-os-loucos-sabem",
+      "title": "Só Os Loucos Sabem",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/so-os-loucos-sabem/",
+      "source": "Cifra Club",
+      "artistSlug": "charlie-brown-jr",
+      "songSlug": "so-os-loucos-sabem",
+      "rank": 2,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/c/0/5cc028230a4ebb459793d9c75caf9fb5-tb4.jpg"
+    },
+    {
+      "id": "charlie-brown-jr-ceu-azul",
+      "title": "Céu Azul",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/ceu-azul/",
+      "source": "Cifra Club",
+      "artistSlug": "charlie-brown-jr",
+      "songSlug": "ceu-azul",
+      "rank": 3,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/c/0/5cc028230a4ebb459793d9c75caf9fb5-tb4.jpg"
+    },
+    {
+      "id": "os-paralamas-do-sucesso-aonde-quer-que-eu-va",
+      "title": "Aonde Quer Que Eu Vá",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/aonde-quer-que-eu-va/",
+      "source": "Cifra Club",
+      "artistSlug": "os-paralamas-do-sucesso",
+      "songSlug": "aonde-quer-que-eu-va",
+      "rank": 4,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/b/9/b/3b9b76986e4be6d334011f963cdf4189-tb4.jpg"
+    },
+    {
+      "id": "oasis-wonderwall",
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/wonderwall/",
+      "source": "Cifra Club",
+      "artistSlug": "oasis",
+      "songSlug": "wonderwall",
+      "rank": 5,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/7/6/3/9763e45a3226bdaf992a94eab4533913-tb4.jpg"
+    },
+    {
+      "id": "the-eagles-hotel-california",
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "url": "https://www.cifraclub.com.br/the-eagles/hotel-california/",
+      "source": "Cifra Club",
+      "artistSlug": "the-eagles",
+      "songSlug": "hotel-california",
+      "rank": 6,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "capital-inicial-primeiros-erros",
+      "title": "Primeiros Erros",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/primeiros-erros/",
+      "source": "Cifra Club",
+      "artistSlug": "capital-inicial",
+      "songSlug": "primeiros-erros",
+      "rank": 7,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/0/b/4/d0b4b8879ec7bebe772203e82f1599a9-tb4.jpg"
+    },
+    {
+      "id": "kid-abelha-como-eu-quero",
+      "title": "Como Eu Quero",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/como-eu-quero/",
+      "source": "Cifra Club",
+      "artistSlug": "kid-abelha",
+      "songSlug": "como-eu-quero",
+      "rank": 8,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/3/a/0/23a0fccea11614503372d835b802d7d6-tb4.jpg"
+    },
+    {
+      "id": "skank-resposta",
+      "title": "Resposta",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/resposta/",
+      "source": "Cifra Club",
+      "artistSlug": "skank",
+      "songSlug": "resposta",
+      "rank": 9,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/6/9/0/1690cc8789a6b30355f672adb198a236-tb4.jpg"
+    },
+    {
+      "id": "cazuza-exagerado",
+      "title": "Exagerado",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/exagerado/",
+      "source": "Cifra Club",
+      "artistSlug": "cazuza",
+      "songSlug": "exagerado",
+      "rank": 10,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/c/3/5/fc35f9a15176e79e6500c48f9fe2608e-tb4.jpg"
+    },
+    {
+      "id": "jota-quest-so-hoje",
+      "title": "Só Hoje",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/so-hoje/",
+      "source": "Cifra Club",
+      "artistSlug": "jota-quest",
+      "songSlug": "so-hoje",
+      "rank": 11,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/7/2/3/2723da253acd3f92146ae7d37410fa5a-tb4.jpg"
+    },
+    {
+      "id": "pitty-na-sua-estante",
+      "title": "Na Sua Estante",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/na-sua-estante/",
+      "source": "Cifra Club",
+      "artistSlug": "pitty",
+      "songSlug": "na-sua-estante",
+      "rank": 12,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/8/1/0881380b75c642746248b747bafcb802-tb4.jpg"
+    },
+    {
+      "id": "raul-seixas-maluco-beleza",
+      "title": "Maluco Beleza",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/maluco-beleza/",
+      "source": "Cifra Club",
+      "artistSlug": "raul-seixas",
+      "songSlug": "maluco-beleza",
+      "rank": 13,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/6/a/796a2dee2ee84ce6e4c0d8ecba795ff5-tb4.jpg"
+    },
+    {
+      "id": "raul-seixas-cowboy-fora-da-lei",
+      "title": "Cowboy Fora da Lei",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/cowboy-fora-da-lei/",
+      "source": "Cifra Club",
+      "artistSlug": "raul-seixas",
+      "songSlug": "cowboy-fora-da-lei",
+      "rank": 14,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/6/a/796a2dee2ee84ce6e4c0d8ecba795ff5-tb4.jpg"
+    },
+    {
+      "id": "skank-dois-rios",
+      "title": "Dois Rios",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/dois-rios/",
+      "source": "Cifra Club",
+      "artistSlug": "skank",
+      "songSlug": "dois-rios",
+      "rank": 15,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/6/9/0/1690cc8789a6b30355f672adb198a236-tb4.jpg"
+    },
+    {
+      "id": "goo-goo-dolls-iris",
+      "title": "Iris",
+      "artist": "Goo Goo Dolls",
+      "url": "https://www.cifraclub.com.br/goo-goo-dolls/iris/",
+      "source": "Cifra Club",
+      "artistSlug": "goo-goo-dolls",
+      "songSlug": "iris",
+      "rank": 16
+    },
+    {
+      "id": "cassia-eller-o-segundo-sol",
+      "title": "O Segundo Sol",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/o-segundo-sol/",
+      "source": "Cifra Club",
+      "artistSlug": "cassia-eller",
+      "songSlug": "o-segundo-sol",
+      "rank": 17,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/e/6/c/ce6c9fa273a6cf881186ea0b7a0aa43d-tb4.jpg"
+    },
+    {
+      "id": "skank-acima-do-sol",
+      "title": "Acima do Sol",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/acima-do-sol/",
+      "source": "Cifra Club",
+      "artistSlug": "skank",
+      "songSlug": "acima-do-sol",
+      "rank": 18,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/6/9/0/1690cc8789a6b30355f672adb198a236-tb4.jpg"
+    },
+    {
+      "id": "capital-inicial-a-sua-maneira",
+      "title": "À Sua Maneira",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/a-sua-maneira/",
+      "source": "Cifra Club",
+      "artistSlug": "capital-inicial",
+      "songSlug": "a-sua-maneira",
+      "rank": 19,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/0/b/4/d0b4b8879ec7bebe772203e82f1599a9-tb4.jpg"
+    },
+    {
+      "id": "creedence-clearwater-revival-have-you-ever-seen-the-rain",
+      "title": "Have You Ever Seen The Rain",
+      "artist": "Creedence Clearwater Revival",
+      "url": "https://www.cifraclub.com.br/creedence-clearwater-revival/have-you-ever-seen-the-rain/",
+      "source": "Cifra Club",
+      "artistSlug": "creedence-clearwater-revival",
+      "songSlug": "have-you-ever-seen-the-rain",
+      "rank": 20,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/1/f/3/e1f301ee895c2b525b41a97eb0f68f4e-tb4.jpg"
+    },
+    {
+      "id": "cassia-eller-malandragem",
+      "title": "Malandragem",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/malandragem/",
+      "source": "Cifra Club",
+      "artistSlug": "cassia-eller",
+      "songSlug": "malandragem",
+      "rank": 21,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/e/6/c/ce6c9fa273a6cf881186ea0b7a0aa43d-tb4.jpg"
+    },
+    {
+      "id": "the-beatles-hey-jude",
+      "title": "Hey Jude",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/hey-jude/",
+      "source": "Cifra Club",
+      "artistSlug": "the-beatles",
+      "songSlug": "hey-jude",
+      "rank": 22,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/b/e/5/bbe525b5d4b91e25ed2b3143a17b99d9-tb4.jpg"
+    },
+    {
+      "id": "guns-n-roses-sweet-child-omine",
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/sweet-child-omine/",
+      "source": "Cifra Club",
+      "artistSlug": "guns-n-roses",
+      "songSlug": "sweet-child-omine",
+      "rank": 23,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/4/a/5/b4a5066e0948fbcf72369d4f300d167e-tb4.jpg"
+    },
+    {
+      "id": "coldplay-sparks",
+      "title": "Sparks",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/sparks/",
+      "source": "Cifra Club",
+      "artistSlug": "coldplay",
+      "songSlug": "sparks",
+      "rank": 24,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/8/1/968130a35af44cbef50d7a4136b41074-tb4.jpg"
+    },
+    {
+      "id": "nenhum-de-nos-o-astronauta-de-marmore",
+      "title": "O Astronauta de Mármore",
+      "artist": "Nenhum de Nós",
+      "url": "https://www.cifraclub.com.br/nenhum-de-nos/o-astronauta-de-marmore/",
+      "source": "Cifra Club",
+      "artistSlug": "nenhum-de-nos",
+      "songSlug": "o-astronauta-de-marmore",
+      "rank": 25,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/f/8/5/4f85ac5b0afbbb3b116e9d78378bee60-tb4.jpg"
+    },
+    {
+      "id": "skank-vamos-fugir",
+      "title": "Vamos Fugir",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/vamos-fugir/",
+      "source": "Cifra Club",
+      "artistSlug": "skank",
+      "songSlug": "vamos-fugir",
+      "rank": 26,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/6/9/0/1690cc8789a6b30355f672adb198a236-tb4.jpg"
+    },
+    {
+      "id": "raul-seixas-metamorfose-ambulante",
+      "title": "Metamorfose Ambulante",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/metamorfose-ambulante/",
+      "source": "Cifra Club",
+      "artistSlug": "raul-seixas",
+      "songSlug": "metamorfose-ambulante",
+      "rank": 27,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/6/a/796a2dee2ee84ce6e4c0d8ecba795ff5-tb4.jpg"
+    },
+    {
+      "id": "lulu-santos-tempos-modernos",
+      "title": "Tempos Modernos",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/tempos-modernos/",
+      "source": "Cifra Club",
+      "artistSlug": "lulu-santos",
+      "songSlug": "tempos-modernos",
+      "rank": 28,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/5/8/7058e281608b6b8e650150ef928149de-tb4.jpg"
+    },
+    {
+      "id": "pink-floyd-wish-you-were-here",
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/wish-you-were-here/",
+      "source": "Cifra Club",
+      "artistSlug": "pink-floyd",
+      "songSlug": "wish-you-were-here",
+      "rank": 29,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/6/9/7/069718564c942d2988520b4e6888f459-tb4.jpg"
+    },
+    {
+      "id": "kid-abelha-nada-por-mim",
+      "title": "Nada Por Mim",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/nada-por-mim/",
+      "source": "Cifra Club",
+      "artistSlug": "kid-abelha",
+      "songSlug": "nada-por-mim",
+      "rank": 30,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/3/a/0/23a0fccea11614503372d835b802d7d6-tb4.jpg"
+    },
+    {
+      "id": "charlie-brown-jr-me-encontra",
+      "title": "Me Encontra",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/me-encontra/",
+      "source": "Cifra Club",
+      "artistSlug": "charlie-brown-jr",
+      "songSlug": "me-encontra",
+      "rank": 31,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/c/0/5cc028230a4ebb459793d9c75caf9fb5-tb4.jpg"
+    },
+    {
+      "id": "os-paralamas-do-sucesso-lanterna-dos-afogados",
+      "title": "Lanterna Dos Afogados",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/lanterna-dos-afogados/",
+      "source": "Cifra Club",
+      "artistSlug": "os-paralamas-do-sucesso",
+      "songSlug": "lanterna-dos-afogados",
+      "rank": 32,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/b/9/b/3b9b76986e4be6d334011f963cdf4189-tb4.jpg"
+    },
+    {
+      "id": "titas-e-preciso-saber-viver",
+      "title": "É Preciso Saber Viver",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/e-preciso-saber-viver/",
+      "source": "Cifra Club",
+      "artistSlug": "titas",
+      "songSlug": "e-preciso-saber-viver",
+      "rank": 33,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/9/9/479935ccb178dd62600be428398988d9-tb4.jpg"
+    },
+    {
+      "id": "legiao-urbana-eduardo-monica",
+      "title": "Eduardo e Mônica",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/eduardo-monica/",
+      "source": "Cifra Club",
+      "artistSlug": "legiao-urbana",
+      "songSlug": "eduardo-monica",
+      "rank": 34,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/4/0/f/a40f9080a9b3f522eadef50cfc93aa05-tb4.jpg"
+    },
+    {
+      "id": "legiao-urbana-pais-filhos",
+      "title": "Pais e Filhos",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/pais-filhos/",
+      "source": "Cifra Club",
+      "artistSlug": "legiao-urbana",
+      "songSlug": "pais-filhos",
+      "rank": 35,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/4/0/f/a40f9080a9b3f522eadef50cfc93aa05-tb4.jpg"
+    },
+    {
+      "id": "skank-vou-deixar",
+      "title": "Vou Deixar",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/vou-deixar/",
+      "source": "Cifra Club",
+      "artistSlug": "skank",
+      "songSlug": "vou-deixar",
+      "rank": 36,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/6/9/0/1690cc8789a6b30355f672adb198a236-tb4.jpg"
+    },
+    {
+      "id": "lulu-santos-apenas-mais-uma-de-amor",
+      "title": "Apenas Mais Uma de Amor",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/apenas-mais-uma-de-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "lulu-santos",
+      "songSlug": "apenas-mais-uma-de-amor",
+      "rank": 37,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/5/8/7058e281608b6b8e650150ef928149de-tb4.jpg"
+    },
+    {
+      "id": "raul-seixas-medo-da-chuva",
+      "title": "Medo da Chuva",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/medo-da-chuva/",
+      "source": "Cifra Club",
+      "artistSlug": "raul-seixas",
+      "songSlug": "medo-da-chuva",
+      "rank": 38,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/6/a/796a2dee2ee84ce6e4c0d8ecba795ff5-tb4.jpg"
+    },
+    {
+      "id": "legiao-urbana-quase-sem-quere",
+      "title": "Quase Sem Querer",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/quase-sem-quere/",
+      "source": "Cifra Club",
+      "artistSlug": "legiao-urbana",
+      "songSlug": "quase-sem-quere",
+      "rank": 39,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/4/0/f/a40f9080a9b3f522eadef50cfc93aa05-tb4.jpg"
+    },
+    {
+      "id": "coldplay-the-scientist",
+      "title": "The Scientist",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/the-scientist/",
+      "source": "Cifra Club",
+      "artistSlug": "coldplay",
+      "songSlug": "the-scientist",
+      "rank": 40,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/8/1/968130a35af44cbef50d7a4136b41074-tb4.jpg"
+    },
+    {
+      "id": "andres-calamaro-flaca",
+      "title": "Flaca",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/flaca/",
+      "source": "Cifra Club",
+      "artistSlug": "andres-calamaro",
+      "songSlug": "flaca",
+      "rank": 41,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/b/1/1/ab11c3cc409a07699f6ea24a54654bec-tb4.jpg"
+    },
+    {
+      "id": "roupa-nova-whisky-go-go",
+      "title": "Whisky A Go Go",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/whisky-go-go/",
+      "source": "Cifra Club",
+      "artistSlug": "roupa-nova",
+      "songSlug": "whisky-go-go",
+      "rank": 42,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/3/8/0/0380a98e53a22d5f3b012a0b94773ebe-tb4.jpg"
+    },
+    {
+      "id": "pitty-equalize",
+      "title": "Equalize",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/equalize/",
+      "source": "Cifra Club",
+      "artistSlug": "pitty",
+      "songSlug": "equalize",
+      "rank": 43,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/8/1/0881380b75c642746248b747bafcb802-tb4.jpg"
+    },
+    {
+      "id": "extreme-more-than-words",
+      "title": "More Than Words",
+      "artist": "Extreme",
+      "url": "https://www.cifraclub.com.br/extreme/more-than-words/",
+      "source": "Cifra Club",
+      "artistSlug": "extreme",
+      "songSlug": "more-than-words",
+      "rank": 44
+    },
+    {
+      "id": "ls-jack-sem-radar",
+      "title": "Sem Radar",
+      "artist": "LS Jack",
+      "url": "https://www.cifraclub.com.br/ls-jack/sem-radar/",
+      "source": "Cifra Club",
+      "artistSlug": "ls-jack",
+      "songSlug": "sem-radar",
+      "rank": 45,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/4/c/a/74ca8dec05cc5b9ffcf29fd55b79bdd5-tb4.jpg"
+    },
+    {
+      "id": "cogumelo-plutao-esperando-na-janela",
+      "title": "Esperando Na Janela",
+      "artist": "Cogumelo Plutão",
+      "url": "https://www.cifraclub.com.br/cogumelo-plutao/esperando-na-janela/",
+      "source": "Cifra Club",
+      "artistSlug": "cogumelo-plutao",
+      "songSlug": "esperando-na-janela",
+      "rank": 46
+    },
+    {
+      "id": "roupa-nova-natal-todo-dia",
+      "title": "Natal Todo Dia",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/natal-todo-dia/",
+      "source": "Cifra Club",
+      "artistSlug": "roupa-nova",
+      "songSlug": "natal-todo-dia",
+      "rank": 47,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/3/8/0/0380a98e53a22d5f3b012a0b94773ebe-tb4.jpg"
+    },
+    {
+      "id": "engenheiros-do-hawaii-terra-de-gigantes",
+      "title": "Terra de Gigantes",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/terra-de-gigantes/",
+      "source": "Cifra Club",
+      "artistSlug": "engenheiros-do-hawaii",
+      "songSlug": "terra-de-gigantes",
+      "rank": 48,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/4/3/1/d431d329613fc2b1bd7723f0a5a801da-tb4.jpg"
+    },
+    {
+      "id": "skank-sutilmente",
+      "title": "Sutilmente",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/sutilmente/",
+      "source": "Cifra Club",
+      "artistSlug": "skank",
+      "songSlug": "sutilmente",
+      "rank": 49,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/6/9/0/1690cc8789a6b30355f672adb198a236-tb4.jpg"
+    },
+    {
+      "id": "jota-quest-do-seu-lado",
+      "title": "Do Seu Lado",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/do-seu-lado/",
+      "source": "Cifra Club",
+      "artistSlug": "jota-quest",
+      "songSlug": "do-seu-lado",
+      "rank": 50,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/7/2/3/2723da253acd3f92146ae7d37410fa5a-tb4.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-legiao-urbana",
+      "name": "Legião Urbana",
+      "slug": "legiao-urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/4/0/f/a40f9080a9b3f522eadef50cfc93aa05-tb4.jpg",
+      "views": 1098136
+    },
+    {
+      "id": "artist-charlie-brown-jr",
+      "name": "Charlie Brown Jr.",
+      "slug": "charlie-brown-jr",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/c/c/0/5cc028230a4ebb459793d9c75caf9fb5-tb4.jpg",
+      "views": 747296
+    },
+    {
+      "id": "artist-the-beatles",
+      "name": "The Beatles",
+      "slug": "the-beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/b/e/5/bbe525b5d4b91e25ed2b3143a17b99d9-tb4.jpg",
+      "views": 699800
+    },
+    {
+      "id": "artist-raul-seixas",
+      "name": "Raul Seixas",
+      "slug": "raul-seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/9/6/a/796a2dee2ee84ce6e4c0d8ecba795ff5-tb4.jpg",
+      "views": 528144
+    },
+    {
+      "id": "artist-skank",
+      "name": "Skank",
+      "slug": "skank",
+      "url": "https://www.cifraclub.com.br/skank/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/6/9/0/1690cc8789a6b30355f672adb198a236-tb4.jpg",
+      "views": 510904
+    },
+    {
+      "id": "artist-engenheiros-do-hawaii",
+      "name": "Engenheiros do Hawaii",
+      "slug": "engenheiros-do-hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/4/3/1/d431d329613fc2b1bd7723f0a5a801da-tb4.jpg",
+      "views": 417920
+    },
+    {
+      "id": "artist-os-paralamas-do-sucesso",
+      "name": "Os Paralamas do Sucesso",
+      "slug": "os-paralamas-do-sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/b/9/b/3b9b76986e4be6d334011f963cdf4189-tb4.jpg",
+      "views": 349912
+    },
+    {
+      "id": "artist-capital-inicial",
+      "name": "Capital Inicial",
+      "slug": "capital-inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/0/b/4/d0b4b8879ec7bebe772203e82f1599a9-tb4.jpg",
+      "views": 337688
+    },
+    {
+      "id": "artist-roupa-nova",
+      "name": "Roupa Nova",
+      "slug": "roupa-nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/3/8/0/0380a98e53a22d5f3b012a0b94773ebe-tb4.jpg",
+      "views": 327824
+    },
+    {
+      "id": "artist-jota-quest",
+      "name": "Jota Quest",
+      "slug": "jota-quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/7/2/3/2723da253acd3f92146ae7d37410fa5a-tb4.jpg",
+      "views": 314400
+    },
+    {
+      "id": "artist-guns-n-roses",
+      "name": "Guns N' Roses",
+      "slug": "guns-n-roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/4/a/5/b4a5066e0948fbcf72369d4f300d167e-tb4.jpg",
+      "views": 297680
+    },
+    {
+      "id": "artist-cassia-eller",
+      "name": "Cássia Eller",
+      "slug": "cassia-eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/e/6/c/ce6c9fa273a6cf881186ea0b7a0aa43d-tb4.jpg",
+      "views": 296936
+    },
+    {
+      "id": "artist-cazuza",
+      "name": "Cazuza",
+      "slug": "cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/c/3/5/fc35f9a15176e79e6500c48f9fe2608e-tb4.jpg",
+      "views": 293208
+    },
+    {
+      "id": "artist-coldplay",
+      "name": "Coldplay",
+      "slug": "coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/8/1/968130a35af44cbef50d7a4136b41074-tb4.jpg",
+      "views": 275216
+    },
+    {
+      "id": "artist-oasis",
+      "name": "Oasis",
+      "slug": "oasis",
+      "url": "https://www.cifraclub.com.br/oasis/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/7/6/3/9763e45a3226bdaf992a94eab4533913-tb4.jpg",
+      "views": 266992
+    },
+    {
+      "id": "artist-lulu-santos",
+      "name": "Lulu Santos",
+      "slug": "lulu-santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/5/8/7058e281608b6b8e650150ef928149de-tb4.jpg",
+      "views": 257776
+    },
+    {
+      "id": "artist-kid-abelha",
+      "name": "Kid Abelha",
+      "slug": "kid-abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/3/a/0/23a0fccea11614503372d835b802d7d6-tb4.jpg",
+      "views": 257096
+    },
+    {
+      "id": "artist-pink-floyd",
+      "name": "Pink Floyd",
+      "slug": "pink-floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/6/9/7/069718564c942d2988520b4e6888f459-tb4.jpg",
+      "views": 251256
+    },
+    {
+      "id": "artist-titas",
+      "name": "Titãs",
+      "slug": "titas",
+      "url": "https://www.cifraclub.com.br/titas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/9/9/479935ccb178dd62600be428398988d9-tb4.jpg",
+      "views": 228848
+    },
+    {
+      "id": "artist-airbag",
+      "name": "AIRBAG",
+      "slug": "airbag",
+      "url": "https://www.cifraclub.com.br/airbag/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/4/b/d/f4bd6ae4c3ed4cf45c44a4ca82389fe0-tb4.jpg",
+      "views": 198736
+    },
+    {
+      "id": "artist-rita-lee",
+      "name": "Rita Lee",
+      "slug": "rita-lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/0/0/1/300136151bca19619d15a01f6143456f-tb4.jpg",
+      "views": 198160
+    },
+    {
+      "id": "artist-elvis-presley",
+      "name": "Elvis Presley",
+      "slug": "elvis-presley",
+      "url": "https://www.cifraclub.com.br/elvis-presley/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/5/c/9/35c95c6474ff00a64d33b3cb0f25c5f6-tb4.jpg",
+      "views": 151152
+    },
+    {
+      "id": "artist-detonautas",
+      "name": "Detonautas",
+      "slug": "detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/c/c/7/fcc734be1944ea45d6b64987650c9e81-tb4.jpg",
+      "views": 131264
+    },
+    {
+      "id": "artist-bon-jovi",
+      "name": "Bon Jovi",
+      "slug": "bon-jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/2/8/a/b28abb2ae01c737908785619183d8f3c-tb4.jpg",
+      "views": 120000
+    },
+    {
+      "id": "artist-nenhum-de-nos",
+      "name": "Nenhum de Nós",
+      "slug": "nenhum-de-nos",
+      "url": "https://www.cifraclub.com.br/nenhum-de-nos/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/f/8/5/4f85ac5b0afbbb3b116e9d78378bee60-tb4.jpg",
+      "views": 110880
+    },
+    {
+      "id": "artist-andres-calamaro",
+      "name": "Andrés Calamaro",
+      "slug": "andres-calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/b/1/1/ab11c3cc409a07699f6ea24a54654bec-tb4.jpg",
+      "views": 109656
+    },
+    {
+      "id": "artist-soda-stereo",
+      "name": "Soda Stereo",
+      "slug": "soda-stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/1/c/f/61cf19fc65aea5dcd33d1799ee01d3ad-tb4.jpg",
+      "views": 102288
+    },
+    {
+      "id": "artist-creedence-clearwater-revival",
+      "name": "Creedence Clearwater Revival",
+      "slug": "creedence-clearwater-revival",
+      "url": "https://www.cifraclub.com.br/creedence-clearwater-revival/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/1/f/3/e1f301ee895c2b525b41a97eb0f68f4e-tb4.jpg",
+      "views": 96384
+    },
+    {
+      "id": "artist-pitty",
+      "name": "Pitty",
+      "slug": "pitty",
+      "url": "https://www.cifraclub.com.br/pitty/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/8/1/0881380b75c642746248b747bafcb802-tb4.jpg",
+      "views": 92540
+    },
+    {
+      "id": "artist-u2",
+      "name": "U2",
+      "slug": "u2",
+      "url": "https://www.cifraclub.com.br/u2/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/e/4/4/0e44c068fc4c006d868189affc733162-tb4.jpg",
+      "views": 91424
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "source": "Cifra Club",
+  "genre": "infantil",
+  "generatedAt": "2026-12-14T15:28:20.301Z",
+  "songs": [
+    {
+      "id": "cantigas-populares-parabens-pra-voce",
+      "title": "Parabéns Pra Você",
+      "artist": "Cantigas Populares",
+      "url": "https://www.cifraclub.com.br/cantigas-populares/parabens-pra-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "cantigas-populares",
+      "songSlug": "parabens-pra-voce",
+      "rank": 1,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/5/9/4/359479279ee5b0ae1d0df4c98754018e-tb4.jpg"
+    },
+    {
+      "id": "a-turma-do-balao-magico-super-fantastico",
+      "title": "Super Fantástico",
+      "artist": "A Turma do Balão Mágico",
+      "url": "https://www.cifraclub.com.br/a-turma-do-balao-magico/super-fantastico/",
+      "source": "Cifra Club",
+      "artistSlug": "a-turma-do-balao-magico",
+      "songSlug": "super-fantastico",
+      "rank": 2,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/5/1/ba516df9c86899a73298991904da1ca4-tb4.jpg"
+    },
+    {
+      "id": "dragon-ball-gt-sorriso-resplandecente",
+      "title": "Sorriso Resplandecente",
+      "artist": "Dragon Ball GT",
+      "url": "https://www.cifraclub.com.br/dragon-ball-gt/sorriso-resplandecente/",
+      "source": "Cifra Club",
+      "artistSlug": "dragon-ball-gt",
+      "songSlug": "sorriso-resplandecente",
+      "rank": 3,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "3-palavrinhas-a-alegria",
+      "title": "A Alegria",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/a-alegria/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "a-alegria",
+      "rank": 4,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "frozen-livre-estou-let-it-go",
+      "title": "Livre Estou (Let it Go)",
+      "artist": "Frozen",
+      "url": "https://www.cifraclub.com.br/frozen/livre-estou-let-it-go/",
+      "source": "Cifra Club",
+      "artistSlug": "frozen",
+      "songSlug": "livre-estou-let-it-go",
+      "rank": 5,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/d/1/1/3d11035b10d6321917f08d0dc89d8efa-tb4.jpg"
+    },
+    {
+      "id": "viva-a-vida-uma-festa-lembre-de-mim",
+      "title": "Lembre de Mim",
+      "artist": "Viva - A Vida É Uma Festa",
+      "url": "https://www.cifraclub.com.br/viva-a-vida-uma-festa/lembre-de-mim/",
+      "source": "Cifra Club",
+      "artistSlug": "viva-a-vida-uma-festa",
+      "songSlug": "lembre-de-mim",
+      "rank": 6,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "toy-story-amigo-estou-aqui",
+      "title": "Amigo Estou Aqui",
+      "artist": "Toy Story",
+      "url": "https://www.cifraclub.com.br/toy-story/amigo-estou-aqui/",
+      "source": "Cifra Club",
+      "artistSlug": "toy-story",
+      "songSlug": "amigo-estou-aqui",
+      "rank": 7,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "disney-um-mundo-ideal",
+      "title": "Um Mundo Ideal",
+      "artist": "Disney",
+      "url": "https://www.cifraclub.com.br/disney/um-mundo-ideal/",
+      "source": "Cifra Club",
+      "artistSlug": "disney",
+      "songSlug": "um-mundo-ideal",
+      "rank": 8,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/7/0/e/a70e0b92e4b802f54ae93f7ee498fb4b-tb4.jpg"
+    },
+    {
+      "id": "3-palavrinhas-homenzinho-torto",
+      "title": "Homenzinho Torto",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/homenzinho-torto/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "homenzinho-torto",
+      "rank": 9,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "temas-infantis-bate-o-sino",
+      "title": "Bate o Sino",
+      "artist": "Músicas Infantis",
+      "url": "https://www.cifraclub.com.br/temas-infantis/bate-o-sino/",
+      "source": "Cifra Club",
+      "artistSlug": "temas-infantis",
+      "songSlug": "bate-o-sino",
+      "rank": 10,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/9/6/5/c9655f4e9f116681fbadfa47eb85bc92-tb4.jpg"
+    },
+    {
+      "id": "o-rei-leao-hakuna-matata",
+      "title": "Hakuna Matata",
+      "artist": "O Rei Leão (The Lion King)",
+      "url": "https://www.cifraclub.com.br/o-rei-leao/hakuna-matata/",
+      "source": "Cifra Club",
+      "artistSlug": "o-rei-leao",
+      "songSlug": "hakuna-matata",
+      "rank": 11,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/e/9/2/2e920a5bc9b9593698289ba5eac1c2ee-tb4.jpg"
+    },
+    {
+      "id": "disney-remember-me",
+      "title": "Remember Me",
+      "artist": "Disney",
+      "url": "https://www.cifraclub.com.br/disney/remember-me/",
+      "source": "Cifra Club",
+      "artistSlug": "disney",
+      "songSlug": "remember-me",
+      "rank": 12,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/7/0/e/a70e0b92e4b802f54ae93f7ee498fb4b-tb4.jpg"
+    },
+    {
+      "id": "frozen-let-it-go",
+      "title": "Let It Go",
+      "artist": "Frozen",
+      "url": "https://www.cifraclub.com.br/frozen/let-it-go/",
+      "source": "Cifra Club",
+      "artistSlug": "frozen",
+      "songSlug": "let-it-go",
+      "rank": 13,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/d/1/1/3d11035b10d6321917f08d0dc89d8efa-tb4.jpg"
+    },
+    {
+      "id": "galinha-pintadinha-dona-aranha",
+      "title": "Dona Aranha",
+      "artist": "Galinha Pintadinha",
+      "url": "https://www.cifraclub.com.br/galinha-pintadinha/dona-aranha/",
+      "source": "Cifra Club",
+      "artistSlug": "galinha-pintadinha",
+      "songSlug": "dona-aranha",
+      "rank": 14,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/2/e/9/f2e9fa0cffceac638e12b2c1cba39f5f-tb4.jpg"
+    },
+    {
+      "id": "os-cavaleiros-do-zodiaco-musicas-pegasus-fantasy",
+      "title": "Pegasus Fantasy",
+      "artist": "Os Cavaleiros Do Zodíaco",
+      "url": "https://www.cifraclub.com.br/os-cavaleiros-do-zodiaco-musicas/pegasus-fantasy/",
+      "source": "Cifra Club",
+      "artistSlug": "os-cavaleiros-do-zodiaco-musicas",
+      "songSlug": "pegasus-fantasy",
+      "rank": 15,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/f/3/8/6f3842071e14b52559e4488454c61e6b-tb4.jpg"
+    },
+    {
+      "id": "temas-infantis-o-sapo-nao-lava-o-pe",
+      "title": "O Sapo Não Lava o Pé",
+      "artist": "Músicas Infantis",
+      "url": "https://www.cifraclub.com.br/temas-infantis/o-sapo-nao-lava-o-pe/",
+      "source": "Cifra Club",
+      "artistSlug": "temas-infantis",
+      "songSlug": "o-sapo-nao-lava-o-pe",
+      "rank": 16,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/9/6/5/c9655f4e9f116681fbadfa47eb85bc92-tb4.jpg"
+    },
+    {
+      "id": "3-palavrinhas-vem-com-josue",
+      "title": "Vem Com Josué",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/vem-com-josue/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "vem-com-josue",
+      "rank": 17,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "3-palavrinhas-celebrai-a-cristo",
+      "title": "Celebrai a Cristo",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/celebrai-a-cristo/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "celebrai-a-cristo",
+      "rank": 18,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "pequeno-cidadao-o-sol-a-lua",
+      "title": "O Sol e a Lua",
+      "artist": "Pequeno Cidadão",
+      "url": "https://www.cifraclub.com.br/pequeno-cidadao/o-sol-a-lua/",
+      "source": "Cifra Club",
+      "artistSlug": "pequeno-cidadao",
+      "songSlug": "o-sol-a-lua",
+      "rank": 19,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/b/1/e/bb1e67f957a951c1448b99207386bc3e-tb4.jpg"
+    },
+    {
+      "id": "xuxa-ilarie",
+      "title": "Ilariê",
+      "artist": "Xuxa",
+      "url": "https://www.cifraclub.com.br/xuxa/ilarie/",
+      "source": "Cifra Club",
+      "artistSlug": "xuxa",
+      "songSlug": "ilarie",
+      "rank": 20,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/d/9/6/bd96d07962e2b7113ecac5622c3521d8-tb4.jpg"
+    },
+    {
+      "id": "a-bela-e-a-fera-a-bela-e-a-fera",
+      "title": "A Bela e a Fera",
+      "artist": "A Bela e a Fera",
+      "url": "https://www.cifraclub.com.br/a-bela-e-a-fera/a-bela-e-a-fera/",
+      "source": "Cifra Club",
+      "artistSlug": "a-bela-e-a-fera",
+      "songSlug": "a-bela-e-a-fera",
+      "rank": 21,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/2/f/9/92f9dbeb1658a18081646fb4f5313e3b-tb4.jpg"
+    },
+    {
+      "id": "disney-vejo-enfim-a-luz-brilhar-i-see-the-light",
+      "title": "Vejo Enfim a Luz Brilhar (Enrolados)",
+      "artist": "Disney",
+      "url": "https://www.cifraclub.com.br/disney/vejo-enfim-a-luz-brilhar-i-see-the-light/",
+      "source": "Cifra Club",
+      "artistSlug": "disney",
+      "songSlug": "vejo-enfim-a-luz-brilhar-i-see-the-light",
+      "rank": 22,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/7/0/e/a70e0b92e4b802f54ae93f7ee498fb4b-tb4.jpg"
+    },
+    {
+      "id": "cantigas-populares-se-essa-rua-fosse-minha",
+      "title": "Se Essa Rua Fosse Minha",
+      "artist": "Cantigas Populares",
+      "url": "https://www.cifraclub.com.br/cantigas-populares/se-essa-rua-fosse-minha/",
+      "source": "Cifra Club",
+      "artistSlug": "cantigas-populares",
+      "songSlug": "se-essa-rua-fosse-minha",
+      "rank": 23,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/5/9/4/359479279ee5b0ae1d0df4c98754018e-tb4.jpg"
+    },
+    {
+      "id": "animadinhos-morto-vivo",
+      "title": "Morto-vivo",
+      "artist": "Animadinhos",
+      "url": "https://www.cifraclub.com.br/animadinhos/morto-vivo/",
+      "source": "Cifra Club",
+      "artistSlug": "animadinhos",
+      "songSlug": "morto-vivo",
+      "rank": 24,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "xuxa-lua-de-cristal",
+      "title": "Lua de Cristal",
+      "artist": "Xuxa",
+      "url": "https://www.cifraclub.com.br/xuxa/lua-de-cristal/",
+      "source": "Cifra Club",
+      "artistSlug": "xuxa",
+      "songSlug": "lua-de-cristal",
+      "rank": 25,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/d/9/6/bd96d07962e2b7113ecac5622c3521d8-tb4.jpg"
+    },
+    {
+      "id": "3-palavrinhas-eu-preciso-de-voce",
+      "title": "Eu Preciso de Você",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/eu-preciso-de-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "eu-preciso-de-voce",
+      "rank": 26,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "a-turma-do-balao-magico-e-tao-lindo",
+      "title": "É Tão Lindo",
+      "artist": "A Turma do Balão Mágico",
+      "url": "https://www.cifraclub.com.br/a-turma-do-balao-magico/e-tao-lindo/",
+      "source": "Cifra Club",
+      "artistSlug": "a-turma-do-balao-magico",
+      "songSlug": "e-tao-lindo",
+      "rank": 27,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/5/1/ba516df9c86899a73298991904da1ca4-tb4.jpg"
+    },
+    {
+      "id": "a-turma-do-balao-magico-lindo-balao-azul",
+      "title": "Lindo Balão Azul",
+      "artist": "A Turma do Balão Mágico",
+      "url": "https://www.cifraclub.com.br/a-turma-do-balao-magico/lindo-balao-azul/",
+      "source": "Cifra Club",
+      "artistSlug": "a-turma-do-balao-magico",
+      "songSlug": "lindo-balao-azul",
+      "rank": 28,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/5/1/ba516df9c86899a73298991904da1ca4-tb4.jpg"
+    },
+    {
+      "id": "sucessos-da-minha-escolinha-deixei-meu-sapatinho",
+      "title": "Deixei Meu Sapatinho",
+      "artist": "Sucessos da Minha Escolinha",
+      "url": "https://www.cifraclub.com.br/sucessos-da-minha-escolinha/deixei-meu-sapatinho/",
+      "source": "Cifra Club",
+      "artistSlug": "sucessos-da-minha-escolinha",
+      "songSlug": "deixei-meu-sapatinho",
+      "rank": 29,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "trem-da-alegria-he-man",
+      "title": "He-Man",
+      "artist": "Trem da Alegria",
+      "url": "https://www.cifraclub.com.br/trem-da-alegria/he-man/",
+      "source": "Cifra Club",
+      "artistSlug": "trem-da-alegria",
+      "songSlug": "he-man",
+      "rank": 30,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/2/3/082307d26ce9478faa284a06b70e8c39-tb4.jpg"
+    },
+    {
+      "id": "moana-trilha-sonora-de-nada",
+      "title": "De Nada",
+      "artist": "Moana",
+      "url": "https://www.cifraclub.com.br/moana-trilha-sonora/de-nada/",
+      "source": "Cifra Club",
+      "artistSlug": "moana-trilha-sonora",
+      "songSlug": "de-nada",
+      "rank": 31,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/e/2/f/ae2f7b244b117fb80c31d60ab05260fa-tb4.jpg"
+    },
+    {
+      "id": "mundo-bita-fazendinha",
+      "title": "Fazendinha",
+      "artist": "Mundo Bita",
+      "url": "https://www.cifraclub.com.br/mundo-bita/fazendinha/",
+      "source": "Cifra Club",
+      "artistSlug": "mundo-bita",
+      "songSlug": "fazendinha",
+      "rank": 32,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/c/7/4/cc7474c363e6143d6cc9e587e48e243a-tb4.jpg"
+    },
+    {
+      "id": "chaves-que-bonita-sua-roupa",
+      "title": "Que Bonita A Sua Roupa",
+      "artist": "Chaves (El Chavo Del Ocho)",
+      "url": "https://www.cifraclub.com.br/chaves/que-bonita-sua-roupa/",
+      "source": "Cifra Club",
+      "artistSlug": "chaves",
+      "songSlug": "que-bonita-sua-roupa",
+      "rank": 33,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/2/5/7/92577d4fd28985bab689439ef0285247-tb4.jpg"
+    },
+    {
+      "id": "temas-infantis-brilha-brilha-estrelinha",
+      "title": "Brilha Brilha Estrelinha",
+      "artist": "Músicas Infantis",
+      "url": "https://www.cifraclub.com.br/temas-infantis/brilha-brilha-estrelinha/",
+      "source": "Cifra Club",
+      "artistSlug": "temas-infantis",
+      "songSlug": "brilha-brilha-estrelinha",
+      "rank": 34,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/9/6/5/c9655f4e9f116681fbadfa47eb85bc92-tb4.jpg"
+    },
+    {
+      "id": "tarzan-no-meu-coracao-voce-vai-sempre-estar",
+      "title": "No Meu Coração Você Vai Sempre Estar",
+      "artist": "Tarzan",
+      "url": "https://www.cifraclub.com.br/tarzan/no-meu-coracao-voce-vai-sempre-estar/",
+      "source": "Cifra Club",
+      "artistSlug": "tarzan",
+      "songSlug": "no-meu-coracao-voce-vai-sempre-estar",
+      "rank": 35,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/3/9/a/f39a705f5a9e4a40f720a53d4627a589-tb4.jpg"
+    },
+    {
+      "id": "3-palavrinhas-pedro-tiago-joao-no-barquinho",
+      "title": "Pedro, Tiago, João No Barquinho",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/pedro-tiago-joao-no-barquinho/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "pedro-tiago-joao-no-barquinho",
+      "rank": 36,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "temas-infantis-alecrim",
+      "title": "Alecrim",
+      "artist": "Músicas Infantis",
+      "url": "https://www.cifraclub.com.br/temas-infantis/alecrim/",
+      "source": "Cifra Club",
+      "artistSlug": "temas-infantis",
+      "songSlug": "alecrim",
+      "rank": 37,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/9/6/5/c9655f4e9f116681fbadfa47eb85bc92-tb4.jpg"
+    },
+    {
+      "id": "animadinhos-celular-do-vovo",
+      "title": "Celular do Vovô",
+      "artist": "Animadinhos",
+      "url": "https://www.cifraclub.com.br/animadinhos/celular-do-vovo/",
+      "source": "Cifra Club",
+      "artistSlug": "animadinhos",
+      "songSlug": "celular-do-vovo",
+      "rank": 38,
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3"
+    },
+    {
+      "id": "trem-da-alegria-uni-duni-te",
+      "title": "Uni Duni Tê",
+      "artist": "Trem da Alegria",
+      "url": "https://www.cifraclub.com.br/trem-da-alegria/uni-duni-te/",
+      "source": "Cifra Club",
+      "artistSlug": "trem-da-alegria",
+      "songSlug": "uni-duni-te",
+      "rank": 39,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/2/3/082307d26ce9478faa284a06b70e8c39-tb4.jpg"
+    },
+    {
+      "id": "o-segredo-dos-animais-nao-vou-dar-pra-tras",
+      "title": "Não Vou Dar Pra Trás",
+      "artist": "O Segredo Dos Animais / Barnyard",
+      "url": "https://www.cifraclub.com.br/o-segredo-dos-animais/nao-vou-dar-pra-tras/",
+      "source": "Cifra Club",
+      "artistSlug": "o-segredo-dos-animais",
+      "songSlug": "nao-vou-dar-pra-tras",
+      "rank": 40,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/a/0/2/6a02c27b4ef501062ad946a6f2019fc4-tb4.jpg"
+    },
+    {
+      "id": "carrossel-2012-pana-pana",
+      "title": "Paná-paná",
+      "artist": "Carrossel (2012)",
+      "url": "https://www.cifraclub.com.br/carrossel-2012/pana-pana/",
+      "source": "Cifra Club",
+      "artistSlug": "carrossel-2012",
+      "songSlug": "pana-pana",
+      "rank": 41,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/8/4/f/d84f89f660e984112c2f967c3ff376d5-tb4.jpg"
+    },
+    {
+      "id": "3-palavrinhas-rei-davi",
+      "title": "Rei Davi",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/rei-davi/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "rei-davi",
+      "rank": 42,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "moana-trilha-sonora-saber-quem-sou",
+      "title": "Saber Quem Sou",
+      "artist": "Moana",
+      "url": "https://www.cifraclub.com.br/moana-trilha-sonora/saber-quem-sou/",
+      "source": "Cifra Club",
+      "artistSlug": "moana-trilha-sonora",
+      "songSlug": "saber-quem-sou",
+      "rank": 43,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/e/2/f/ae2f7b244b117fb80c31d60ab05260fa-tb4.jpg"
+    },
+    {
+      "id": "3-palavrinhas-parabens-do-3palavrinhas",
+      "title": "Parabéns",
+      "artist": "3 Palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/parabens-do-3palavrinhas/",
+      "source": "Cifra Club",
+      "artistSlug": "3-palavrinhas",
+      "songSlug": "parabens-do-3palavrinhas",
+      "rank": 44,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg"
+    },
+    {
+      "id": "galinha-pintadinha-pintinho-amarelinho",
+      "title": "Pintinho Amarelinho",
+      "artist": "Galinha Pintadinha",
+      "url": "https://www.cifraclub.com.br/galinha-pintadinha/pintinho-amarelinho/",
+      "source": "Cifra Club",
+      "artistSlug": "galinha-pintadinha",
+      "songSlug": "pintinho-amarelinho",
+      "rank": 45,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/2/e/9/f2e9fa0cffceac638e12b2c1cba39f5f-tb4.jpg"
+    },
+    {
+      "id": "galinha-pintadinha-borboletinha",
+      "title": "Borboletinha",
+      "artist": "Galinha Pintadinha",
+      "url": "https://www.cifraclub.com.br/galinha-pintadinha/borboletinha/",
+      "source": "Cifra Club",
+      "artistSlug": "galinha-pintadinha",
+      "songSlug": "borboletinha",
+      "rank": 46,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/2/e/9/f2e9fa0cffceac638e12b2c1cba39f5f-tb4.jpg"
+    },
+    {
+      "id": "adriana-partimpim-fico-assim-sem-voce",
+      "title": "Fico Assim Sem Você",
+      "artist": "Adriana Partimpim",
+      "url": "https://www.cifraclub.com.br/adriana-partimpim/fico-assim-sem-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "adriana-partimpim",
+      "songSlug": "fico-assim-sem-voce",
+      "rank": 47,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/8/a/7/88a779861fd72a91a5f543c4f7bf667e-tb4.jpg"
+    },
+    {
+      "id": "torajo-diferente-juntos",
+      "title": "Diferente Juntos",
+      "artist": "Mundo Torajo",
+      "url": "https://www.cifraclub.com.br/torajo/diferente-juntos/",
+      "source": "Cifra Club",
+      "artistSlug": "torajo",
+      "songSlug": "diferente-juntos",
+      "rank": 48,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/5/0/0/e5004a53640fca6c21eecb7cbbd8423a-tb4.jpg"
+    },
+    {
+      "id": "palavra-cantada-peixe-vivo",
+      "title": "Peixe Vivo",
+      "artist": "Palavra Cantada",
+      "url": "https://www.cifraclub.com.br/palavra-cantada/peixe-vivo/",
+      "source": "Cifra Club",
+      "artistSlug": "palavra-cantada",
+      "songSlug": "peixe-vivo",
+      "rank": 49,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/2/9/3/c293a6aa49b78afabf972ff3eda38d8a-tb4.jpg"
+    },
+    {
+      "id": "steven-universo-crystal-gems-abertura",
+      "title": "Nós Somos As Crystal Gems (Abertura)",
+      "artist": "Steven Universo",
+      "url": "https://www.cifraclub.com.br/steven-universo/crystal-gems-abertura/",
+      "source": "Cifra Club",
+      "artistSlug": "steven-universo",
+      "songSlug": "crystal-gems-abertura",
+      "rank": 50,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/7/1/9671e9fcfe55bf1edea50ea968c54be2-tb4.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-3-palavrinhas",
+      "name": "3 Palavrinhas",
+      "slug": "3-palavrinhas",
+      "url": "https://www.cifraclub.com.br/3-palavrinhas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/2/d/c12dd48650c942f6ceb23caf53f7eeaa-tb4.jpg",
+      "views": 103616
+    },
+    {
+      "id": "artist-disney",
+      "name": "Disney",
+      "slug": "disney",
+      "url": "https://www.cifraclub.com.br/disney/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/7/0/e/a70e0b92e4b802f54ae93f7ee498fb4b-tb4.jpg",
+      "views": 102272
+    },
+    {
+      "id": "artist-cantigas-populares",
+      "name": "Cantigas Populares",
+      "slug": "cantigas-populares",
+      "url": "https://www.cifraclub.com.br/cantigas-populares/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/5/9/4/359479279ee5b0ae1d0df4c98754018e-tb4.jpg",
+      "views": 82752
+    },
+    {
+      "id": "artist-temas-infantis",
+      "name": "Músicas Infantis",
+      "slug": "temas-infantis",
+      "url": "https://www.cifraclub.com.br/temas-infantis/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/9/6/5/c9655f4e9f116681fbadfa47eb85bc92-tb4.jpg",
+      "views": 70976
+    },
+    {
+      "id": "artist-a-turma-do-balao-magico",
+      "name": "A Turma do Balão Mágico",
+      "slug": "a-turma-do-balao-magico",
+      "url": "https://www.cifraclub.com.br/a-turma-do-balao-magico/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/5/1/ba516df9c86899a73298991904da1ca4-tb4.jpg",
+      "views": 35944
+    },
+    {
+      "id": "artist-galinha-pintadinha",
+      "name": "Galinha Pintadinha",
+      "slug": "galinha-pintadinha",
+      "url": "https://www.cifraclub.com.br/galinha-pintadinha/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/2/e/9/f2e9fa0cffceac638e12b2c1cba39f5f-tb4.jpg",
+      "views": 35008
+    },
+    {
+      "id": "artist-frozen",
+      "name": "Frozen",
+      "slug": "frozen",
+      "url": "https://www.cifraclub.com.br/frozen/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/d/1/1/3d11035b10d6321917f08d0dc89d8efa-tb4.jpg",
+      "views": 31368
+    },
+    {
+      "id": "artist-xuxa",
+      "name": "Xuxa",
+      "slug": "xuxa",
+      "url": "https://www.cifraclub.com.br/xuxa/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/d/9/6/bd96d07962e2b7113ecac5622c3521d8-tb4.jpg",
+      "views": 21488
+    },
+    {
+      "id": "artist-o-rei-leao",
+      "name": "O Rei Leão (The Lion King)",
+      "slug": "o-rei-leao",
+      "url": "https://www.cifraclub.com.br/o-rei-leao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/e/9/2/2e920a5bc9b9593698289ba5eac1c2ee-tb4.jpg",
+      "views": 16952
+    },
+    {
+      "id": "artist-dragon-ball-gt",
+      "name": "Dragon Ball GT",
+      "slug": "dragon-ball-gt",
+      "url": "https://www.cifraclub.com.br/dragon-ball-gt/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 16496
+    },
+    {
+      "id": "artist-palavra-cantada",
+      "name": "Palavra Cantada",
+      "slug": "palavra-cantada",
+      "url": "https://www.cifraclub.com.br/palavra-cantada/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/2/9/3/c293a6aa49b78afabf972ff3eda38d8a-tb4.jpg",
+      "views": 11872
+    },
+    {
+      "id": "artist-os-cavaleiros-do-zodiaco-musicas",
+      "name": "Os Cavaleiros Do Zodíaco",
+      "slug": "os-cavaleiros-do-zodiaco-musicas",
+      "url": "https://www.cifraclub.com.br/os-cavaleiros-do-zodiaco-musicas/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/f/3/8/6f3842071e14b52559e4488454c61e6b-tb4.jpg",
+      "views": 9176
+    },
+    {
+      "id": "artist-viva-a-vida-uma-festa",
+      "name": "Viva - A Vida É Uma Festa",
+      "slug": "viva-a-vida-uma-festa",
+      "url": "https://www.cifraclub.com.br/viva-a-vida-uma-festa/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 9126
+    },
+    {
+      "id": "artist-moana-trilha-sonora",
+      "name": "Moana",
+      "slug": "moana-trilha-sonora",
+      "url": "https://www.cifraclub.com.br/moana-trilha-sonora/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/e/2/f/ae2f7b244b117fb80c31d60ab05260fa-tb4.jpg",
+      "views": 9104
+    },
+    {
+      "id": "artist-steven-universo",
+      "name": "Steven Universo",
+      "slug": "steven-universo",
+      "url": "https://www.cifraclub.com.br/steven-universo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/7/1/9671e9fcfe55bf1edea50ea968c54be2-tb4.jpg",
+      "views": 7889
+    },
+    {
+      "id": "artist-toy-story",
+      "name": "Toy Story",
+      "slug": "toy-story",
+      "url": "https://www.cifraclub.com.br/toy-story/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 7552
+    },
+    {
+      "id": "artist-chaves",
+      "name": "Chaves (El Chavo Del Ocho)",
+      "slug": "chaves",
+      "url": "https://www.cifraclub.com.br/chaves/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/2/5/7/92577d4fd28985bab689439ef0285247-tb4.jpg",
+      "views": 7360
+    },
+    {
+      "id": "artist-trem-da-alegria",
+      "name": "Trem da Alegria",
+      "slug": "trem-da-alegria",
+      "url": "https://www.cifraclub.com.br/trem-da-alegria/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/2/3/082307d26ce9478faa284a06b70e8c39-tb4.jpg",
+      "views": 6668
+    },
+    {
+      "id": "artist-temas-de-filmes",
+      "name": "Temas de Filmes",
+      "slug": "temas-de-filmes",
+      "url": "https://www.cifraclub.com.br/temas-de-filmes/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/4/8/d/348dc303f038c027b4740279f5cd241c-tb4.jpg",
+      "views": 6504
+    },
+    {
+      "id": "artist-grupo-triii",
+      "name": "Grupo Triii",
+      "slug": "grupo-triii",
+      "url": "https://www.cifraclub.com.br/grupo-triii/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/5/4/b/354b23cf4ff16be9b603b06c08b613ce-tb4.jpg",
+      "views": 5676
+    },
+    {
+      "id": "artist-mundo-bita",
+      "name": "Mundo Bita",
+      "slug": "mundo-bita",
+      "url": "https://www.cifraclub.com.br/mundo-bita/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/c/7/4/cc7474c363e6143d6cc9e587e48e243a-tb4.jpg",
+      "views": 4761
+    },
+    {
+      "id": "artist-a-bela-e-a-fera",
+      "name": "A Bela e a Fera",
+      "slug": "a-bela-e-a-fera",
+      "url": "https://www.cifraclub.com.br/a-bela-e-a-fera/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/2/f/9/92f9dbeb1658a18081646fb4f5313e3b-tb4.jpg",
+      "views": 4720
+    },
+    {
+      "id": "artist-carrossel-2012",
+      "name": "Carrossel (2012)",
+      "slug": "carrossel-2012",
+      "url": "https://www.cifraclub.com.br/carrossel-2012/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/8/4/f/d84f89f660e984112c2f967c3ff376d5-tb4.jpg",
+      "views": 4342
+    },
+    {
+      "id": "artist-cantinho-da-crianca",
+      "name": "Cantinho da Criança",
+      "slug": "cantinho-da-crianca",
+      "url": "https://www.cifraclub.com.br/cantinho-da-crianca/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 4204
+    },
+    {
+      "id": "artist-torajo",
+      "name": "Mundo Torajo",
+      "slug": "torajo",
+      "url": "https://www.cifraclub.com.br/torajo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/e/5/0/0/e5004a53640fca6c21eecb7cbbd8423a-tb4.jpg",
+      "views": 3793
+    },
+    {
+      "id": "artist-barbie",
+      "name": "Barbie",
+      "slug": "barbie",
+      "url": "https://www.cifraclub.com.br/barbie/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/e/c/e/cecef99ffa03c024c66fbbb0e7614aea-tb4.jpg",
+      "views": 3686
+    },
+    {
+      "id": "artist-animadinhos",
+      "name": "Animadinhos",
+      "slug": "animadinhos",
+      "url": "https://www.cifraclub.com.br/animadinhos/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 3401
+    },
+    {
+      "id": "artist-sucessos-da-minha-escolinha",
+      "name": "Sucessos da Minha Escolinha",
+      "slug": "sucessos-da-minha-escolinha",
+      "url": "https://www.cifraclub.com.br/sucessos-da-minha-escolinha/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 2800
+    },
+    {
+      "id": "artist-pequeno-cidadao",
+      "name": "Pequeno Cidadão",
+      "slug": "pequeno-cidadao",
+      "url": "https://www.cifraclub.com.br/pequeno-cidadao/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/b/1/e/bb1e67f957a951c1448b99207386bc3e-tb4.jpg",
+      "views": 2715
+    },
+    {
+      "id": "artist-carrossel",
+      "name": "Carrossel",
+      "slug": "carrossel",
+      "url": "https://www.cifraclub.com.br/carrossel/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 2536
+    }
+  ]
+}

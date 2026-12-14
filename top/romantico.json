@@ -1,0 +1,797 @@
+{
+  "source": "Cifra Club",
+  "genre": "romantico",
+  "generatedAt": "2026-12-14T15:28:20.301Z",
+  "songs": [
+    {
+      "id": "fernando-mendes-a-desconhecida",
+      "title": "A Desconhecida",
+      "artist": "Fernando Mendes",
+      "url": "https://www.cifraclub.com.br/fernando-mendes/a-desconhecida/",
+      "source": "Cifra Club",
+      "artistSlug": "fernando-mendes",
+      "songSlug": "a-desconhecida",
+      "rank": 1,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/f/5/44f5d3f6cb85b8fda975741cd0dff018-tb4.jpg"
+    },
+    {
+      "id": "ritchie-menina-veneno",
+      "title": "Menina Veneno",
+      "artist": "Ritchie",
+      "url": "https://www.cifraclub.com.br/ritchie/menina-veneno/",
+      "source": "Cifra Club",
+      "artistSlug": "ritchie",
+      "songSlug": "menina-veneno",
+      "rank": 2,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/5/7/9/b579b19539e51ec592605ecbdfbe0cac-tb4.jpg"
+    },
+    {
+      "id": "guilherme-arantes-cheia-de-charme",
+      "title": "Cheia de Charme",
+      "artist": "Guilherme Arantes",
+      "url": "https://www.cifraclub.com.br/guilherme-arantes/cheia-de-charme/",
+      "source": "Cifra Club",
+      "artistSlug": "guilherme-arantes",
+      "songSlug": "cheia-de-charme",
+      "rank": 3,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/5/9/96591bc54747d50e983421b7f54e63e9-tb4.jpg"
+    },
+    {
+      "id": "wando-fogo-paixao",
+      "title": "Fogo e Paixão",
+      "artist": "Wando",
+      "url": "https://www.cifraclub.com.br/wando/fogo-paixao/",
+      "source": "Cifra Club",
+      "artistSlug": "wando",
+      "songSlug": "fogo-paixao",
+      "rank": 4,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/b/c/f/abcf0f44560d5e50a77badcf1222aaf7-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-pareco-um-menino",
+      "title": "Pareço Um Menino",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/pareco-um-menino/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "pareco-um-menino",
+      "rank": 5,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-caca-cacador",
+      "title": "Caça e Caçador",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/caca-cacador/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "caca-cacador",
+      "rank": 6,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "jose-feliciano-feliz-navidad",
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "url": "https://www.cifraclub.com.br/jose-feliciano/feliz-navidad/",
+      "source": "Cifra Club",
+      "artistSlug": "jose-feliciano",
+      "songSlug": "feliz-navidad",
+      "rank": 7,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/5/4/ba5450be095e2c622499f366c1871b99-tb4.jpg"
+    },
+    {
+      "id": "jose-ribeiro-a-beleza-da-rosa",
+      "title": "A Beleza da Rosa",
+      "artist": "José Ribeiro",
+      "url": "https://www.cifraclub.com.br/jose-ribeiro/a-beleza-da-rosa/",
+      "source": "Cifra Club",
+      "artistSlug": "jose-ribeiro",
+      "songSlug": "a-beleza-da-rosa",
+      "rank": 8,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/0/5/9/8059e5b4b62832f771b14042ae3b6e62-tb4.jpg"
+    },
+    {
+      "id": "luis-fonsi-despacito",
+      "title": "Despacito",
+      "artist": "Luis Fonsi",
+      "url": "https://www.cifraclub.com.br/luis-fonsi/despacito/",
+      "source": "Cifra Club",
+      "artistSlug": "luis-fonsi",
+      "songSlug": "despacito",
+      "rank": 9,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/e/e/a/2eea67747db7b13fe843de7f56997cc6-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-so-voce",
+      "title": "Só Você",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/so-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "so-voce",
+      "rank": 10,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "guilherme-arantes-meu-mundo-nada-mais",
+      "title": "Meu Mundo e Nada Mais",
+      "artist": "Guilherme Arantes",
+      "url": "https://www.cifraclub.com.br/guilherme-arantes/meu-mundo-nada-mais/",
+      "source": "Cifra Club",
+      "artistSlug": "guilherme-arantes",
+      "songSlug": "meu-mundo-nada-mais",
+      "rank": 11,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/5/9/96591bc54747d50e983421b7f54e63e9-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-pai",
+      "title": "Pai",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/pai/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "pai",
+      "rank": 12,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "luis-miguel-la-barca",
+      "title": "La Barca",
+      "artist": "Luis Miguel",
+      "url": "https://www.cifraclub.com.br/luis-miguel/la-barca/",
+      "source": "Cifra Club",
+      "artistSlug": "luis-miguel",
+      "songSlug": "la-barca",
+      "rank": 13,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/e/a/44eaf022b7f13098aa820b994a3c0768-tb4.jpg"
+    },
+    {
+      "id": "castro-cristian-por-amarte-asi",
+      "title": "Por Amarte Así",
+      "artist": "Cristian Castro",
+      "url": "https://www.cifraclub.com.br/castro-cristian/por-amarte-asi/",
+      "source": "Cifra Club",
+      "artistSlug": "castro-cristian",
+      "songSlug": "por-amarte-asi",
+      "rank": 14,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/e/8/3/4e83981f906de2ad1de49d3d1f50e53d-tb4.jpg"
+    },
+    {
+      "id": "markinhos-moura-meu-mel",
+      "title": "Meu Mel",
+      "artist": "Markinhos Moura",
+      "url": "https://www.cifraclub.com.br/markinhos-moura/meu-mel/",
+      "source": "Cifra Club",
+      "artistSlug": "markinhos-moura",
+      "songSlug": "meu-mel",
+      "rank": 15,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/f/f/5/8ff5e96f4ecc6dbcc85db6fdc7fa5ed4-tb4.jpg"
+    },
+    {
+      "id": "nino-bravo-un-beso-una-flor",
+      "title": "Un Beso Y Una Flor",
+      "artist": "Nino Bravo",
+      "url": "https://www.cifraclub.com.br/nino-bravo/un-beso-una-flor/",
+      "source": "Cifra Club",
+      "artistSlug": "nino-bravo",
+      "songSlug": "un-beso-una-flor",
+      "rank": 16,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/f/6/0/cf60b6f318ba6d10e4c462ce00f61f87-tb4.jpg"
+    },
+    {
+      "id": "fernando-mendes-voce-nao-me-ensinou-te-esquecer-16062",
+      "title": "Você não me ensinou a te esquecer",
+      "artist": "Fernando Mendes",
+      "url": "https://www.cifraclub.com.br/fernando-mendes/voce-nao-me-ensinou-te-esquecer-16062/",
+      "source": "Cifra Club",
+      "artistSlug": "fernando-mendes",
+      "songSlug": "voce-nao-me-ensinou-te-esquecer-16062",
+      "rank": 17,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/f/5/44f5d3f6cb85b8fda975741cd0dff018-tb4.jpg"
+    },
+    {
+      "id": "castro-cristian-no-podras",
+      "title": "No Podrás",
+      "artist": "Cristian Castro",
+      "url": "https://www.cifraclub.com.br/castro-cristian/no-podras/",
+      "source": "Cifra Club",
+      "artistSlug": "castro-cristian",
+      "songSlug": "no-podras",
+      "rank": 18,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/e/8/3/4e83981f906de2ad1de49d3d1f50e53d-tb4.jpg"
+    },
+    {
+      "id": "arjona-ricardo-fuiste-tu",
+      "title": "Fuiste Tú (Part. Gaby Moreno)",
+      "artist": "Ricardo Arjona",
+      "url": "https://www.cifraclub.com.br/arjona-ricardo/fuiste-tu/",
+      "source": "Cifra Club",
+      "artistSlug": "arjona-ricardo",
+      "songSlug": "fuiste-tu",
+      "rank": 19,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/f/9/9/bf990cd3043c55db438e214ab840f92a-tb4.jpg"
+    },
+    {
+      "id": "marx-richard-right-here-waiting",
+      "title": "Right Here Waiting",
+      "artist": "Richard Marx",
+      "url": "https://www.cifraclub.com.br/marx-richard/right-here-waiting/",
+      "source": "Cifra Club",
+      "artistSlug": "marx-richard",
+      "songSlug": "right-here-waiting",
+      "rank": 20,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/2/9/4/029400e403c7c74b7df6d5656a3934a9-tb4.jpg"
+    },
+    {
+      "id": "carlos-baute-colgando-en-tus-manos",
+      "title": "Colgando En Tus Manos (Part. Marta Sanchez)",
+      "artist": "Carlos Baute",
+      "url": "https://www.cifraclub.com.br/carlos-baute/colgando-en-tus-manos/",
+      "source": "Cifra Club",
+      "artistSlug": "carlos-baute",
+      "songSlug": "colgando-en-tus-manos",
+      "rank": 21,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/f/0/c/df0cd6e9b6a48849b5ab43260df87e77-tb4.jpg"
+    },
+    {
+      "id": "marco-antonio-solis-si-no-te-hubieras-ido",
+      "title": "Si No Te Hubieras Ido",
+      "artist": "Marco Antonio Solís",
+      "url": "https://www.cifraclub.com.br/marco-antonio-solis/si-no-te-hubieras-ido/",
+      "source": "Cifra Club",
+      "artistSlug": "marco-antonio-solis",
+      "songSlug": "si-no-te-hubieras-ido",
+      "rank": 22,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/a/2/7/1a275ff827cf8d9a842e8f6669444e80-tb4.jpg"
+    },
+    {
+      "id": "alejandro-sanz-corazon-partio",
+      "title": "Corazón Partio",
+      "artist": "Alejandro Sanz",
+      "url": "https://www.cifraclub.com.br/alejandro-sanz/corazon-partio/",
+      "source": "Cifra Club",
+      "artistSlug": "alejandro-sanz",
+      "songSlug": "corazon-partio",
+      "rank": 23,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/8/9/0/b890d169ccb9beb739a0bcf07892a00c-tb4.jpg"
+    },
+    {
+      "id": "alejandro-sanz-y-si-fuera-ella",
+      "title": "Y si fuera ella",
+      "artist": "Alejandro Sanz",
+      "url": "https://www.cifraclub.com.br/alejandro-sanz/y-si-fuera-ella/",
+      "source": "Cifra Club",
+      "artistSlug": "alejandro-sanz",
+      "songSlug": "y-si-fuera-ella",
+      "rank": 24,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/8/9/0/b890d169ccb9beb739a0bcf07892a00c-tb4.jpg"
+    },
+    {
+      "id": "luis-miguel-hasta-que-me-olvides",
+      "title": "Hasta Que Me Olvides",
+      "artist": "Luis Miguel",
+      "url": "https://www.cifraclub.com.br/luis-miguel/hasta-que-me-olvides/",
+      "source": "Cifra Club",
+      "artistSlug": "luis-miguel",
+      "songSlug": "hasta-que-me-olvides",
+      "rank": 25,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/e/a/44eaf022b7f13098aa820b994a3c0768-tb4.jpg"
+    },
+    {
+      "id": "gianluca-grignani-mi-historia-entre-tus-dedos",
+      "title": "Mi Historia Entre Tus Dedos",
+      "artist": "Gianluca Grignani",
+      "url": "https://www.cifraclub.com.br/gianluca-grignani/mi-historia-entre-tus-dedos/",
+      "source": "Cifra Club",
+      "artistSlug": "gianluca-grignani",
+      "songSlug": "mi-historia-entre-tus-dedos",
+      "rank": 26,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/b/8/6/7b86a9d9598dd1ee8f5ba9ec31b73166-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-20-poucos-anos",
+      "title": "20 e Poucos Anos",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/20-poucos-anos/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "20-poucos-anos",
+      "rank": 27,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "james-taylor-youve-got-friend",
+      "title": "You've Got A Friend",
+      "artist": "James Taylor",
+      "url": "https://www.cifraclub.com.br/james-taylor/youve-got-friend/",
+      "source": "Cifra Club",
+      "artistSlug": "james-taylor",
+      "songSlug": "youve-got-friend",
+      "rank": 28,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/b/d/a/4bda7f2616d13bfcc258ceac19b4457b-tb4.jpg"
+    },
+    {
+      "id": "wando-moca",
+      "title": "Moça",
+      "artist": "Wando",
+      "url": "https://www.cifraclub.com.br/wando/moca/",
+      "source": "Cifra Club",
+      "artistSlug": "wando",
+      "songSlug": "moca",
+      "rank": 29,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/b/c/f/abcf0f44560d5e50a77badcf1222aaf7-tb4.jpg"
+    },
+    {
+      "id": "ricardo-montaner-tan-enamorados",
+      "title": "Tan Enamorados",
+      "artist": "Ricardo Montaner",
+      "url": "https://www.cifraclub.com.br/ricardo-montaner/tan-enamorados/",
+      "source": "Cifra Club",
+      "artistSlug": "ricardo-montaner",
+      "songSlug": "tan-enamorados",
+      "rank": 30,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/a/e/d/1aed329f505a67c156079ddd08d791ac-tb4.jpg"
+    },
+    {
+      "id": "patricia-marx-espelhos-dagua",
+      "title": "Espelhos D'agua",
+      "artist": "Patricia Marx",
+      "url": "https://www.cifraclub.com.br/patricia-marx/espelhos-dagua/",
+      "source": "Cifra Club",
+      "artistSlug": "patricia-marx",
+      "songSlug": "espelhos-dagua",
+      "rank": 31,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/8/0/c/180c8ccbbd5cee161b56b988b4c6377f-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-alma-gemea",
+      "title": "Alma Gêmea",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/alma-gemea/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "alma-gemea",
+      "rank": 32,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "castro-cristian-yo-queria",
+      "title": "Yo Quería",
+      "artist": "Cristian Castro",
+      "url": "https://www.cifraclub.com.br/castro-cristian/yo-queria/",
+      "source": "Cifra Club",
+      "artistSlug": "castro-cristian",
+      "songSlug": "yo-queria",
+      "rank": 33,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/e/8/3/4e83981f906de2ad1de49d3d1f50e53d-tb4.jpg"
+    },
+    {
+      "id": "lairton-morango-do-nordeste",
+      "title": "Morango Do Nordeste",
+      "artist": "Lairton",
+      "url": "https://www.cifraclub.com.br/lairton/morango-do-nordeste/",
+      "source": "Cifra Club",
+      "artistSlug": "lairton",
+      "songSlug": "morango-do-nordeste",
+      "rank": 34,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/e/a/1/2ea160589790b0cf97784a2e6c0ae8fa-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-esqueca",
+      "title": "Esqueça",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/esqueca/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "esqueca",
+      "rank": 35,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "fernando-mendes-cadeira-de-rodas",
+      "title": "Cadeira de Rodas",
+      "artist": "Fernando Mendes",
+      "url": "https://www.cifraclub.com.br/fernando-mendes/cadeira-de-rodas/",
+      "source": "Cifra Club",
+      "artistSlug": "fernando-mendes",
+      "songSlug": "cadeira-de-rodas",
+      "rank": 36,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/f/5/44f5d3f6cb85b8fda975741cd0dff018-tb4.jpg"
+    },
+    {
+      "id": "alejandro-sanz-amiga-mia",
+      "title": "Amiga Mía",
+      "artist": "Alejandro Sanz",
+      "url": "https://www.cifraclub.com.br/alejandro-sanz/amiga-mia/",
+      "source": "Cifra Club",
+      "artistSlug": "alejandro-sanz",
+      "songSlug": "amiga-mia",
+      "rank": 37,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/8/9/0/b890d169ccb9beb739a0bcf07892a00c-tb4.jpg"
+    },
+    {
+      "id": "luis-miguel-cuando-calienta-el-sol",
+      "title": "Cuando calienta el sol",
+      "artist": "Luis Miguel",
+      "url": "https://www.cifraclub.com.br/luis-miguel/cuando-calienta-el-sol/",
+      "source": "Cifra Club",
+      "artistSlug": "luis-miguel",
+      "songSlug": "cuando-calienta-el-sol",
+      "rank": 38,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/e/a/44eaf022b7f13098aa820b994a3c0768-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-quando-gira-mundo",
+      "title": "Quando gira o mundo",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/quando-gira-mundo/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "quando-gira-mundo",
+      "rank": 39,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "guilherme-arantes-um-dia-um-adeus-3571",
+      "title": "Um Dia, Um Adeus",
+      "artist": "Guilherme Arantes",
+      "url": "https://www.cifraclub.com.br/guilherme-arantes/um-dia-um-adeus-3571/",
+      "source": "Cifra Club",
+      "artistSlug": "guilherme-arantes",
+      "songSlug": "um-dia-um-adeus-3571",
+      "rank": 40,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/5/9/96591bc54747d50e983421b7f54e63e9-tb4.jpg"
+    },
+    {
+      "id": "gloria-estefan-hoy",
+      "title": "Hoy",
+      "artist": "Gloria Estefan",
+      "url": "https://www.cifraclub.com.br/gloria-estefan/hoy/",
+      "source": "Cifra Club",
+      "artistSlug": "gloria-estefan",
+      "songSlug": "hoy",
+      "rank": 41,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/f/4/2/8f4206791fd4e1c8d6ccbb69668383ef-tb4.jpg"
+    },
+    {
+      "id": "fabio-jr-sem-limites-pra-sonhar",
+      "title": "Sem limites pra sonhar",
+      "artist": "Fábio Jr.",
+      "url": "https://www.cifraclub.com.br/fabio-jr/sem-limites-pra-sonhar/",
+      "source": "Cifra Club",
+      "artistSlug": "fabio-jr",
+      "songSlug": "sem-limites-pra-sonhar",
+      "rank": 42,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg"
+    },
+    {
+      "id": "fernando-mendes-eu-queria-dizer-que-te-amo-numa-cancao",
+      "title": "Eu queria dizer que te amo numa canção",
+      "artist": "Fernando Mendes",
+      "url": "https://www.cifraclub.com.br/fernando-mendes/eu-queria-dizer-que-te-amo-numa-cancao/",
+      "source": "Cifra Club",
+      "artistSlug": "fernando-mendes",
+      "songSlug": "eu-queria-dizer-que-te-amo-numa-cancao",
+      "rank": 43,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/f/5/44f5d3f6cb85b8fda975741cd0dff018-tb4.jpg"
+    },
+    {
+      "id": "luis-miguel-suave",
+      "title": "Suave",
+      "artist": "Luis Miguel",
+      "url": "https://www.cifraclub.com.br/luis-miguel/suave/",
+      "source": "Cifra Club",
+      "artistSlug": "luis-miguel",
+      "songSlug": "suave",
+      "rank": 44,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/e/a/44eaf022b7f13098aa820b994a3c0768-tb4.jpg"
+    },
+    {
+      "id": "luan-e-vanessa-quatro-semanas-de-amor",
+      "title": "Quatro Semanas de Amor",
+      "artist": "Luan e Vanessa",
+      "url": "https://www.cifraclub.com.br/luan-e-vanessa/quatro-semanas-de-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "luan-e-vanessa",
+      "songSlug": "quatro-semanas-de-amor",
+      "rank": 45
+    },
+    {
+      "id": "patricia-marx-quando-chove",
+      "title": "Quando Chove",
+      "artist": "Patricia Marx",
+      "url": "https://www.cifraclub.com.br/patricia-marx/quando-chove/",
+      "source": "Cifra Club",
+      "artistSlug": "patricia-marx",
+      "songSlug": "quando-chove",
+      "rank": 46,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/8/0/c/180c8ccbbd5cee161b56b988b4c6377f-tb4.jpg"
+    },
+    {
+      "id": "jose-luis-perales-y-como-es-el",
+      "title": "Y Cómo Es El?",
+      "artist": "José Luis Perales",
+      "url": "https://www.cifraclub.com.br/jose-luis-perales/y-como-es-el/",
+      "source": "Cifra Club",
+      "artistSlug": "jose-luis-perales",
+      "songSlug": "y-como-es-el",
+      "rank": 47,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/d/7/7/fd77d7044247ca5659e1e902b08832ee-tb4.jpg"
+    },
+    {
+      "id": "chris-de-burgh-lady-in-red",
+      "title": "Lady In Red",
+      "artist": "Chris De Burgh",
+      "url": "https://www.cifraclub.com.br/chris-de-burgh/lady-in-red/",
+      "source": "Cifra Club",
+      "artistSlug": "chris-de-burgh",
+      "songSlug": "lady-in-red",
+      "rank": 48
+    },
+    {
+      "id": "marco-antonio-solis-tu-carcel",
+      "title": "Tu Carcel",
+      "artist": "Marco Antonio Solís",
+      "url": "https://www.cifraclub.com.br/marco-antonio-solis/tu-carcel/",
+      "source": "Cifra Club",
+      "artistSlug": "marco-antonio-solis",
+      "songSlug": "tu-carcel",
+      "rank": 49,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/a/2/7/1a275ff827cf8d9a842e8f6669444e80-tb4.jpg"
+    },
+    {
+      "id": "luis-miguel-sabor-mi",
+      "title": "Sabor a Mi",
+      "artist": "Luis Miguel",
+      "url": "https://www.cifraclub.com.br/luis-miguel/sabor-mi/",
+      "source": "Cifra Club",
+      "artistSlug": "luis-miguel",
+      "songSlug": "sabor-mi",
+      "rank": 50,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/e/a/44eaf022b7f13098aa820b994a3c0768-tb4.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-fabio-jr",
+      "name": "Fábio Jr.",
+      "slug": "fabio-jr",
+      "url": "https://www.cifraclub.com.br/fabio-jr/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/3/2/d/832d292fe535132c2276d4654385e40f-tb4.jpg",
+      "views": 97528
+    },
+    {
+      "id": "artist-fernando-mendes",
+      "name": "Fernando Mendes",
+      "slug": "fernando-mendes",
+      "url": "https://www.cifraclub.com.br/fernando-mendes/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/f/5/44f5d3f6cb85b8fda975741cd0dff018-tb4.jpg",
+      "views": 93360
+    },
+    {
+      "id": "artist-luis-miguel",
+      "name": "Luis Miguel",
+      "slug": "luis-miguel",
+      "url": "https://www.cifraclub.com.br/luis-miguel/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/4/e/a/44eaf022b7f13098aa820b994a3c0768-tb4.jpg",
+      "views": 64624
+    },
+    {
+      "id": "artist-guilherme-arantes",
+      "name": "Guilherme Arantes",
+      "slug": "guilherme-arantes",
+      "url": "https://www.cifraclub.com.br/guilherme-arantes/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/6/5/9/96591bc54747d50e983421b7f54e63e9-tb4.jpg",
+      "views": 51440
+    },
+    {
+      "id": "artist-ritchie",
+      "name": "Ritchie",
+      "slug": "ritchie",
+      "url": "https://www.cifraclub.com.br/ritchie/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/5/7/9/b579b19539e51ec592605ecbdfbe0cac-tb4.jpg",
+      "views": 50376
+    },
+    {
+      "id": "artist-wando",
+      "name": "Wando",
+      "slug": "wando",
+      "url": "https://www.cifraclub.com.br/wando/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/b/c/f/abcf0f44560d5e50a77badcf1222aaf7-tb4.jpg",
+      "views": 33184
+    },
+    {
+      "id": "artist-castro-cristian",
+      "name": "Cristian Castro",
+      "slug": "castro-cristian",
+      "url": "https://www.cifraclub.com.br/castro-cristian/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/e/8/3/4e83981f906de2ad1de49d3d1f50e53d-tb4.jpg",
+      "views": 20160
+    },
+    {
+      "id": "artist-alejandro-sanz",
+      "name": "Alejandro Sanz",
+      "slug": "alejandro-sanz",
+      "url": "https://www.cifraclub.com.br/alejandro-sanz/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/8/9/0/b890d169ccb9beb739a0bcf07892a00c-tb4.jpg",
+      "views": 18904
+    },
+    {
+      "id": "artist-arjona-ricardo",
+      "name": "Ricardo Arjona",
+      "slug": "arjona-ricardo",
+      "url": "https://www.cifraclub.com.br/arjona-ricardo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/f/9/9/bf990cd3043c55db438e214ab840f92a-tb4.jpg",
+      "views": 18856
+    },
+    {
+      "id": "artist-luis-fonsi",
+      "name": "Luis Fonsi",
+      "slug": "luis-fonsi",
+      "url": "https://www.cifraclub.com.br/luis-fonsi/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/e/e/a/2eea67747db7b13fe843de7f56997cc6-tb4.jpg",
+      "views": 10472
+    },
+    {
+      "id": "artist-jose-feliciano",
+      "name": "José Feliciano",
+      "slug": "jose-feliciano",
+      "url": "https://www.cifraclub.com.br/jose-feliciano/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/5/4/ba5450be095e2c622499f366c1871b99-tb4.jpg",
+      "views": 9784
+    },
+    {
+      "id": "artist-jose-ribeiro",
+      "name": "José Ribeiro",
+      "slug": "jose-ribeiro",
+      "url": "https://www.cifraclub.com.br/jose-ribeiro/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/0/5/9/8059e5b4b62832f771b14042ae3b6e62-tb4.jpg",
+      "views": 9544
+    },
+    {
+      "id": "artist-jose-jose",
+      "name": "José José",
+      "slug": "jose-jose",
+      "url": "https://www.cifraclub.com.br/jose-jose/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/3/9/9/9399911ef217513cb1e6e4f5cc471444-tb4.jpg",
+      "views": 9118
+    },
+    {
+      "id": "artist-marco-antonio-solis",
+      "name": "Marco Antonio Solís",
+      "slug": "marco-antonio-solis",
+      "url": "https://www.cifraclub.com.br/marco-antonio-solis/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/a/2/7/1a275ff827cf8d9a842e8f6669444e80-tb4.jpg",
+      "views": 7004
+    },
+    {
+      "id": "artist-markinhos-moura",
+      "name": "Markinhos Moura",
+      "slug": "markinhos-moura",
+      "url": "https://www.cifraclub.com.br/markinhos-moura/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/f/f/5/8ff5e96f4ecc6dbcc85db6fdc7fa5ed4-tb4.jpg",
+      "views": 5024
+    },
+    {
+      "id": "artist-ricardo-montaner",
+      "name": "Ricardo Montaner",
+      "slug": "ricardo-montaner",
+      "url": "https://www.cifraclub.com.br/ricardo-montaner/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/a/e/d/1aed329f505a67c156079ddd08d791ac-tb4.jpg",
+      "views": 4976
+    },
+    {
+      "id": "artist-nino-bravo",
+      "name": "Nino Bravo",
+      "slug": "nino-bravo",
+      "url": "https://www.cifraclub.com.br/nino-bravo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/f/6/0/cf60b6f318ba6d10e4c462ce00f61f87-tb4.jpg",
+      "views": 4232
+    },
+    {
+      "id": "artist-antonio-marcos",
+      "name": "Antônio Marcos",
+      "slug": "antonio-marcos",
+      "url": "https://www.cifraclub.com.br/antonio-marcos/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/1/1/70115500e58f77f53e4f561f36818bfb-tb4.jpg",
+      "views": 4032
+    },
+    {
+      "id": "artist-james-taylor",
+      "name": "James Taylor",
+      "slug": "james-taylor",
+      "url": "https://www.cifraclub.com.br/james-taylor/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/b/d/a/4bda7f2616d13bfcc258ceac19b4457b-tb4.jpg",
+      "views": 3444
+    },
+    {
+      "id": "artist-marx-richard",
+      "name": "Richard Marx",
+      "slug": "marx-richard",
+      "url": "https://www.cifraclub.com.br/marx-richard/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/2/9/4/029400e403c7c74b7df6d5656a3934a9-tb4.jpg",
+      "views": 3440
+    },
+    {
+      "id": "artist-charles-aznavour",
+      "name": "Charles Aznavour",
+      "slug": "charles-aznavour",
+      "url": "https://www.cifraclub.com.br/charles-aznavour/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/8/a/4/2/8a42c0a9046bf161161ecad1af995a08-tb4.jpg",
+      "views": 3392
+    },
+    {
+      "id": "artist-banda-sayonara",
+      "name": "Banda Sayonara",
+      "slug": "banda-sayonara",
+      "url": "https://www.cifraclub.com.br/banda-sayonara/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/9/3/b/993b79c224eecf8450de27d82090b195-tb4.jpg",
+      "views": 3388
+    },
+    {
+      "id": "artist-patricia-marx",
+      "name": "Patricia Marx",
+      "slug": "patricia-marx",
+      "url": "https://www.cifraclub.com.br/patricia-marx/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/8/0/c/180c8ccbbd5cee161b56b988b4c6377f-tb4.jpg",
+      "views": 3136
+    },
+    {
+      "id": "artist-vita-de-franco",
+      "name": "Franco De Vita",
+      "slug": "vita-de-franco",
+      "url": "https://www.cifraclub.com.br/vita-de-franco/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 3112
+    },
+    {
+      "id": "artist-julio-iglesias",
+      "name": "Julio Iglesias",
+      "slug": "julio-iglesias",
+      "url": "https://www.cifraclub.com.br/julio-iglesias/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/c/4/e/cc4e70e229dca1a1f023430163946a63-tb4.jpg",
+      "views": 2810
+    },
+    {
+      "id": "artist-barto-galeno",
+      "name": "Bartô Galeno",
+      "slug": "barto-galeno",
+      "url": "https://www.cifraclub.com.br/barto-galeno/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/4/7/1/0471b0310899e636a35bdd4faca0c1a9-tb4.jpg",
+      "views": 2504
+    },
+    {
+      "id": "artist-jose-luis-perales",
+      "name": "José Luis Perales",
+      "slug": "jose-luis-perales",
+      "url": "https://www.cifraclub.com.br/jose-luis-perales/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/f/d/7/7/fd77d7044247ca5659e1e902b08832ee-tb4.jpg",
+      "views": 2496
+    },
+    {
+      "id": "artist-leo-dan",
+      "name": "Leo Dan",
+      "slug": "leo-dan",
+      "url": "https://www.cifraclub.com.br/leo-dan/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/6/f/6/46f605b0097fdb98d86708317d52531f-tb4.jpg",
+      "views": 2398
+    },
+    {
+      "id": "artist-lairton",
+      "name": "Lairton",
+      "slug": "lairton",
+      "url": "https://www.cifraclub.com.br/lairton/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/e/a/1/2ea160589790b0cf97784a2e6c0ae8fa-tb4.jpg",
+      "views": 2337
+    },
+    {
+      "id": "artist-carlos-baute",
+      "name": "Carlos Baute",
+      "slug": "carlos-baute",
+      "url": "https://www.cifraclub.com.br/carlos-baute/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/f/0/c/df0cd6e9b6a48849b5ab43260df87e77-tb4.jpg",
+      "views": 2304
+    }
+  ]
+}

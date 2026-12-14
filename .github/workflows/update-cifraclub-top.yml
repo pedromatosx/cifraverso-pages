@@ -1,0 +1,46 @@
+name: Atualizar Em Alta (Cifra Club)
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-cifraclub-top
+  cancel-in-progress: true
+
+jobs:
+  refresh-top:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar cheerio (temporário)
+        run: npm install --no-save --no-package-lock cheerio@1.2.0
+
+      - name: Baixar rankings oficiais do Cifra Club
+        run: node .github/scripts/update-cifraclub-top.mjs
+
+      - name: Limpar node_modules temporário
+        run: rm -rf node_modules
+
+      - name: Publicar se houver mudanças no ranking
+        run: |
+          if [ -z "$(git status --porcelain top/)" ]; then
+            echo "Nenhuma alteração nos rankings."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add top/
+          git commit -m "chore: atualizar Em Alta oficial do Cifra Club"
+          git push

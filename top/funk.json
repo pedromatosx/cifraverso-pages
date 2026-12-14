@@ -1,0 +1,799 @@
+{
+  "source": "Cifra Club",
+  "genre": "funk",
+  "generatedAt": "2026-12-14T15:28:20.301Z",
+  "songs": [
+    {
+      "id": "claudinho-e-buchecha-fico-assim-sem-voce",
+      "title": "Fico Assim Sem Você",
+      "artist": "Claudinho e Buchecha",
+      "url": "https://www.cifraclub.com.br/claudinho-e-buchecha/fico-assim-sem-voce/",
+      "source": "Cifra Club",
+      "artistSlug": "claudinho-e-buchecha",
+      "songSlug": "fico-assim-sem-voce",
+      "rank": 1,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/6/d/016d9988828159a666a6ccb124078ab5-tb4.jpg"
+    },
+    {
+      "id": "claudinho-e-buchecha-quero-te-encontrar",
+      "title": "Quero Te Encontrar",
+      "artist": "Claudinho e Buchecha",
+      "url": "https://www.cifraclub.com.br/claudinho-e-buchecha/quero-te-encontrar/",
+      "source": "Cifra Club",
+      "artistSlug": "claudinho-e-buchecha",
+      "songSlug": "quero-te-encontrar",
+      "rank": 2,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/6/d/016d9988828159a666a6ccb124078ab5-tb4.jpg"
+    },
+    {
+      "id": "sodre-te-amar-demais",
+      "title": "Te Amar Demais",
+      "artist": "Sodré",
+      "url": "https://www.cifraclub.com.br/sodre/te-amar-demais/",
+      "source": "Cifra Club",
+      "artistSlug": "sodre",
+      "songSlug": "te-amar-demais",
+      "rank": 3,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/3/5/a/a35a49e36f0ae05f70dad03b2c860212-tb4.jpg"
+    },
+    {
+      "id": "claudinho-e-buchecha-nosso-sonho",
+      "title": "Nosso Sonho",
+      "artist": "Claudinho e Buchecha",
+      "url": "https://www.cifraclub.com.br/claudinho-e-buchecha/nosso-sonho/",
+      "source": "Cifra Club",
+      "artistSlug": "claudinho-e-buchecha",
+      "songSlug": "nosso-sonho",
+      "rank": 4,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/6/d/016d9988828159a666a6ccb124078ab5-tb4.jpg"
+    },
+    {
+      "id": "mc-pikeno-menor-valeu-amigo",
+      "title": "Valeu Amigo",
+      "artist": "Pikeno e Menor",
+      "url": "https://www.cifraclub.com.br/mc-pikeno-menor/valeu-amigo/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-pikeno-menor",
+      "songSlug": "valeu-amigo",
+      "rank": 5,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/a/9/08a9ae73d739f0722b3723406f55ee11-tb4.jpg"
+    },
+    {
+      "id": "mc-pedrinho-nosso-amor",
+      "title": "Nosso Amor",
+      "artist": "MC Pedrinho",
+      "url": "https://www.cifraclub.com.br/mc-pedrinho/nosso-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-pedrinho",
+      "songSlug": "nosso-amor",
+      "rank": 6,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/b/d/4/dbd491f4c7cb93c126752c5a3d5b941f-tb4.jpg"
+    },
+    {
+      "id": "ludmilla-sinais-de-fogo-part-pericles",
+      "title": "Sinais de Fogo (Part. Péricles)",
+      "artist": "LUDMILLA",
+      "url": "https://www.cifraclub.com.br/ludmilla/sinais-de-fogo-part-pericles/",
+      "source": "Cifra Club",
+      "artistSlug": "ludmilla",
+      "songSlug": "sinais-de-fogo-part-pericles",
+      "rank": 7,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/8/7/aa87335015a93df5950e6508ceb82138-tb4.jpg"
+    },
+    {
+      "id": "mc-leozinho-se-ela-danca-eu-danco",
+      "title": "Se Ela Dança, Eu Danço",
+      "artist": "Mc Leozinho",
+      "url": "https://www.cifraclub.com.br/mc-leozinho/se-ela-danca-eu-danco/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-leozinho",
+      "songSlug": "se-ela-danca-eu-danco",
+      "rank": 8,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/3/c/5/d3c5779599f33ff23b76bcaf625ca242-tb4.jpg"
+    },
+    {
+      "id": "naldo-amor-de-chocolate",
+      "title": "Amor de Chocolate",
+      "artist": "Naldo Benny",
+      "url": "https://www.cifraclub.com.br/naldo/amor-de-chocolate/",
+      "source": "Cifra Club",
+      "artistSlug": "naldo",
+      "songSlug": "amor-de-chocolate",
+      "rank": 9,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/9/2/1/292126b8855e6deda6179ff6c683b66c-tb4.jpg"
+    },
+    {
+      "id": "gaab-me-negaram-o-amor",
+      "title": "Me Negaram o Amor",
+      "artist": "Gaab",
+      "url": "https://www.cifraclub.com.br/gaab/me-negaram-o-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "gaab",
+      "songSlug": "me-negaram-o-amor",
+      "rank": 10,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/d/0/47d008cea19bebfe9d2d2b2af96052d6-tb4.jpg"
+    },
+    {
+      "id": "mc-marcinho-garota-nota-100",
+      "title": "Garota Nota 100",
+      "artist": "MC Marcinho",
+      "url": "https://www.cifraclub.com.br/mc-marcinho/garota-nota-100/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-marcinho",
+      "songSlug": "garota-nota-100",
+      "rank": 11,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/b/4/4/1b44ac18e8d98ccb0d61ab3475219620-tb4.jpg"
+    },
+    {
+      "id": "mc-livinho-fazer-falta",
+      "title": "Fazer Falta",
+      "artist": "MC Livinho",
+      "url": "https://www.cifraclub.com.br/mc-livinho/fazer-falta/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-livinho",
+      "songSlug": "fazer-falta",
+      "rank": 12,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/9/7/f/497f8b6bbcf55152e0fb87a968635a73-tb4.jpg"
+    },
+    {
+      "id": "gaab-tem-cafe",
+      "title": "Tem Café (part. MC Hariel)",
+      "artist": "Gaab",
+      "url": "https://www.cifraclub.com.br/gaab/tem-cafe/",
+      "source": "Cifra Club",
+      "artistSlug": "gaab",
+      "songSlug": "tem-cafe",
+      "rank": 13,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/d/0/47d008cea19bebfe9d2d2b2af96052d6-tb4.jpg"
+    },
+    {
+      "id": "ludmilla-saudade-da-gente-part-caio-luccas",
+      "title": "Saudade da Gente (Part. Caio Luccas)",
+      "artist": "LUDMILLA",
+      "url": "https://www.cifraclub.com.br/ludmilla/saudade-da-gente-part-caio-luccas/",
+      "source": "Cifra Club",
+      "artistSlug": "ludmilla",
+      "songSlug": "saudade-da-gente-part-caio-luccas",
+      "rank": 14,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/8/7/aa87335015a93df5950e6508ceb82138-tb4.jpg"
+    },
+    {
+      "id": "gaab-cuidado",
+      "title": "Cuidado",
+      "artist": "Gaab",
+      "url": "https://www.cifraclub.com.br/gaab/cuidado/",
+      "source": "Cifra Club",
+      "artistSlug": "gaab",
+      "songSlug": "cuidado",
+      "rank": 15,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/d/0/47d008cea19bebfe9d2d2b2af96052d6-tb4.jpg"
+    },
+    {
+      "id": "brancoala-craudete",
+      "title": "Craudete",
+      "artist": "Brancoala",
+      "url": "https://www.cifraclub.com.br/brancoala/craudete/",
+      "source": "Cifra Club",
+      "artistSlug": "brancoala",
+      "songSlug": "craudete",
+      "rank": 16,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/6/1/6/561679be5ac6aa4357f7443e1858c6e2-tb4.jpg"
+    },
+    {
+      "id": "mc-livinho-mtg-na-imaginacao",
+      "title": "MTG - Na Imaginação",
+      "artist": "MC Livinho",
+      "url": "https://www.cifraclub.com.br/mc-livinho/mtg-na-imaginacao/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-livinho",
+      "songSlug": "mtg-na-imaginacao",
+      "rank": 17,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/9/7/f/497f8b6bbcf55152e0fb87a968635a73-tb4.jpg"
+    },
+    {
+      "id": "mc-kekel-amor-de-verdade",
+      "title": "Amor de Verdade (part. MC Rita)",
+      "artist": "MC Kekel",
+      "url": "https://www.cifraclub.com.br/mc-kekel/amor-de-verdade/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-kekel",
+      "songSlug": "amor-de-verdade",
+      "rank": 18,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/e/3/6/ce36c2cd482a005a51ba94efe23f0d47-tb4.jpg"
+    },
+    {
+      "id": "mc-bruninho-a-distancia-ta-maltratando-part-mc-g15",
+      "title": "A Distância Tá Maltratando (part. MC G15)",
+      "artist": "MC Bruninho",
+      "url": "https://www.cifraclub.com.br/mc-bruninho/a-distancia-ta-maltratando-part-mc-g15/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-bruninho",
+      "songSlug": "a-distancia-ta-maltratando-part-mc-g15",
+      "rank": 19,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/2/9/6/62962c9cdf37afb5c2f3a1c76de8cdc2-tb4.jpg"
+    },
+    {
+      "id": "gaab-para-vai-passar-part-rodriguinho",
+      "title": "Para / Vai Passar (part. Rodriguinho) (Pot-Pourri)",
+      "artist": "Gaab",
+      "url": "https://www.cifraclub.com.br/gaab/para-vai-passar-part-rodriguinho/",
+      "source": "Cifra Club",
+      "artistSlug": "gaab",
+      "songSlug": "para-vai-passar-part-rodriguinho",
+      "rank": 20,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/d/0/47d008cea19bebfe9d2d2b2af96052d6-tb4.jpg"
+    },
+    {
+      "id": "claudinho-e-buchecha-so-love",
+      "title": "Só Love",
+      "artist": "Claudinho e Buchecha",
+      "url": "https://www.cifraclub.com.br/claudinho-e-buchecha/so-love/",
+      "source": "Cifra Club",
+      "artistSlug": "claudinho-e-buchecha",
+      "songSlug": "so-love",
+      "rank": 21,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/6/d/016d9988828159a666a6ccb124078ab5-tb4.jpg"
+    },
+    {
+      "id": "mc-hariel-sp-tem-cafe",
+      "title": "Tem Café",
+      "artist": "MC Hariel",
+      "url": "https://www.cifraclub.com.br/mc-hariel-sp/tem-cafe/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-hariel-sp",
+      "songSlug": "tem-cafe",
+      "rank": 22,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/d/a/c/9dac52f2ae736319f1b009ae2131bb86-tb4.jpg"
+    },
+    {
+      "id": "mc-bruninho-sou-favela-part-vitinho-ferrari",
+      "title": "Sou Favela (part. Vitinho Ferrari)",
+      "artist": "MC Bruninho",
+      "url": "https://www.cifraclub.com.br/mc-bruninho/sou-favela-part-vitinho-ferrari/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-bruninho",
+      "songSlug": "sou-favela-part-vitinho-ferrari",
+      "rank": 23,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/2/9/6/62962c9cdf37afb5c2f3a1c76de8cdc2-tb4.jpg"
+    },
+    {
+      "id": "mc-kevin-nosso-lugar",
+      "title": "Nosso Lugar",
+      "artist": "MC Kevin",
+      "url": "https://www.cifraclub.com.br/mc-kevin/nosso-lugar/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-kevin",
+      "songSlug": "nosso-lugar",
+      "rank": 24,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/c/4/f/dc4f3509acff365802186dc46a339814-tb4.jpg"
+    },
+    {
+      "id": "mc-perla-tremendo-vacilao",
+      "title": "Tremendo Vacilão",
+      "artist": "Perlla",
+      "url": "https://www.cifraclub.com.br/mc-perla/tremendo-vacilao/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-perla",
+      "songSlug": "tremendo-vacilao",
+      "rank": 25,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/3/2/3/63233d91b38d77c574ee55cd64c9fd69-tb4.jpg"
+    },
+    {
+      "id": "mc-marcinho-glamurosa",
+      "title": "Glamurosa",
+      "artist": "MC Marcinho",
+      "url": "https://www.cifraclub.com.br/mc-marcinho/glamurosa/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-marcinho",
+      "songSlug": "glamurosa",
+      "rank": 26,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/b/4/4/1b44ac18e8d98ccb0d61ab3475219620-tb4.jpg"
+    },
+    {
+      "id": "gaab-tem-cafe-2",
+      "title": "Tem Café",
+      "artist": "Gaab",
+      "url": "https://www.cifraclub.com.br/gaab/tem-cafe-2/",
+      "source": "Cifra Club",
+      "artistSlug": "gaab",
+      "songSlug": "tem-cafe-2",
+      "rank": 27,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/d/0/47d008cea19bebfe9d2d2b2af96052d6-tb4.jpg"
+    },
+    {
+      "id": "mc-nego-do-borel-voce-partiu-meu-coracao",
+      "title": "Você Partiu Meu Coração (part. Anitta e Wesley Safadão)",
+      "artist": "Nego do Borel",
+      "url": "https://www.cifraclub.com.br/mc-nego-do-borel/voce-partiu-meu-coracao/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-nego-do-borel",
+      "songSlug": "voce-partiu-meu-coracao",
+      "rank": 28,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/9/7/9/3979b55b4ce8c7db956191a1a28272ad-tb4.jpg"
+    },
+    {
+      "id": "mc-menor-da-vg-conto-do-pescador",
+      "title": "Conto do Pescador",
+      "artist": "MC Menor da VG",
+      "url": "https://www.cifraclub.com.br/mc-menor-da-vg/conto-do-pescador/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-menor-da-vg",
+      "songSlug": "conto-do-pescador",
+      "rank": 29,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/c/c/8/2cc8516ea8cf08efccbf201f24c1e884-tb4.jpg"
+    },
+    {
+      "id": "ludmilla-lud-session-part-gloria-groove",
+      "title": "Lud Session (part. Gloria Groove)",
+      "artist": "LUDMILLA",
+      "url": "https://www.cifraclub.com.br/ludmilla/lud-session-part-gloria-groove/",
+      "source": "Cifra Club",
+      "artistSlug": "ludmilla",
+      "songSlug": "lud-session-part-gloria-groove",
+      "rank": 30,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/8/7/aa87335015a93df5950e6508ceb82138-tb4.jpg"
+    },
+    {
+      "id": "mc-bruninho-jogo-do-amor",
+      "title": "Jogo do Amor",
+      "artist": "MC Bruninho",
+      "url": "https://www.cifraclub.com.br/mc-bruninho/jogo-do-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-bruninho",
+      "songSlug": "jogo-do-amor",
+      "rank": 31,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/2/9/6/62962c9cdf37afb5c2f3a1c76de8cdc2-tb4.jpg"
+    },
+    {
+      "id": "pedro-sampaio-jetski-part-melody-e-mc-meno-k",
+      "title": "Jetski (Part. Melody e Mc Meno K)",
+      "artist": "PEDRO SAMPAIO",
+      "url": "https://www.cifraclub.com.br/pedro-sampaio/jetski-part-melody-e-mc-meno-k/",
+      "source": "Cifra Club",
+      "artistSlug": "pedro-sampaio",
+      "songSlug": "jetski-part-melody-e-mc-meno-k",
+      "rank": 32,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/f/c/7/5fc7130cabc453a346ded424a80cc720-tb4.jpg"
+    },
+    {
+      "id": "mc-g15-cara-bacana",
+      "title": "Cara Bacana",
+      "artist": "MC G15",
+      "url": "https://www.cifraclub.com.br/mc-g15/cara-bacana/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-g15",
+      "songSlug": "cara-bacana",
+      "rank": 33,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/a/1/b/0a1ba56811a109c97e1ef6b86843c1e9-tb4.jpg"
+    },
+    {
+      "id": "mc-livinho-azul-piscina",
+      "title": "Azul Piscina",
+      "artist": "MC Livinho",
+      "url": "https://www.cifraclub.com.br/mc-livinho/azul-piscina/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-livinho",
+      "songSlug": "azul-piscina",
+      "rank": 34,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/9/7/f/497f8b6bbcf55152e0fb87a968635a73-tb4.jpg"
+    },
+    {
+      "id": "mc-delano-devagarinho",
+      "title": "Devagarinho",
+      "artist": "Delano",
+      "url": "https://www.cifraclub.com.br/mc-delano/devagarinho/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-delano",
+      "songSlug": "devagarinho",
+      "rank": 35,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/9/3/7093171f494d7794bb373d9e15e6b1bd-tb4.jpg"
+    },
+    {
+      "id": "ludmilla-duas-doses-de-saudade",
+      "title": "Duas Doses de Saudade",
+      "artist": "LUDMILLA",
+      "url": "https://www.cifraclub.com.br/ludmilla/duas-doses-de-saudade/",
+      "source": "Cifra Club",
+      "artistSlug": "ludmilla",
+      "songSlug": "duas-doses-de-saudade",
+      "rank": 36,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/8/7/aa87335015a93df5950e6508ceb82138-tb4.jpg"
+    },
+    {
+      "id": "mc-pedrinho-o-nosso-amor",
+      "title": "O Nosso Amor",
+      "artist": "MC Pedrinho",
+      "url": "https://www.cifraclub.com.br/mc-pedrinho/o-nosso-amor/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-pedrinho",
+      "songSlug": "o-nosso-amor",
+      "rank": 37,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/b/d/4/dbd491f4c7cb93c126752c5a3d5b941f-tb4.jpg"
+    },
+    {
+      "id": "mc-delano-na-ponta-ela-fica",
+      "title": "Na Ponta Ela Fica",
+      "artist": "Delano",
+      "url": "https://www.cifraclub.com.br/mc-delano/na-ponta-ela-fica/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-delano",
+      "songSlug": "na-ponta-ela-fica",
+      "rank": 38,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/9/3/7093171f494d7794bb373d9e15e6b1bd-tb4.jpg"
+    },
+    {
+      "id": "ludmilla-maliciosa",
+      "title": "Maliciosa",
+      "artist": "LUDMILLA",
+      "url": "https://www.cifraclub.com.br/ludmilla/maliciosa/",
+      "source": "Cifra Club",
+      "artistSlug": "ludmilla",
+      "songSlug": "maliciosa",
+      "rank": 39,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/8/7/aa87335015a93df5950e6508ceb82138-tb4.jpg"
+    },
+    {
+      "id": "mc-livinho-na-ponta-do-pe-2",
+      "title": "Na Ponta do Pé 2",
+      "artist": "MC Livinho",
+      "url": "https://www.cifraclub.com.br/mc-livinho/na-ponta-do-pe-2/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-livinho",
+      "songSlug": "na-ponta-do-pe-2",
+      "rank": 40,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/9/7/f/497f8b6bbcf55152e0fb87a968635a73-tb4.jpg"
+    },
+    {
+      "id": "mc-hariel-sp-ilusao-cracolandia",
+      "title": "Ilusão (Cracolândia)",
+      "artist": "MC Hariel",
+      "url": "https://www.cifraclub.com.br/mc-hariel-sp/ilusao-cracolandia/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-hariel-sp",
+      "songSlug": "ilusao-cracolandia",
+      "rank": 41,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/d/a/c/9dac52f2ae736319f1b009ae2131bb86-tb4.jpg"
+    },
+    {
+      "id": "gaab-so-voce-nao-ve",
+      "title": "Só Você Não Vê",
+      "artist": "Gaab",
+      "url": "https://www.cifraclub.com.br/gaab/so-voce-nao-ve/",
+      "source": "Cifra Club",
+      "artistSlug": "gaab",
+      "songSlug": "so-voce-nao-ve",
+      "rank": 42,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/d/0/47d008cea19bebfe9d2d2b2af96052d6-tb4.jpg"
+    },
+    {
+      "id": "mc-livinho-cheia-de-marra",
+      "title": "Cheia de Marra",
+      "artist": "MC Livinho",
+      "url": "https://www.cifraclub.com.br/mc-livinho/cheia-de-marra/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-livinho",
+      "songSlug": "cheia-de-marra",
+      "rank": 43,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/9/7/f/497f8b6bbcf55152e0fb87a968635a73-tb4.jpg"
+    },
+    {
+      "id": "mc-kekel-amor-de-verdade-2",
+      "title": "Amor De Verdade",
+      "artist": "MC Kekel",
+      "url": "https://www.cifraclub.com.br/mc-kekel/amor-de-verdade-2/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-kekel",
+      "songSlug": "amor-de-verdade-2",
+      "rank": 44,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/e/3/6/ce36c2cd482a005a51ba94efe23f0d47-tb4.jpg"
+    },
+    {
+      "id": "mc-ryan-sp-posso-ate-nao-te-dar-flores-part-mc-jacare-e-mc-meno-k",
+      "title": "Posso Até Não Te Dar Flores (part. MC Jacaré e MC Meno K)",
+      "artist": "MC Ryan SP",
+      "url": "https://www.cifraclub.com.br/mc-ryan-sp/posso-ate-nao-te-dar-flores-part-mc-jacare-e-mc-meno-k/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-ryan-sp",
+      "songSlug": "posso-ate-nao-te-dar-flores-part-mc-jacare-e-mc-meno-k",
+      "rank": 45,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/c/1/9/3c19d6fbf532adf150b70cd60cb26e57-tb4.jpg"
+    },
+    {
+      "id": "ludmilla-maldivas",
+      "title": "Maldivas",
+      "artist": "LUDMILLA",
+      "url": "https://www.cifraclub.com.br/ludmilla/maldivas/",
+      "source": "Cifra Club",
+      "artistSlug": "ludmilla",
+      "songSlug": "maldivas",
+      "rank": 46,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/8/7/aa87335015a93df5950e6508ceb82138-tb4.jpg"
+    },
+    {
+      "id": "claudinho-e-buchecha-conquista",
+      "title": "Conquista",
+      "artist": "Claudinho e Buchecha",
+      "url": "https://www.cifraclub.com.br/claudinho-e-buchecha/conquista/",
+      "source": "Cifra Club",
+      "artistSlug": "claudinho-e-buchecha",
+      "songSlug": "conquista",
+      "rank": 47,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/6/d/016d9988828159a666a6ccb124078ab5-tb4.jpg"
+    },
+    {
+      "id": "bob-rum-rap-do-silva",
+      "title": "Rap do Silva",
+      "artist": "Bob Rum",
+      "url": "https://www.cifraclub.com.br/bob-rum/rap-do-silva/",
+      "source": "Cifra Club",
+      "artistSlug": "bob-rum",
+      "songSlug": "rap-do-silva",
+      "rank": 48,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/1/e/c/41eccf4f53ec60d3a49aec73e38027b8-tb4.jpg"
+    },
+    {
+      "id": "mc-gui-sonhar",
+      "title": "Sonhar",
+      "artist": "MC Gui",
+      "url": "https://www.cifraclub.com.br/mc-gui/sonhar/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-gui",
+      "songSlug": "sonhar",
+      "rank": 49,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/9/1/089183f6a37198bebf10ad83cffbc2ec-tb4.jpg"
+    },
+    {
+      "id": "mc-bruninho-voce-me-conquistou",
+      "title": "Você Me Conquistou",
+      "artist": "MC Bruninho",
+      "url": "https://www.cifraclub.com.br/mc-bruninho/voce-me-conquistou/",
+      "source": "Cifra Club",
+      "artistSlug": "mc-bruninho",
+      "songSlug": "voce-me-conquistou",
+      "rank": 50,
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/2/9/6/62962c9cdf37afb5c2f3a1c76de8cdc2-tb4.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-claudinho-e-buchecha",
+      "name": "Claudinho e Buchecha",
+      "slug": "claudinho-e-buchecha",
+      "url": "https://www.cifraclub.com.br/claudinho-e-buchecha/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/1/6/d/016d9988828159a666a6ccb124078ab5-tb4.jpg",
+      "views": 58928
+    },
+    {
+      "id": "artist-sodre",
+      "name": "Sodré",
+      "slug": "sodre",
+      "url": "https://www.cifraclub.com.br/sodre/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/3/5/a/a35a49e36f0ae05f70dad03b2c860212-tb4.jpg",
+      "views": 4402
+    },
+    {
+      "id": "artist-ludmilla",
+      "name": "LUDMILLA",
+      "slug": "ludmilla",
+      "url": "https://www.cifraclub.com.br/ludmilla/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/a/8/7/aa87335015a93df5950e6508ceb82138-tb4.jpg",
+      "views": 3243
+    },
+    {
+      "id": "artist-gaab",
+      "name": "Gaab",
+      "slug": "gaab",
+      "url": "https://www.cifraclub.com.br/gaab/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/7/d/0/47d008cea19bebfe9d2d2b2af96052d6-tb4.jpg",
+      "views": 2824
+    },
+    {
+      "id": "artist-mc-livinho",
+      "name": "MC Livinho",
+      "slug": "mc-livinho",
+      "url": "https://www.cifraclub.com.br/mc-livinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/4/9/7/f/497f8b6bbcf55152e0fb87a968635a73-tb4.jpg",
+      "views": 2058
+    },
+    {
+      "id": "artist-mc-pedrinho",
+      "name": "MC Pedrinho",
+      "slug": "mc-pedrinho",
+      "url": "https://www.cifraclub.com.br/mc-pedrinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/b/d/4/dbd491f4c7cb93c126752c5a3d5b941f-tb4.jpg",
+      "views": 1218
+    },
+    {
+      "id": "artist-mc-pikeno-menor",
+      "name": "Pikeno e Menor",
+      "slug": "mc-pikeno-menor",
+      "url": "https://www.cifraclub.com.br/mc-pikeno-menor/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/8/a/9/08a9ae73d739f0722b3723406f55ee11-tb4.jpg",
+      "views": 1135
+    },
+    {
+      "id": "artist-mc-bruninho",
+      "name": "MC Bruninho",
+      "slug": "mc-bruninho",
+      "url": "https://www.cifraclub.com.br/mc-bruninho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/2/9/6/62962c9cdf37afb5c2f3a1c76de8cdc2-tb4.jpg",
+      "views": 1107
+    },
+    {
+      "id": "artist-mc-marcinho",
+      "name": "MC Marcinho",
+      "slug": "mc-marcinho",
+      "url": "https://www.cifraclub.com.br/mc-marcinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/b/4/4/1b44ac18e8d98ccb0d61ab3475219620-tb4.jpg",
+      "views": 1000
+    },
+    {
+      "id": "artist-naldo",
+      "name": "Naldo Benny",
+      "slug": "naldo",
+      "url": "https://www.cifraclub.com.br/naldo/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/9/2/1/292126b8855e6deda6179ff6c683b66c-tb4.jpg",
+      "views": 992
+    },
+    {
+      "id": "artist-mc-hariel-sp",
+      "name": "MC Hariel",
+      "slug": "mc-hariel-sp",
+      "url": "https://www.cifraclub.com.br/mc-hariel-sp/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/d/a/c/9dac52f2ae736319f1b009ae2131bb86-tb4.jpg",
+      "views": 844
+    },
+    {
+      "id": "artist-mc-leozinho",
+      "name": "Mc Leozinho",
+      "slug": "mc-leozinho",
+      "url": "https://www.cifraclub.com.br/mc-leozinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/3/c/5/d3c5779599f33ff23b76bcaf625ca242-tb4.jpg",
+      "views": 719
+    },
+    {
+      "id": "artist-mc-kekel",
+      "name": "MC Kekel",
+      "slug": "mc-kekel",
+      "url": "https://www.cifraclub.com.br/mc-kekel/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/e/3/6/ce36c2cd482a005a51ba94efe23f0d47-tb4.jpg",
+      "views": 712
+    },
+    {
+      "id": "artist-mc-kevin",
+      "name": "MC Kevin",
+      "slug": "mc-kevin",
+      "url": "https://www.cifraclub.com.br/mc-kevin/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/d/c/4/f/dc4f3509acff365802186dc46a339814-tb4.jpg",
+      "views": 668
+    },
+    {
+      "id": "artist-mc-g15",
+      "name": "MC G15",
+      "slug": "mc-g15",
+      "url": "https://www.cifraclub.com.br/mc-g15/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/0/a/1/b/0a1ba56811a109c97e1ef6b86843c1e9-tb4.jpg",
+      "views": 529
+    },
+    {
+      "id": "artist-bonde-do-brasil",
+      "name": "Bonde do Brasil",
+      "slug": "bonde-do-brasil",
+      "url": "https://www.cifraclub.com.br/bonde-do-brasil/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/9/7/1/a971e881f15996d6f3acc92b4ad5707f-tb4.jpg",
+      "views": 500
+    },
+    {
+      "id": "artist-brancoala",
+      "name": "Brancoala",
+      "slug": "brancoala",
+      "url": "https://www.cifraclub.com.br/brancoala/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/6/1/6/561679be5ac6aa4357f7443e1858c6e2-tb4.jpg",
+      "views": 485
+    },
+    {
+      "id": "artist-mc-jessica",
+      "name": "MC Jessica do Escadão",
+      "slug": "mc-jessica",
+      "url": "https://www.cifraclub.com.br/mc-jessica/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/8/2/6/7826d9a09cc32891f1c86c5734d64cb3-tb4.jpg",
+      "views": 469
+    },
+    {
+      "id": "artist-mc-don-juan",
+      "name": "MC Don Juan",
+      "slug": "mc-don-juan",
+      "url": "https://www.cifraclub.com.br/mc-don-juan/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/a/8/7/ba878f2723aa073a40dd9f8025509e55-tb4.jpg",
+      "views": 457
+    },
+    {
+      "id": "artist-pedro-sampaio",
+      "name": "PEDRO SAMPAIO",
+      "slug": "pedro-sampaio",
+      "url": "https://www.cifraclub.com.br/pedro-sampaio/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/5/f/c/7/5fc7130cabc453a346ded424a80cc720-tb4.jpg",
+      "views": 434
+    },
+    {
+      "id": "artist-mc-perla",
+      "name": "Perlla",
+      "slug": "mc-perla",
+      "url": "https://www.cifraclub.com.br/mc-perla/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/6/3/2/3/63233d91b38d77c574ee55cd64c9fd69-tb4.jpg",
+      "views": 407
+    },
+    {
+      "id": "artist-mc-kevinho",
+      "name": "Kevinho",
+      "slug": "mc-kevinho",
+      "url": "https://www.cifraclub.com.br/mc-kevinho/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/1/d/0/b/1d0bb48e239068ef57a1aa04825428ca-tb4.jpg",
+      "views": 401
+    },
+    {
+      "id": "artist-mc-delano",
+      "name": "Delano",
+      "slug": "mc-delano",
+      "url": "https://www.cifraclub.com.br/mc-delano/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/7/0/9/3/7093171f494d7794bb373d9e15e6b1bd-tb4.jpg",
+      "views": 393
+    },
+    {
+      "id": "artist-mc-kevin-o-cris",
+      "name": "MC Kevin o Chris",
+      "slug": "mc-kevin-o-cris",
+      "url": "https://www.cifraclub.com.br/mc-kevin-o-cris/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/c/1/7/4/c1741528891d627965e504e9acc3ac67-tb4.jpg",
+      "views": 372
+    },
+    {
+      "id": "artist-di-melo",
+      "name": "Di Melo",
+      "slug": "di-melo",
+      "url": "https://www.cifraclub.com.br/di-melo/",
+      "imageUrl": "https://akamai.sscdn.co/cc/img/desktop/thumb-art.svg?v=3",
+      "views": 364
+    },
+    {
+      "id": "artist-dennis-dj",
+      "name": "DENNIS",
+      "slug": "dennis-dj",
+      "url": "https://www.cifraclub.com.br/dennis-dj/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/b/f/4/6/bf46711d00be499cedfcdca890fa3c65-tb4.jpg",
+      "views": 336
+    },
+    {
+      "id": "artist-mc-nego-do-borel",
+      "name": "Nego do Borel",
+      "slug": "mc-nego-do-borel",
+      "url": "https://www.cifraclub.com.br/mc-nego-do-borel/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/3/9/7/9/3979b55b4ce8c7db956191a1a28272ad-tb4.jpg",
+      "views": 330
+    },
+    {
+      "id": "artist-mc-menor-da-vg",
+      "name": "MC Menor da VG",
+      "slug": "mc-menor-da-vg",
+      "url": "https://www.cifraclub.com.br/mc-menor-da-vg/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/2/c/c/8/2cc8516ea8cf08efccbf201f24c1e884-tb4.jpg",
+      "views": 266
+    },
+    {
+      "id": "artist-mc-neguinho-do-kaxeta",
+      "name": "MC Neguinho do Kaxeta",
+      "slug": "mc-neguinho-do-kaxeta",
+      "url": "https://www.cifraclub.com.br/mc-neguinho-do-kaxeta/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/a/1/1/0/a11087f043c889210c83b53280970f1a-tb4.jpg",
+      "views": 225
+    },
+    {
+      "id": "artist-valeska-popozuda",
+      "name": "Valesca Popozuda",
+      "slug": "valeska-popozuda",
+      "url": "https://www.cifraclub.com.br/valeska-popozuda/",
+      "imageUrl": "https://akamai.sscdn.co/uploadfile/letras/fotos/9/4/7/7/947770ecc1e1b89e29ec170780dabfa5-tb4.jpg",
+      "views": 203
+    }
+  ]
+}
